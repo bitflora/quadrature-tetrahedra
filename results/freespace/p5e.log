@@ -1,0 +1,363 @@
+362 patterns, equations 15
+85 dof 3 Em Ep Ep F1 F3 F3 F3 I1 I4 I6 conv 0 valid 0 distinct 0  4s
+85 dof 2 Em Ep Ep F1 F3 F6 I1 I4 I6 conv 0 valid 0 distinct 0  4s
+85 dof 3 Em Ep Ep F1 F6 I1 I4 I6 I12 conv 12 valid 2 distinct 2 best minw*n 0.003 minbary 0.0625 4s
+85 dof 4 Em Ep Ep F1 F6 I1 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+85 dof 3 Em Ep Ep F3 F6 I1 I4 I4 I6 conv 0 valid 0 distinct 0  4s
+85 dof 4 Em Ep Ep F3 F3 F3 I1 I4 I4 I6 conv 0 valid 0 distinct 0  4s
+85 dof 4 Em Ep Ep F1 F3 F3 I1 I4 I6 I12 conv 0 valid 0 distinct 0  4s
+86 dof 0 Em Ep Ep F1 F3 F6 I12 conv 0 valid 0 distinct 0  3s
+85 dof 5 Em Ep Ep F1 F3 F3 I1 I4 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+86 dof 0 Em Ep Ep F1 F3 F3 I24 conv 0 valid 0 distinct 0  3s
+86 dof 0 Em Ep Ep F3 F3 F6 I4 conv 0 valid 0 distinct 0  3s
+85 dof 6 Em Ep Ep F1 F6 I1 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  4s
+85 dof 6 Em Ep Ep F3 F3 I1 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+85 dof 5 Em Ep Ep F3 F3 I1 I4 I4 I6 I12 conv 19 valid 4 distinct 4 best minw*n 0.004 minbary 0.0465 4s
+86 dof 1 Em Ep Ep F1 F3 F3 F3 I12 conv 0 valid 0 distinct 0  3s
+86 dof 1 Em Ep Ep F1 F3 F6 I6 I6 conv 0 valid 0 distinct 0  3s
+86 dof 1 Em Ep Ep F3 F3 F3 F3 I4 conv 0 valid 0 distinct 0  3s
+86 dof 1 Em Ep Ep F1 F6 I12 I12 conv 0 valid 0 distinct 0  3s
+86 dof 1 Em Ep Ep F3 F6 I4 I12 conv 0 valid 0 distinct 0  3s
+86 dof 1 Em Ep Ep F3 F3 I4 I24 conv 0 valid 0 distinct 0  3s
+86 dof 2 Em Ep Ep F1 F3 F3 F3 I6 I6 conv 0 valid 0 distinct 0  3s
+86 dof 2 Em Ep Ep F1 F6 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+86 dof 2 Em Ep Ep F1 F3 F3 I12 I12 conv 0 valid 0 distinct 0  3s
+86 dof 2 Em Ep Ep F3 F3 F3 I4 I12 conv 0 valid 0 distinct 0  3s
+86 dof 2 Em Ep Ep F3 F6 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+86 dof 3 Em Ep Ep F1 F3 F3 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+86 dof 3 Em Ep Ep F1 F3 F6 I4 I4 I4 conv 0 valid 0 distinct 0  3s
+86 dof 3 Em Ep Ep F1 F6 I6 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+86 dof 3 Em Ep Ep F3 F3 F3 I4 I6 I6 conv 0 valid 0 distinct 0  3s
+86 dof 4 Em Ep Ep F1 F3 F3 F3 I4 I4 I4 conv 0 valid 0 distinct 0  3s
+86 dof 3 Em Ep Ep F3 F3 I4 I12 I12 conv 37 valid 9 distinct 9 best minw*n 0.009 minbary 0.0211 4s
+86 dof 4 Em Ep Ep F3 F3 I4 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+86 dof 4 Em Ep Ep F1 F3 F3 I6 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+86 dof 4 Em Ep Ep F1 F6 I4 I4 I4 I12 conv 98 valid 43 distinct 40 best minw*n 0.038 minbary 0.0617 4s
+86 dof 4 Em Ep Ep F3 F6 I4 I4 I4 I4 conv 0 valid 0 distinct 0  3s
+86 dof 5 Em Ep Ep F1 F3 F3 I4 I4 I4 I12 conv 109 valid 15 distinct 15 best minw*n 0.025 minbary 0.0621 4s
+86 dof 5 Em Ep Ep F3 F3 F3 I4 I4 I4 I4 conv 0 valid 0 distinct 0  3s
+86 dof 5 Em Ep Ep F1 F6 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+86 dof 5 Em Ep Ep F3 F3 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+87 dof 0 Em Ep Ep F1 F6 I1 I24 conv 0 valid 0 distinct 0  3s
+86 dof 6 Em Ep Ep F1 F3 F3 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+86 dof 6 Em Ep Ep F3 F3 I4 I4 I4 I4 I12 conv 204 valid 37 distinct 37 best minw*n 0.032 minbary 0.0576 5s
+87 dof 0 Em Ep Ep F6 F6 I1 I4 conv 0 valid 0 distinct 0  3s
+87 dof 1 Em Ep Ep F1 F3 F3 I1 I24 conv 0 valid 0 distinct 0  3s
+87 dof 1 Em Ep Ep F1 F3 F6 I1 I12 conv 0 valid 0 distinct 0  3s
+87 dof 1 Em Ep Ep F3 F3 F6 I1 I4 conv 0 valid 0 distinct 0  3s
+87 dof 2 Em Ep Ep F1 F3 F3 F3 I1 I12 conv 0 valid 0 distinct 0  3s
+87 dof 2 Em Ep Ep F1 F3 F6 I1 I6 I6 conv 0 valid 0 distinct 0  4s
+87 dof 2 Em Ep Ep F1 F6 I1 I12 I12 conv 0 valid 0 distinct 0  3s
+87 dof 2 Em Ep Ep F3 F3 I1 I4 I24 conv 0 valid 0 distinct 0  3s
+87 dof 2 Em Ep Ep F3 F3 F3 F3 I1 I4 conv 0 valid 0 distinct 0  3s
+87 dof 2 Em Ep Ep F3 F6 I1 I4 I12 conv 0 valid 0 distinct 0  3s
+87 dof 3 Em Ep Ep F1 F3 F3 F3 I1 I6 I6 conv 0 valid 0 distinct 0  3s
+87 dof 3 Em Ep Ep F1 F3 F3 I1 I12 I12 conv 0 valid 0 distinct 0  3s
+87 dof 3 Em Ep Ep F1 F6 I1 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+87 dof 3 Em Ep Ep F3 F3 F3 I1 I4 I12 conv 0 valid 0 distinct 0  3s
+87 dof 3 Em Ep Ep F3 F6 I1 I4 I6 I6 conv 0 valid 0 distinct 0  3s
+87 dof 4 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 conv 0 valid 0 distinct 0  4s
+87 dof 4 Em Ep Ep F1 F3 F3 I1 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+87 dof 4 Em Ep Ep F1 F6 I1 I6 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+87 dof 4 Em Ep Ep F3 F3 F3 I1 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+87 dof 5 Em Ep Ep F1 F3 F3 F3 I1 I4 I4 I4 conv 0 valid 0 distinct 0  4s
+87 dof 4 Em Ep Ep F3 F3 I1 I4 I12 I12 conv 24 valid 3 distinct 3 best minw*n 0.044 minbary 0.0687 4s
+87 dof 5 Em Ep Ep F1 F3 F3 I1 I6 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+87 dof 5 Em Ep Ep F3 F3 I1 I4 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+87 dof 5 Em Ep Ep F3 F6 I1 I4 I4 I4 I4 conv 0 valid 0 distinct 0  4s
+87 dof 5 Em Ep Ep F1 F6 I1 I4 I4 I4 I12 conv 88 valid 21 distinct 21 best minw*n 0.041 minbary 0.0616 4s
+87 dof 6 Em Ep Ep F1 F3 F3 I1 I4 I4 I4 I12 conv 108 valid 13 distinct 13 best minw*n 0.010 minbary 0.0610 4s
+87 dof 6 Em Ep Ep F3 F3 F3 I1 I4 I4 I4 I4 conv 0 valid 0 distinct 0  4s
+87 dof 6 Em Ep Ep F1 F6 I1 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+88 dof 1 Em Ep Ep F3 F3 F3 F3 I6 conv 0 valid 0 distinct 0  3s
+88 dof 0 Em Ep Ep F3 F3 F6 I6 conv 0 valid 0 distinct 0  3s
+88 dof 1 Em Ep Ep F3 F3 I6 I24 conv 0 valid 0 distinct 0  3s
+87 dof 6 Em Ep Ep F3 F3 I1 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+88 dof 1 Em Ep Ep F3 F6 I6 I12 conv 0 valid 0 distinct 0  3s
+88 dof 2 Em Ep Ep F3 F3 F3 I6 I12 conv 0 valid 0 distinct 0  3s
+88 dof 2 Em Ep Ep F3 F6 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+88 dof 3 Em Ep Ep F3 F3 F3 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+88 dof 3 Em Ep Ep F1 F3 F6 I4 I4 I6 conv 0 valid 0 distinct 0  3s
+88 dof 3 Em Ep Ep F3 F3 I6 I12 I12 conv 15 valid 6 distinct 6 best minw*n 0.014 minbary 0.0532 3s
+88 dof 4 Em Ep Ep F1 F3 F3 F3 I4 I4 I6 conv 0 valid 0 distinct 0  3s
+88 dof 4 Em Ep Ep F1 F6 I4 I4 I6 I12 conv 49 valid 4 distinct 4 best minw*n 0.013 minbary 0.0618 3s
+88 dof 4 Em Ep Ep F3 F3 I6 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+88 dof 4 Em Ep Ep F3 F6 I4 I4 I4 I6 conv 0 valid 0 distinct 0  3s
+88 dof 5 Em Ep Ep F1 F6 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+88 dof 5 Em Ep Ep F1 F3 F3 I4 I4 I6 I12 conv 11 valid 1 distinct 1 best minw*n 0.002 minbary 0.0561 3s
+88 dof 5 Em Ep Ep F3 F3 F3 I4 I4 I4 I6 conv 0 valid 0 distinct 0  3s
+88 dof 6 Em Ep Ep F1 F3 F3 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+89 dof 0 Em Ep Ep F6 F6 I1 I6 conv 0 valid 0 distinct 0  2s
+89 dof 1 Em Ep Ep F3 F3 F6 I1 I6 conv 0 valid 0 distinct 0  2s
+88 dof 6 Em Ep Ep F3 F3 I4 I4 I4 I6 I12 conv 44 valid 4 distinct 4 best minw*n 0.008 minbary 0.0469 3s
+89 dof 2 Em Ep Ep F3 F3 F3 F3 I1 I6 conv 0 valid 0 distinct 0  2s
+89 dof 2 Em Ep Ep F3 F3 I1 I6 I24 conv 0 valid 0 distinct 0  2s
+89 dof 2 Em Ep Ep F3 F6 I1 I6 I12 conv 0 valid 0 distinct 0  2s
+89 dof 3 Em Ep Ep F3 F3 F3 I1 I6 I12 conv 0 valid 0 distinct 0  3s
+89 dof 4 Em Ep Ep F3 F3 F3 I1 I6 I6 I6 conv 0 valid 0 distinct 0  2s
+89 dof 3 Em Ep Ep F3 F6 I1 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+89 dof 4 Em Ep Ep F1 F3 F6 I1 I4 I4 I6 conv 0 valid 0 distinct 0  3s
+89 dof 4 Em Ep Ep F3 F3 I1 I6 I12 I12 conv 22 valid 4 distinct 4 best minw*n 0.003 minbary 0.0577 3s
+89 dof 5 Em Ep Ep F1 F3 F3 F3 I1 I4 I4 I6 conv 0 valid 0 distinct 0  3s
+89 dof 5 Em Ep Ep F1 F6 I1 I4 I4 I6 I12 conv 60 valid 5 distinct 5 best minw*n 0.006 minbary 0.0342 3s
+89 dof 5 Em Ep Ep F3 F3 I1 I6 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+89 dof 5 Em Ep Ep F3 F6 I1 I4 I4 I4 I6 conv 24 valid 1 distinct 1 best minw*n 0.003 minbary 0.0519 3s
+89 dof 6 Em Ep Ep F1 F6 I1 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+90 dof 1 Em Ep Ep F1 F3 F3 F6 I4 conv 0 valid 0 distinct 0  2s
+89 dof 6 Em Ep Ep F1 F3 F3 I1 I4 I4 I6 I12 conv 19 valid 1 distinct 1 best minw*n 0.003 minbary 0.0468 3s
+90 dof 0 Em Ep Ep F1 F6 F6 I4 conv 0 valid 0 distinct 0  3s
+90 dof 1 Em Ep Ep F1 F6 I4 I24 conv 0 valid 0 distinct 0  2s
+89 dof 6 Em Ep Ep F3 F3 F3 I1 I4 I4 I4 I6 conv 0 valid 0 distinct 0  3s
+90 dof 1 Em Ep Ep F6 F6 I4 I4 conv 0 valid 0 distinct 0  2s
+90 dof 2 Em Ep Ep F1 F3 F3 I4 I24 conv 0 valid 0 distinct 0  2s
+90 dof 2 Em Ep Ep F1 F3 F3 F3 F3 I4 conv 0 valid 0 distinct 0  3s
+90 dof 2 Em Ep Ep F1 F3 F6 I4 I12 conv 0 valid 0 distinct 0  2s
+90 dof 2 Em Ep Ep F3 F3 F6 I4 I4 conv 0 valid 0 distinct 0  3s
+90 dof 3 Em Ep Ep F1 F3 F3 F3 I4 I12 conv 0 valid 0 distinct 0  3s
+90 dof 3 Em Ep Ep F1 F3 F6 I4 I6 I6 conv 0 valid 0 distinct 0  3s
+90 dof 3 Em Ep Ep F1 F6 I4 I12 I12 conv 34 valid 12 distinct 12 best minw*n 0.030 minbary 0.0244 3s
+90 dof 3 Em Ep Ep F3 F3 F3 F3 I4 I4 conv 0 valid 0 distinct 0  3s
+90 dof 3 Em Ep Ep F3 F3 I4 I4 I24 conv 38 valid 3 distinct 3 best minw*n 0.008 minbary 0.0468 3s
+90 dof 4 Em Ep Ep F1 F3 F3 F3 I4 I6 I6 conv 0 valid 0 distinct 0  3s
+90 dof 4 Em Ep Ep F1 F3 F3 I4 I12 I12 conv 38 valid 3 distinct 3 best minw*n 0.011 minbary 0.0436 3s
+90 dof 3 Em Ep Ep F3 F6 I4 I4 I12 conv 33 valid 18 distinct 18 best minw*n 0.015 minbary 0.0529 3s
+90 dof 4 Em Ep Ep F1 F6 I4 I6 I6 I12 conv 10 valid 0 distinct 0  3s
+90 dof 4 Em Ep Ep F3 F6 I4 I4 I6 I6 conv 0 valid 0 distinct 0  3s
+90 dof 5 Em Ep Ep F1 F3 F3 I4 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+90 dof 5 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 conv 0 valid 0 distinct 0  2s
+90 dof 4 Em Ep Ep F3 F3 F3 I4 I4 I12 conv 45 valid 5 distinct 5 best minw*n 0.017 minbary 0.0567 3s
+90 dof 5 Em Ep Ep F1 F6 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  2s
+90 dof 5 Em Ep Ep F3 F3 F3 I4 I4 I6 I6 conv 0 valid 0 distinct 0  3s
+90 dof 5 Em Ep Ep F3 F3 I4 I4 I12 I12 conv 144 valid 26 distinct 26 best minw*n 0.040 minbary 0.0193 3s
+90 dof 6 Em Ep Ep F1 F3 F3 F3 I4 I4 I4 I4 conv 0 valid 0 distinct 0  3s
+90 dof 6 Em Ep Ep F1 F3 F3 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+90 dof 6 Em Ep Ep F3 F6 I4 I4 I4 I4 I4 conv 0 valid 0 distinct 0  3s
+91 dof 1 Em Ep Ep F1 F6 F6 I1 I4 conv 0 valid 0 distinct 0  2s
+90 dof 6 Em Ep Ep F3 F3 I4 I4 I6 I6 I12 conv 5 valid 0 distinct 0  3s
+90 dof 6 Em Ep Ep F1 F6 I4 I4 I4 I4 I12 conv 163 valid 34 distinct 34 best minw*n 0.035 minbary 0.0639 4s
+91 dof 2 Em Ep Ep F1 F3 F3 F6 I1 I4 conv 0 valid 0 distinct 0  2s
+91 dof 2 Em Ep Ep F1 F6 I1 I4 I24 conv 0 valid 0 distinct 0  2s
+91 dof 2 Em Ep Ep F6 F6 I1 I4 I4 conv 0 valid 0 distinct 0  2s
+91 dof 3 Em Ep Ep F1 F3 F3 F3 F3 I1 I4 conv 0 valid 0 distinct 0  3s
+91 dof 3 Em Ep Ep F1 F3 F6 I1 I4 I12 conv 0 valid 0 distinct 0  2s
+91 dof 3 Em Ep Ep F1 F3 F3 I1 I4 I24 conv 0 valid 0 distinct 0  3s
+91 dof 3 Em Ep Ep F3 F3 F6 I1 I4 I4 conv 0 valid 0 distinct 0  3s
+91 dof 4 Em Ep Ep F1 F3 F3 F3 I1 I4 I12 conv 0 valid 0 distinct 0  3s
+91 dof 4 Em Ep Ep F1 F3 F6 I1 I4 I6 I6 conv 0 valid 0 distinct 0  2s
+91 dof 4 Em Ep Ep F1 F6 I1 I4 I12 I12 conv 51 valid 8 distinct 8 best minw*n 0.017 minbary 0.0538 3s
+91 dof 4 Em Ep Ep F3 F3 F3 F3 I1 I4 I4 conv 0 valid 0 distinct 0  3s
+91 dof 4 Em Ep Ep F3 F3 I1 I4 I4 I24 conv 30 valid 4 distinct 4 best minw*n 0.007 minbary 0.0465 3s
+91 dof 5 Em Ep Ep F1 F3 F3 F3 I1 I4 I6 I6 conv 0 valid 0 distinct 0  3s
+91 dof 4 Em Ep Ep F3 F6 I1 I4 I4 I12 conv 48 valid 11 distinct 11 best minw*n 0.018 minbary 0.0499 3s
+91 dof 5 Em Ep Ep F1 F6 I1 I4 I6 I6 I12 conv 12 valid 0 distinct 0  3s
+91 dof 5 Em Ep Ep F1 F3 F3 I1 I4 I12 I12 conv 51 valid 3 distinct 3 best minw*n 0.022 minbary 0.0374 4s
+91 dof 5 Em Ep Ep F3 F6 I1 I4 I4 I6 I6 conv 0 valid 0 distinct 0  3s
+91 dof 6 Em Ep Ep F1 F3 F3 I1 I4 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+91 dof 5 Em Ep Ep F3 F3 F3 I1 I4 I4 I12 conv 52 valid 7 distinct 7 best minw*n 0.020 minbary 0.0583 3s
+91 dof 6 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 conv 0 valid 0 distinct 0  3s
+91 dof 6 Em Ep Ep F1 F6 I1 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+91 dof 6 Em Ep Ep F3 F3 F3 I1 I4 I4 I6 I6 conv 0 valid 0 distinct 0  3s
+92 dof 0 Em Ep Ep F1 F6 F6 I6 conv 0 valid 0 distinct 0  3s
+92 dof 1 Em Ep Ep F1 F3 F3 F6 I6 conv 0 valid 0 distinct 0  2s
+92 dof 1 Em Ep Ep F1 F6 I6 I24 conv 0 valid 0 distinct 0  2s
+91 dof 6 Em Ep Ep F3 F3 I1 I4 I4 I12 I12 conv 146 valid 19 distinct 19 best minw*n 0.026 minbary 0.0602 4s
+92 dof 1 Em Ep Ep F6 F6 I4 I6 conv 0 valid 0 distinct 0  2s
+92 dof 2 Em Ep Ep F1 F3 F3 F3 F3 I6 conv 0 valid 0 distinct 0  3s
+92 dof 2 Em Ep Ep F1 F3 F3 I6 I24 conv 0 valid 0 distinct 0  2s
+92 dof 2 Em Ep Ep F1 F3 F6 I6 I12 conv 0 valid 0 distinct 0  2s
+92 dof 2 Em Ep Ep F3 F3 F6 I4 I6 conv 0 valid 0 distinct 0  3s
+92 dof 3 Em Ep Ep F1 F3 F3 F3 I6 I12 conv 0 valid 0 distinct 0  3s
+92 dof 3 Em Ep Ep F1 F3 F6 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+92 dof 3 Em Ep Ep F1 F6 I6 I12 I12 conv 0 valid 0 distinct 0  3s
+92 dof 3 Em Ep Ep F3 F3 F3 F3 I4 I6 conv 0 valid 0 distinct 0  3s
+92 dof 3 Em Ep Ep F3 F3 I4 I6 I24 conv 0 valid 0 distinct 0  3s
+92 dof 3 Em Ep Ep F3 F6 I4 I6 I12 conv 27 valid 7 distinct 7 best minw*n 0.008 minbary 0.0781 3s
+92 dof 4 Em Ep Ep F1 F3 F3 F3 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+92 dof 4 Em Ep Ep F1 F6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+92 dof 4 Em Ep Ep F1 F3 F3 I6 I12 I12 conv 12 valid 0 distinct 0  3s
+92 dof 4 Em Ep Ep F3 F3 F3 I4 I6 I12 conv 23 valid 1 distinct 1 best minw*n 0.003 minbary 0.0647 3s
+92 dof 4 Em Ep Ep F3 F6 I4 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+92 dof 5 Em Ep Ep F1 F3 F3 I6 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+92 dof 5 Em Ep Ep F1 F3 F6 I4 I4 I4 I6 conv 0 valid 0 distinct 0  3s
+92 dof 5 Em Ep Ep F3 F3 F3 I4 I6 I6 I6 conv 0 valid 0 distinct 0  2s
+92 dof 6 Em Ep Ep F1 F3 F3 F3 I4 I4 I4 I6 conv 0 valid 0 distinct 0  3s
+92 dof 5 Em Ep Ep F3 F3 I4 I6 I12 I12 conv 39 valid 12 distinct 12 best minw*n 0.013 minbary 0.0536 3s
+93 dof 1 Em Ep Ep F1 F6 F6 I1 I6 conv 0 valid 0 distinct 0  2s
+92 dof 6 Em Ep Ep F1 F6 I4 I4 I4 I6 I12 conv 125 valid 14 distinct 14 best minw*n 0.034 minbary 0.0619 3s
+92 dof 6 Em Ep Ep F3 F3 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+92 dof 6 Em Ep Ep F3 F6 I4 I4 I4 I4 I6 conv 30 valid 0 distinct 0  3s
+93 dof 2 Em Ep Ep F1 F3 F3 F6 I1 I6 conv 0 valid 0 distinct 0  2s
+93 dof 2 Em Ep Ep F1 F6 I1 I6 I24 conv 0 valid 0 distinct 0  2s
+93 dof 2 Em Ep Ep F6 F6 I1 I4 I6 conv 0 valid 0 distinct 0  2s
+93 dof 3 Em Ep Ep F1 F3 F3 I1 I6 I24 conv 0 valid 0 distinct 0  2s
+93 dof 3 Em Ep Ep F1 F3 F3 F3 F3 I1 I6 conv 0 valid 0 distinct 0  3s
+93 dof 3 Em Ep Ep F1 F3 F6 I1 I6 I12 conv 0 valid 0 distinct 0  3s
+93 dof 3 Em Ep Ep F3 F3 F6 I1 I4 I6 conv 0 valid 0 distinct 0  3s
+93 dof 4 Em Ep Ep F1 F3 F3 F3 I1 I6 I12 conv 0 valid 0 distinct 0  3s
+93 dof 4 Em Ep Ep F1 F3 F6 I1 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+93 dof 4 Em Ep Ep F3 F3 F3 F3 I1 I4 I6 conv 0 valid 0 distinct 0  3s
+93 dof 4 Em Ep Ep F1 F6 I1 I6 I12 I12 conv 49 valid 2 distinct 2 best minw*n 0.002 minbary 0.0641 3s
+93 dof 4 Em Ep Ep F3 F3 I1 I4 I6 I24 conv 0 valid 0 distinct 0  3s
+93 dof 4 Em Ep Ep F3 F6 I1 I4 I6 I12 conv 32 valid 3 distinct 3 best minw*n 0.006 minbary 0.0557 3s
+93 dof 5 Em Ep Ep F1 F3 F3 F3 I1 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+93 dof 5 Em Ep Ep F1 F3 F3 I1 I6 I12 I12 conv 28 valid 2 distinct 2 best minw*n 0.022 minbary 0.0605 3s
+93 dof 5 Em Ep Ep F1 F6 I1 I6 I6 I6 I12 conv 0 valid 0 distinct 0  2s
+93 dof 5 Em Ep Ep F3 F3 F3 I1 I4 I6 I12 conv 19 valid 0 distinct 0  3s
+93 dof 5 Em Ep Ep F3 F6 I1 I4 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+93 dof 6 Em Ep Ep F1 F3 F3 I1 I6 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+93 dof 6 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I6 conv 16 valid 0 distinct 0  3s
+93 dof 6 Em Ep Ep F3 F3 F3 I1 I4 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+93 dof 6 Em Ep Ep F3 F3 I1 I4 I6 I12 I12 conv 39 valid 7 distinct 7 best minw*n 0.019 minbary 0.0454 3s
+94 dof 0 Em Ep Ep F3 F6 I24 conv 0 valid 0 distinct 0  3s
+94 dof 0 Em Ep Ep F6 F6 I12 conv 0 valid 0 distinct 0  2s
+94 dof 1 Em Ep Ep F3 F3 F3 I24 conv 0 valid 0 distinct 0  2s
+94 dof 1 Em Ep Ep F3 F3 F6 I12 conv 0 valid 0 distinct 0  2s
+94 dof 1 Em Ep Ep F6 F6 I6 I6 conv 0 valid 0 distinct 0  3s
+94 dof 2 Em Ep Ep F1 F6 F6 I4 I4 conv 0 valid 0 distinct 0  2s
+94 dof 2 Em Ep Ep F3 F3 F3 F3 I12 conv 0 valid 0 distinct 0  2s
+94 dof 2 Em Ep Ep F3 F3 F6 I6 I6 conv 0 valid 0 distinct 0  3s
+94 dof 2 Em Ep Ep F3 F3 I12 I24 conv 0 valid 0 distinct 0  2s
+94 dof 3 Em Ep Ep F1 F3 F3 F6 I4 I4 conv 0 valid 0 distinct 0  3s
+94 dof 3 Em Ep Ep F1 F6 I4 I4 I24 conv 0 valid 0 distinct 0  2s
+94 dof 2 Em Ep Ep F3 F6 I12 I12 conv 41 valid 17 distinct 17 best minw*n 0.012 minbary 0.0778 3s
+94 dof 3 Em Ep Ep F3 F3 F3 F3 I6 I6 conv 0 valid 0 distinct 0  2s
+94 dof 3 Em Ep Ep F3 F6 I6 I6 I12 conv 0 valid 0 distinct 0  2s
+94 dof 3 Em Ep Ep F3 F3 I6 I6 I24 conv 0 valid 0 distinct 0  2s
+94 dof 3 Em Ep Ep F3 F3 F3 I12 I12 conv 45 valid 1 distinct 1 best minw*n 0.011 minbary 0.0773 3s
+94 dof 3 Em Ep Ep F6 F6 I4 I4 I4 conv 0 valid 0 distinct 0  2s
+94 dof 4 Em Ep Ep F1 F3 F3 F3 F3 I4 I4 conv 0 valid 0 distinct 0  2s
+94 dof 4 Em Ep Ep F1 F3 F3 I4 I4 I24 conv 63 valid 5 distinct 5 best minw*n 0.011 minbary 0.0508 3s
+94 dof 4 Em Ep Ep F1 F3 F6 I4 I4 I12 conv 31 valid 5 distinct 5 best minw*n 0.017 minbary 0.0566 3s
+94 dof 4 Em Ep Ep F3 F3 F3 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+94 dof 4 Em Ep Ep F3 F3 F6 I4 I4 I4 conv 0 valid 0 distinct 0  3s
+94 dof 4 Em Ep Ep F3 F6 I6 I6 I6 I6 conv 0 valid 0 distinct 0  2s
+94 dof 4 Em Ep Ep F3 F3 I12 I12 I12 conv 89 valid 20 distinct 20 best minw*n 0.019 minbary 0.0521 3s
+94 dof 5 Em Ep Ep F1 F3 F3 F3 I4 I4 I12 conv 53 valid 6 distinct 6 best minw*n 0.016 minbary 0.0553 3s
+94 dof 5 Em Ep Ep F1 F3 F6 I4 I4 I6 I6 conv 0 valid 0 distinct 0  3s
+94 dof 5 Em Ep Ep F3 F3 F3 F3 I4 I4 I4 conv 0 valid 0 distinct 0  3s
+94 dof 5 Em Ep Ep F1 F6 I4 I4 I12 I12 conv 148 valid 36 distinct 36 best minw*n 0.038 minbary 0.0251 3s
+94 dof 5 Em Ep Ep F3 F3 F3 I6 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+94 dof 5 Em Ep Ep F3 F3 I6 I6 I12 I12 conv 28 valid 6 distinct 6 best minw*n 0.022 minbary 0.0644 3s
+94 dof 5 Em Ep Ep F3 F3 I4 I4 I4 I24 conv 274 valid 62 distinct 40 best minw*n 0.048 minbary 0.0338 4s
+94 dof 6 Em Ep Ep F1 F3 F3 F3 I4 I4 I6 I6 conv 0 valid 0 distinct 0  3s
+94 dof 5 Em Ep Ep F3 F6 I4 I4 I4 I12 conv 135 valid 37 distinct 37 best minw*n 0.044 minbary 0.0618 3s
+94 dof 6 Em Ep Ep F1 F6 I4 I4 I6 I6 I12 conv 56 valid 6 distinct 6 best minw*n 0.022 minbary 0.0616 3s
+94 dof 6 Em Ep Ep F1 F3 F3 I4 I4 I12 I12 conv 131 valid 14 distinct 14 best minw*n 0.015 minbary 0.0428 4s
+94 dof 6 Em Ep Ep F3 F3 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+94 dof 6 Em Ep Ep F3 F3 F3 I4 I4 I4 I12 conv 172 valid 22 distinct 22 best minw*n 0.032 minbary 0.0472 4s
+95 dof 1 Em Ep Ep F6 F6 I1 I12 conv 0 valid 0 distinct 0  2s
+95 dof 1 Em Ep Ep F3 F6 I1 I24 conv 0 valid 0 distinct 0  2s
+94 dof 6 Em Ep Ep F3 F6 I4 I4 I4 I6 I6 conv 13 valid 0 distinct 0  3s
+95 dof 2 Em Ep Ep F3 F3 F3 I1 I24 conv 0 valid 0 distinct 0  2s
+95 dof 2 Em Ep Ep F6 F6 I1 I6 I6 conv 0 valid 0 distinct 0  2s
+95 dof 2 Em Ep Ep F3 F3 F6 I1 I12 conv 0 valid 0 distinct 0  2s
+95 dof 3 Em Ep Ep F3 F3 F3 F3 I1 I12 conv 0 valid 0 distinct 0  2s
+95 dof 3 Em Ep Ep F1 F6 F6 I1 I4 I4 conv 0 valid 0 distinct 0  2s
+95 dof 3 Em Ep Ep F3 F3 F6 I1 I6 I6 conv 0 valid 0 distinct 0  3s
+95 dof 3 Em Ep Ep F3 F3 I1 I12 I24 conv 53 valid 13 distinct 13 best minw*n 0.027 minbary 0.0618 3s
+95 dof 4 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 conv 0 valid 0 distinct 0  2s
+95 dof 3 Em Ep Ep F3 F6 I1 I12 I12 conv 27 valid 5 distinct 5 best minw*n 0.012 minbary 0.0778 3s
+95 dof 4 Em Ep Ep F1 F6 I1 I4 I4 I24 conv 0 valid 0 distinct 0  3s
+95 dof 4 Em Ep Ep F3 F3 F3 F3 I1 I6 I6 conv 0 valid 0 distinct 0  3s
+95 dof 4 Em Ep Ep F3 F3 I1 I6 I6 I24 conv 0 valid 0 distinct 0  3s
+95 dof 4 Em Ep Ep F3 F3 F3 I1 I12 I12 conv 27 valid 0 distinct 0  3s
+95 dof 4 Em Ep Ep F6 F6 I1 I4 I4 I4 conv 0 valid 0 distinct 0  2s
+95 dof 4 Em Ep Ep F3 F6 I1 I6 I6 I12 conv 0 valid 0 distinct 0  2s
+95 dof 5 Em Ep Ep F1 F3 F3 F3 F3 I1 I4 I4 conv 0 valid 0 distinct 0  3s
+95 dof 5 Em Ep Ep F1 F3 F3 I1 I4 I4 I24 conv 65 valid 4 distinct 4 best minw*n 0.012 minbary 0.0472 3s
+95 dof 5 Em Ep Ep F3 F3 F3 I1 I6 I6 I12 conv 0 valid 0 distinct 0  2s
+95 dof 5 Em Ep Ep F1 F3 F6 I1 I4 I4 I12 conv 59 valid 13 distinct 13 best minw*n 0.033 minbary 0.0632 3s
+95 dof 5 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 conv 0 valid 0 distinct 0  2s
+95 dof 5 Em Ep Ep F3 F6 I1 I6 I6 I6 I6 conv 0 valid 0 distinct 0  2s
+95 dof 5 Em Ep Ep F3 F3 I1 I12 I12 I12 conv 140 valid 23 distinct 23 best minw*n 0.041 minbary 0.0207 3s
+95 dof 6 Em Ep Ep F1 F3 F3 F3 I1 I4 I4 I12 conv 66 valid 3 distinct 3 best minw*n 0.004 minbary 0.0540 3s
+95 dof 6 Em Ep Ep F1 F3 F6 I1 I4 I4 I6 I6 conv 0 valid 0 distinct 0  3s
+95 dof 6 Em Ep Ep F3 F3 F3 F3 I1 I4 I4 I4 conv 0 valid 0 distinct 0  3s
+95 dof 6 Em Ep Ep F3 F3 F3 I1 I6 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+95 dof 6 Em Ep Ep F1 F6 I1 I4 I4 I12 I12 conv 182 valid 28 distinct 28 best minw*n 0.034 minbary 0.0639 3s
+95 dof 6 Em Ep Ep F3 F3 I1 I6 I6 I12 I12 conv 25 valid 5 distinct 5 best minw*n 0.015 minbary 0.0552 3s
+95 dof 6 Em Ep Ep F3 F3 I1 I4 I4 I4 I24 conv 246 valid 34 distinct 34 best minw*n 0.036 minbary 0.0652 3s
+96 dof 2 Em Ep Ep F1 F6 F6 I4 I6 conv 0 valid 0 distinct 0  2s
+96 dof 3 Em Ep Ep F1 F3 F3 F6 I4 I6 conv 0 valid 0 distinct 0  2s
+96 dof 3 Em Ep Ep F1 F6 I4 I6 I24 conv 0 valid 0 distinct 0  2s
+95 dof 6 Em Ep Ep F3 F6 I1 I4 I4 I4 I12 conv 155 valid 34 distinct 34 best minw*n 0.042 minbary 0.0614 4s
+96 dof 3 Em Ep Ep F6 F6 I4 I4 I6 conv 0 valid 0 distinct 0  2s
+96 dof 4 Em Ep Ep F1 F3 F3 F3 F3 I4 I6 conv 0 valid 0 distinct 0  2s
+96 dof 4 Em Ep Ep F1 F3 F3 I4 I6 I24 conv 0 valid 0 distinct 0  3s
+96 dof 4 Em Ep Ep F1 F3 F6 I4 I6 I12 conv 14 valid 2 distinct 2 best minw*n 0.002 minbary 0.0772 3s
+96 dof 4 Em Ep Ep F3 F3 F6 I4 I4 I6 conv 0 valid 0 distinct 0  3s
+96 dof 5 Em Ep Ep F1 F3 F6 I4 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+96 dof 5 Em Ep Ep F1 F3 F3 F3 I4 I6 I12 conv 14 valid 0 distinct 0  3s
+96 dof 5 Em Ep Ep F3 F3 F3 F3 I4 I4 I6 conv 0 valid 0 distinct 0  3s
+96 dof 5 Em Ep Ep F1 F6 I4 I6 I12 I12 conv 77 valid 5 distinct 5 best minw*n 0.036 minbary 0.0177 3s
+96 dof 5 Em Ep Ep F3 F3 I4 I4 I6 I24 conv 62 valid 4 distinct 4 best minw*n 0.007 minbary 0.0463 3s
+96 dof 6 Em Ep Ep F1 F3 F3 F3 I4 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+96 dof 5 Em Ep Ep F3 F6 I4 I4 I6 I12 conv 64 valid 10 distinct 10 best minw*n 0.007 minbary 0.0552 3s
+96 dof 6 Em Ep Ep F1 F3 F3 I4 I6 I12 I12 conv 46 valid 4 distinct 4 best minw*n 0.011 minbary 0.0522 3s
+96 dof 6 Em Ep Ep F1 F6 I4 I6 I6 I6 I12 conv 15 valid 0 distinct 0  3s
+97 dof 3 Em Ep Ep F1 F6 F6 I1 I4 I6 conv 0 valid 0 distinct 0  2s
+96 dof 6 Em Ep Ep F3 F6 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+96 dof 6 Em Ep Ep F3 F3 F3 I4 I4 I6 I12 conv 52 valid 5 distinct 5 best minw*n 0.007 minbary 0.0467 3s
+97 dof 4 Em Ep Ep F1 F3 F3 F6 I1 I4 I6 conv 0 valid 0 distinct 0  3s
+97 dof 4 Em Ep Ep F6 F6 I1 I4 I4 I6 conv 0 valid 0 distinct 0  3s
+97 dof 5 Em Ep Ep F1 F3 F3 F3 F3 I1 I4 I6 conv 0 valid 0 distinct 0  3s
+97 dof 4 Em Ep Ep F1 F6 I1 I4 I6 I24 conv 25 valid 6 distinct 6 best minw*n 0.016 minbary 0.0627 3s
+97 dof 5 Em Ep Ep F3 F3 F6 I1 I4 I4 I6 conv 0 valid 0 distinct 0  3s
+97 dof 5 Em Ep Ep F1 F3 F3 I1 I4 I6 I24 conv 0 valid 0 distinct 0  3s
+97 dof 5 Em Ep Ep F1 F3 F6 I1 I4 I6 I12 conv 27 valid 2 distinct 2 best minw*n 0.004 minbary 0.0787 3s
+97 dof 6 Em Ep Ep F1 F3 F3 F3 I1 I4 I6 I12 conv 19 valid 1 distinct 1 best minw*n 0.004 minbary 0.0772 3s
+97 dof 6 Em Ep Ep F1 F3 F6 I1 I4 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+97 dof 6 Em Ep Ep F3 F3 F3 F3 I1 I4 I4 I6 conv 0 valid 0 distinct 0  3s
+98 dof 1 Em Ep Ep F1 F3 F6 I24 conv 0 valid 0 distinct 0  2s
+97 dof 6 Em Ep Ep F1 F6 I1 I4 I6 I12 I12 conv 123 valid 13 distinct 13 best minw*n 0.042 minbary 0.0442 4s
+97 dof 6 Em Ep Ep F3 F3 I1 I4 I4 I6 I24 conv 63 valid 1 distinct 1 best minw*n 0.003 minbary 0.0474 3s
+97 dof 6 Em Ep Ep F3 F6 I1 I4 I4 I6 I12 conv 99 valid 8 distinct 8 best minw*n 0.006 minbary 0.0532 4s
+98 dof 1 Em Ep Ep F1 F6 F6 I12 conv 0 valid 0 distinct 0  2s
+98 dof 1 Em Ep Ep F3 F6 F6 I4 conv 0 valid 0 distinct 0  2s
+98 dof 2 Em Ep Ep F1 F3 F3 F3 I24 conv 0 valid 0 distinct 0  2s
+98 dof 2 Em Ep Ep F1 F3 F3 F6 I12 conv 0 valid 0 distinct 0  2s
+98 dof 2 Em Ep Ep F1 F6 F6 I6 I6 conv 0 valid 0 distinct 0  2s
+98 dof 2 Em Ep Ep F1 F6 I12 I24 conv 0 valid 0 distinct 0  2s
+98 dof 2 Em Ep Ep F3 F3 F3 F6 I4 conv 0 valid 0 distinct 0  2s
+98 dof 2 Em Ep Ep F3 F6 I4 I24 conv 0 valid 0 distinct 0  2s
+98 dof 2 Em Ep Ep F6 F6 I4 I12 conv 0 valid 0 distinct 0  2s
+98 dof 3 Em Ep Ep F1 F3 F3 F3 F3 I12 conv 0 valid 0 distinct 0  2s
+98 dof 3 Em Ep Ep F1 F3 F3 F6 I6 I6 conv 0 valid 0 distinct 0  2s
+98 dof 3 Em Ep Ep F1 F3 F3 I12 I24 conv 41 valid 0 distinct 0  3s
+98 dof 3 Em Ep Ep F1 F6 I6 I6 I24 conv 0 valid 0 distinct 0  2s
+98 dof 3 Em Ep Ep F1 F3 F6 I12 I12 conv 22 valid 8 distinct 8 best minw*n 0.008 minbary 0.0768 3s
+98 dof 3 Em Ep Ep F3 F3 F3 F3 F3 I4 conv 0 valid 0 distinct 0  3s
+98 dof 3 Em Ep Ep F3 F3 F6 I4 I12 conv 0 valid 0 distinct 0  2s
+98 dof 3 Em Ep Ep F3 F3 F3 I4 I24 conv 0 valid 0 distinct 0  2s
+98 dof 3 Em Ep Ep F6 F6 I4 I6 I6 conv 0 valid 0 distinct 0  2s
+98 dof 4 Em Ep Ep F1 F3 F3 F3 F3 I6 I6 conv 0 valid 0 distinct 0  3s
+98 dof 4 Em Ep Ep F1 F3 F3 I6 I6 I24 conv 0 valid 0 distinct 0  2s
+98 dof 4 Em Ep Ep F1 F3 F6 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+98 dof 4 Em Ep Ep F1 F6 F6 I4 I4 I4 conv 0 valid 0 distinct 0  2s
+98 dof 4 Em Ep Ep F1 F3 F3 F3 I12 I12 conv 35 valid 0 distinct 0  3s
+98 dof 4 Em Ep Ep F1 F6 I12 I12 I12 conv 39 valid 7 distinct 7 best minw*n 0.027 minbary 0.0580 3s
+98 dof 4 Em Ep Ep F3 F3 F3 F3 I4 I12 conv 0 valid 0 distinct 0  2s
+98 dof 4 Em Ep Ep F3 F3 F6 I4 I6 I6 conv 0 valid 0 distinct 0  2s
+98 dof 5 Em Ep Ep F1 F3 F3 F3 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+98 dof 5 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 conv 0 valid 0 distinct 0  3s
+98 dof 4 Em Ep Ep F3 F3 I4 I12 I24 conv 126 valid 26 distinct 26 best minw*n 0.028 minbary 0.0313 3s
+98 dof 4 Em Ep Ep F3 F6 I4 I12 I12 conv 102 valid 20 distinct 20 best minw*n 0.036 minbary 0.0158 3s
+98 dof 5 Em Ep Ep F1 F3 F6 I6 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+98 dof 5 Em Ep Ep F1 F3 F3 I12 I12 I12 conv 104 valid 8 distinct 8 best minw*n 0.025 minbary 0.0574 3s
+98 dof 5 Em Ep Ep F1 F6 I4 I4 I4 I24 conv 254 valid 81 distinct 40 best minw*n 0.049 minbary 0.0338 3s
+98 dof 5 Em Ep Ep F3 F3 F3 F3 I4 I6 I6 conv 0 valid 0 distinct 0  3s
+98 dof 5 Em Ep Ep F1 F6 I6 I6 I12 I12 conv 26 valid 1 distinct 1 best minw*n 0.013 minbary 0.0443 3s
+98 dof 5 Em Ep Ep F3 F3 I4 I6 I6 I24 conv 0 valid 0 distinct 0  3s
+98 dof 5 Em Ep Ep F6 F6 I4 I4 I4 I4 conv 0 valid 0 distinct 0  2s
+98 dof 5 Em Ep Ep F3 F3 F3 I4 I12 I12 conv 109 valid 13 distinct 13 best minw*n 0.021 minbary 0.0674 3s
+98 dof 5 Em Ep Ep F3 F6 I4 I6 I6 I12 conv 30 valid 3 distinct 3 best minw*n 0.004 minbary 0.0457 3s
+98 dof 6 Em Ep Ep F1 F3 F3 F3 F3 I4 I4 I4 conv 0 valid 0 distinct 0  3s
+98 dof 6 Em Ep Ep F1 F3 F3 F3 I6 I6 I6 I6 conv 0 valid 0 distinct 0  3s
+98 dof 6 Em Ep Ep F1 F3 F3 I6 I6 I12 I12 conv 15 valid 2 distinct 2 best minw*n 0.005 minbary 0.0267 3s
+98 dof 6 Em Ep Ep F1 F6 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+98 dof 6 Em Ep Ep F1 F3 F3 I4 I4 I4 I24 conv 281 valid 40 distinct 40 best minw*n 0.042 minbary 0.0346 4s
+98 dof 6 Em Ep Ep F1 F3 F6 I4 I4 I4 I12 conv 143 valid 24 distinct 24 best minw*n 0.034 minbary 0.0699 4s
+98 dof 6 Em Ep Ep F3 F3 F3 I4 I6 I6 I12 conv 21 valid 0 distinct 0  3s
+98 dof 6 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 conv 0 valid 0 distinct 0  3s
+98 dof 6 Em Ep Ep F3 F6 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  2s
+98 dof 6 Em Ep Ep F3 F3 I4 I12 I12 I12 conv 194 valid 30 distinct 30 best minw*n 0.052 minbary 0.0612 3s

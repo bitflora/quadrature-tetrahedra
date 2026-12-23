@@ -1,0 +1,46 @@
+[
+ {
+  "element": "ML4n80",
+  "rule": "exact",
+  "N": 2,
+  "dofs": 2267,
+  "rel_error": 0.002261323071871102,
+  "modes": 11,
+  "lambda_max": 44244.14728252308,
+  "work_per_step": 307200,
+  "cost": 64617347.42530602
+ },
+ {
+  "element": "ML4n80",
+  "rule": "exact",
+  "N": 3,
+  "dofs": 7174,
+  "rel_error": 5.290288330872528e-05,
+  "modes": 11,
+  "lambda_max": 100834.2532515912,
+  "work_per_step": 1036800,
+  "cost": 329229719.29950637
+ },
+ {
+  "element": "ML4n80",
+  "rule": "exact",
+  "N": 4,
+  "dofs": 16461,
+  "rel_error": 2.9798051217611032e-06,
+  "modes": 11,
+  "lambda_max": 180468.46689933556,
+  "work_per_step": 2457600,
+  "cost": 1044027318.6699862
+ },
+ {
+  "element": "ML4n80",
+  "rule": "exact",
+  "N": 5,
+  "dofs": 31526,
+  "rel_error": 2.826054765758812e-07,
+  "modes": 11,
+  "lambda_max": 283053.90011463,
+  "work_per_step": 4800000,
+  "cost": 2553734884.1728024
+ }
+]

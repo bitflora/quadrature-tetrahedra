@@ -1,0 +1,251 @@
+250 patterns, equations 23
+100 dof 1 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  13s
+103 dof 1 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  13s
+102 dof 1 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  13s
+101 dof 2 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  14s
+101 dof 0 Em Ep Ep F1 F3 F6 I1 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  16s
+102 dof 0 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  16s
+99 dof 0 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  16s
+103 dof 0 Em Ep Ep F1 F3 F6 I1 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  16s
+97 dof 0 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  16s
+103 dof 2 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  15s
+104 dof 1 Em Ep Ep F1 F3 F6 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  14s
+104 dof 0 Em Ep Ep F1 F3 F6 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  16s
+105 dof 1 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  14s
+105 dof 1 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  14s
+104 dof 0 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  17s
+104 dof 3 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  15s
+105 dof 2 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  15s
+105 dof 0 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I6 conv 0 valid 0 distinct 0  17s
+105 dof 4 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  16s
+106 dof 0 Em Ep Ep F1 F3 F6 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  16s
+106 dof 1 Em Ep Ep F1 F3 F6 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  14s
+106 dof 2 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  15s
+106 dof 3 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  15s
+106 dof 0 Em Ep Ep F3 F3 F6 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  17s
+107 dof 0 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I6 I6 conv 0 valid 0 distinct 0  16s
+107 dof 0 Em Ep Ep F1 F3 F6 I1 I4 I4 I12 I12 conv 0 valid 0 distinct 0  17s
+107 dof 0 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I12 conv 0 valid 0 distinct 0  16s
+107 dof 1 Em Ep Ep F1 F3 F6 I1 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  15s
+107 dof 1 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  14s
+107 dof 2 Em Ep Ep F1 F3 F6 I1 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  15s
+107 dof 3 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  15s
+107 dof 4 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  16s
+108 dof 0 Em Ep Ep F1 F3 F6 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  16s
+108 dof 1 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  14s
+108 dof 0 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  17s
+108 dof 0 Em Ep Ep F3 F3 F6 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  17s
+108 dof 2 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  15s
+108 dof 2 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  15s
+108 dof 3 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  15s
+108 dof 5 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  15s
+109 dof 1 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  14s
+109 dof 1 Em Ep Ep F1 F3 F6 I1 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  14s
+109 dof 0 Em Ep Ep F1 F3 F3 F6 I1 I4 I6 I6 I6 conv 0 valid 0 distinct 0  16s
+109 dof 0 Em Ep Ep F1 F3 F6 I1 I4 I6 I12 I12 conv 0 valid 0 distinct 0  16s
+109 dof 0 Em Ep Ep F3 F3 F6 I1 I4 I4 I6 I12 conv 0 valid 0 distinct 0  16s
+109 dof 1 Em Ep Ep F3 F3 F6 I1 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  14s
+109 dof 2 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  14s
+109 dof 3 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  14s
+109 dof 3 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  15s
+109 dof 4 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  15s
+109 dof 6 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  16s
+110 dof 0 Em Ep Ep F1 F3 F6 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  16s
+110 dof 0 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I12 conv 0 valid 0 distinct 0  16s
+110 dof 0 Em Ep Ep F1 F6 F6 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  16s
+110 dof 1 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  13s
+110 dof 1 Em Ep Ep F1 F3 F6 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  14s
+110 dof 0 Em Ep Ep F3 F3 F6 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  16s
+110 dof 1 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  14s
+110 dof 2 Em Ep Ep F1 F3 F6 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  14s
+110 dof 2 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  14s
+110 dof 3 Em Ep Ep F1 F3 F6 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  15s
+110 dof 4 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  16s
+110 dof 5 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  16s
+111 dof 0 Em Ep Ep F1 F3 F3 F6 I1 I6 I6 I6 I6 conv 0 valid 0 distinct 0  15s
+111 dof 0 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I24 conv 0 valid 0 distinct 0  16s
+111 dof 0 Em Ep Ep F1 F3 F6 I1 I6 I6 I12 I12 conv 0 valid 0 distinct 0  16s
+111 dof 0 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I12 conv 0 valid 0 distinct 0  16s
+111 dof 1 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I12 conv 0 valid 0 distinct 0  13s
+111 dof 1 Em Ep Ep F1 F3 F6 I1 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  14s
+111 dof 0 Em Ep Ep F3 F3 F6 I1 I4 I6 I6 I12 conv 0 valid 0 distinct 0  16s
+111 dof 1 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  14s
+111 dof 1 Em Ep Ep F3 F3 F6 I1 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  14s
+111 dof 2 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  14s
+111 dof 2 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  14s
+111 dof 2 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  15s
+111 dof 3 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  15s
+111 dof 3 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  15s
+111 dof 4 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  16s
+111 dof 5 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  16s
+111 dof 6 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  17s
+112 dof 0 Em Ep Ep F1 F3 F3 F6 I4 I4 I6 I12 conv 0 valid 0 distinct 0  16s
+112 dof 0 Em Ep Ep F1 F6 F6 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  16s
+112 dof 1 Em Ep Ep F1 F3 F3 F6 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  14s
+112 dof 1 Em Ep Ep F1 F3 F6 I4 I4 I6 I12 I12 conv 0 valid 0 distinct 0  14s
+112 dof 0 Em Ep Ep F3 F3 F3 F6 I4 I4 I4 I6 conv 0 valid 0 distinct 0  16s
+112 dof 1 Em Ep Ep F3 F3 F6 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  14s
+112 dof 2 Em Ep Ep F1 F3 F6 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  15s
+112 dof 2 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  14s
+112 dof 2 Em Ep Ep F3 F3 F6 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  15s
+112 dof 3 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  15s
+112 dof 4 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  15s
+112 dof 4 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  16s
+112 dof 5 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  15s
+113 dof 0 Em Ep Ep F1 F3 F6 I1 I4 I4 I6 I24 conv 0 valid 0 distinct 0  16s
+113 dof 0 Em Ep Ep F1 F3 F3 F3 F6 I1 I4 I4 I6 conv 0 valid 0 distinct 0  16s
+113 dof 0 Em Ep Ep F1 F6 F6 I1 I4 I4 I6 I12 conv 0 valid 0 distinct 0  16s
+113 dof 0 Em Ep Ep F3 F3 F6 I1 I6 I6 I6 I12 conv 0 valid 0 distinct 0  16s
+113 dof 1 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I6 I12 conv 0 valid 0 distinct 0  14s
+113 dof 0 Em Ep Ep F3 F6 F6 I1 I4 I4 I4 I6 conv 0 valid 0 distinct 0  16s
+113 dof 1 Em Ep Ep F1 F6 F6 I1 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  14s
+113 dof 1 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I4 I6 conv 0 valid 0 distinct 0  14s
+113 dof 2 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  15s
+113 dof 2 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  14s
+113 dof 2 Em Ep Ep F1 F3 F6 I1 I4 I4 I6 I12 I12 conv 0 valid 0 distinct 0  15s
+113 dof 3 Em Ep Ep F1 F3 F6 I1 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  15s
+113 dof 3 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  16s
+113 dof 3 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  15s
+113 dof 4 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  16s
+113 dof 5 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  15s
+113 dof 5 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  15s
+113 dof 6 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  16s
+114 dof 0 Em Ep Ep F1 F3 F3 F6 I4 I6 I6 I12 conv 0 valid 0 distinct 0  16s
+114 dof 0 Em Ep Ep F1 F3 F6 I4 I12 I12 I12 conv 0 valid 0 distinct 0  16s
+114 dof 0 Em Ep Ep F1 F6 F6 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  15s
+114 dof 0 Em Ep Ep F3 F3 F6 I4 I4 I12 I12 conv 0 valid 0 distinct 0  15s
+114 dof 0 Em Ep Ep F3 F3 F3 F6 I4 I4 I6 I6 conv 0 valid 0 distinct 0  16s
+114 dof 1 Em Ep Ep F1 F3 F3 F6 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  14s
+114 dof 1 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I24 conv 0 valid 0 distinct 0  13s
+114 dof 1 Em Ep Ep F1 F3 F6 I4 I6 I6 I12 I12 conv 0 valid 0 distinct 0  14s
+114 dof 1 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  14s
+114 dof 1 Em Ep Ep F3 F3 F6 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  14s
+114 dof 2 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  14s
+114 dof 2 Em Ep Ep F1 F3 F6 I4 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  14s
+114 dof 2 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  15s
+114 dof 2 Em Ep Ep F3 F3 F6 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  15s
+114 dof 3 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  14s
+114 dof 3 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  14s
+114 dof 3 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  14s
+114 dof 4 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  14s
+114 dof 5 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  13s
+114 dof 4 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  14s
+114 dof 6 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  15s
+115 dof 0 Em Ep Ep F1 F3 F3 F3 F6 I1 I4 I6 I6 conv 0 valid 0 distinct 0  15s
+114 dof 7 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  15s
+115 dof 0 Em Ep Ep F1 F3 F3 F6 I1 I4 I12 I12 conv 0 valid 0 distinct 0  15s
+115 dof 0 Em Ep Ep F1 F3 F6 I1 I4 I6 I6 I24 conv 0 valid 0 distinct 0  14s
+115 dof 0 Em Ep Ep F1 F6 F6 I1 I4 I6 I6 I12 conv 0 valid 0 distinct 0  15s
+115 dof 1 Em Ep Ep F1 F3 F3 F6 I1 I4 I6 I6 I12 conv 0 valid 0 distinct 0  13s
+115 dof 0 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I12 conv 0 valid 0 distinct 0  15s
+115 dof 0 Em Ep Ep F3 F6 F6 I1 I4 I4 I6 I6 conv 0 valid 0 distinct 0  15s
+115 dof 1 Em Ep Ep F1 F3 F6 I1 I4 I12 I12 I12 conv 0 valid 0 distinct 0  12s
+115 dof 1 Em Ep Ep F3 F3 F6 I1 I4 I4 I12 I12 conv 0 valid 0 distinct 0  12s
+115 dof 1 Em Ep Ep F1 F6 F6 I1 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  12s
+115 dof 1 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I6 I6 conv 0 valid 0 distinct 0  13s
+115 dof 2 Em Ep Ep F1 F3 F3 F6 I1 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  13s
+115 dof 2 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I24 conv 0 valid 0 distinct 0  13s
+115 dof 2 Em Ep Ep F1 F3 F6 I1 I4 I6 I6 I12 I12 conv 0 valid 0 distinct 0  13s
+115 dof 2 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  13s
+115 dof 2 Em Ep Ep F3 F3 F6 I1 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  13s
+115 dof 3 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  14s
+115 dof 3 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  14s
+115 dof 3 Em Ep Ep F1 F3 F6 I1 I4 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  14s
+115 dof 3 Em Ep Ep F3 F3 F6 I1 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  15s
+115 dof 4 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  15s
+115 dof 4 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  15s
+115 dof 4 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  15s
+115 dof 5 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  15s
+115 dof 5 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  15s
+115 dof 6 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  15s
+115 dof 7 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  15s
+115 dof 8 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  15s
+116 dof 0 Em Ep Ep F1 F3 F3 F6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  15s
+116 dof 0 Em Ep Ep F1 F3 F6 F6 I4 I4 I4 I6 conv 0 valid 0 distinct 0  14s
+116 dof 0 Em Ep Ep F1 F3 F6 I6 I12 I12 I12 conv 0 valid 0 distinct 0  14s
+116 dof 1 Em Ep Ep F1 F3 F3 F3 F6 I4 I4 I4 I6 conv 0 valid 0 distinct 0  12s
+116 dof 0 Em Ep Ep F3 F3 F3 F6 I4 I6 I6 I6 conv 0 valid 0 distinct 0  14s
+116 dof 0 Em Ep Ep F3 F3 F6 I4 I6 I12 I12 conv 0 valid 0 distinct 0  14s
+116 dof 1 Em Ep Ep F1 F3 F6 I4 I4 I4 I6 I24 conv 0 valid 0 distinct 0  12s
+116 dof 1 Em Ep Ep F1 F3 F6 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  12s
+116 dof 1 Em Ep Ep F1 F6 F6 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  12s
+116 dof 1 Em Ep Ep F3 F3 F6 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  12s
+116 dof 1 Em Ep Ep F3 F6 F6 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  12s
+116 dof 2 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  12s
+116 dof 2 Em Ep Ep F1 F6 F6 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  12s
+116 dof 3 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  11s
+116 dof 2 Em Ep Ep F3 F3 F3 F6 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  11s
+116 dof 3 Em Ep Ep F1 F3 F6 I4 I4 I4 I6 I12 I12 conv 0 valid 0 distinct 0  11s
+116 dof 3 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  9s
+116 dof 4 Em Ep Ep F1 F3 F6 I4 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  9s
+116 dof 4 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  9s
+116 dof 4 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  9s
+116 dof 5 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  9s
+116 dof 6 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  9s
+116 dof 6 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  9s
+116 dof 7 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  9s
+117 dof 0 Em Ep Ep F1 F3 F3 F3 F6 I1 I6 I6 I6 conv 0 valid 0 distinct 0  9s
+117 dof 0 Em Ep Ep F1 F3 F3 F6 I1 I6 I12 I12 conv 0 valid 0 distinct 0  9s
+117 dof 0 Em Ep Ep F1 F6 F6 I1 I6 I6 I6 I12 conv 0 valid 0 distinct 0  9s
+117 dof 0 Em Ep Ep F1 F3 F6 I1 I6 I6 I6 I24 conv 0 valid 0 distinct 0  10s
+117 dof 0 Em Ep Ep F3 F3 F3 F6 I1 I4 I6 I12 conv 0 valid 0 distinct 0  10s
+117 dof 1 Em Ep Ep F1 F3 F3 F6 I1 I6 I6 I6 I12 conv 0 valid 0 distinct 0  8s
+117 dof 1 Em Ep Ep F1 F3 F6 F6 I1 I4 I4 I4 I6 conv 0 valid 0 distinct 0  8s
+117 dof 1 Em Ep Ep F1 F3 F6 I1 I6 I12 I12 I12 conv 0 valid 0 distinct 0  8s
+117 dof 0 Em Ep Ep F3 F6 F6 I1 I4 I6 I6 I6 conv 0 valid 0 distinct 0  10s
+117 dof 1 Em Ep Ep F3 F3 F3 F6 I1 I4 I6 I6 I6 conv 0 valid 0 distinct 0  9s
+117 dof 1 Em Ep Ep F3 F3 F6 I1 I4 I6 I12 I12 conv 0 valid 0 distinct 0  9s
+117 dof 2 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I6 I24 conv 0 valid 0 distinct 0  8s
+117 dof 2 Em Ep Ep F1 F3 F3 F3 F6 I1 I4 I4 I4 I6 conv 0 valid 0 distinct 0  8s
+117 dof 2 Em Ep Ep F1 F3 F6 I1 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  8s
+117 dof 2 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  8s
+117 dof 2 Em Ep Ep F3 F3 F6 I1 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  8s
+117 dof 3 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  8s
+117 dof 2 Em Ep Ep F3 F6 F6 I1 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  8s
+117 dof 3 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  7s
+117 dof 3 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  8s
+117 dof 4 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  8s
+117 dof 4 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  8s
+117 dof 4 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I6 I12 I12 conv 0 valid 0 distinct 0  10s
+117 dof 5 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  8s
+117 dof 5 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  8s
+117 dof 5 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  8s
+117 dof 6 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  8s
+117 dof 7 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  8s
+117 dof 7 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  8s
+117 dof 8 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  9s
+118 dof 0 Em Ep Ep F1 F3 F3 F3 F6 I4 I4 I12 conv 0 valid 0 distinct 0  9s
+118 dof 0 Em Ep Ep F1 F3 F6 F6 I4 I4 I6 I6 conv 0 valid 0 distinct 0  8s
+118 dof 0 Em Ep Ep F1 F6 F6 I4 I4 I12 I12 conv 0 valid 0 distinct 0  8s
+118 dof 0 Em Ep Ep F1 F3 F6 I4 I4 I12 I24 conv 0 valid 0 distinct 0  8s
+118 dof 0 Em Ep Ep F3 F3 F3 F6 I6 I6 I6 I6 conv 0 valid 0 distinct 0  8s
+118 dof 0 Em Ep Ep F3 F3 F6 I4 I4 I4 I24 conv 0 valid 0 distinct 0  8s
+118 dof 1 Em Ep Ep F1 F3 F3 F3 F6 I4 I4 I6 I6 conv 0 valid 0 distinct 0  7s
+118 dof 0 Em Ep Ep F3 F3 F6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  9s
+118 dof 1 Em Ep Ep F1 F3 F3 F6 I4 I4 I12 I12 conv 0 valid 0 distinct 0  7s
+118 dof 0 Em Ep Ep F3 F6 F6 I4 I4 I4 I12 conv 0 valid 0 distinct 0  9s
+118 dof 1 Em Ep Ep F1 F3 F6 I4 I4 I6 I6 I24 conv 0 valid 0 distinct 0  6s
+118 dof 1 Em Ep Ep F3 F3 F3 F6 I4 I4 I4 I12 conv 0 valid 0 distinct 0  7s
+118 dof 1 Em Ep Ep F1 F6 F6 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  7s
+118 dof 1 Em Ep Ep F3 F3 F6 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  7s
+118 dof 1 Em Ep Ep F3 F6 F6 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  7s
+118 dof 2 Em Ep Ep F1 F3 F3 F6 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  8s
+118 dof 2 Em Ep Ep F3 F3 F3 F6 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  7s
+118 dof 2 Em Ep Ep F1 F3 F6 I4 I4 I12 I12 I12 conv 0 valid 0 distinct 0  8s
+118 dof 2 Em Ep Ep F1 F6 F6 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  8s
+118 dof 2 Em Ep Ep F3 F3 F6 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  7s
+118 dof 3 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I24 conv 0 valid 0 distinct 0  7s
+118 dof 3 Em Ep Ep F1 F3 F3 F6 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  7s
+118 dof 3 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  8s
+118 dof 3 Em Ep Ep F1 F3 F6 I4 I4 I6 I6 I12 I12 conv 0 valid 0 distinct 0  8s
+118 dof 3 Em Ep Ep F3 F3 F6 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  7s
+118 dof 4 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  8s
+118 dof 4 Em Ep Ep F3 F3 F6 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  7s
+118 dof 4 Em Ep Ep F1 F3 F6 I4 I4 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  8s
+118 dof 4 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  8s
+118 dof 5 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  8s
+118 dof 5 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  8s
+118 dof 6 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  7s
+118 dof 5 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  7s
+118 dof 6 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  6s
+118 dof 7 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  6s

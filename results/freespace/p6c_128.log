@@ -1,0 +1,281 @@
+1405 patterns, equations 23
+128 dof 7 Em Ep Ep F1 F3 F3 F3 F6 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  5s
+128 dof 7 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I4 I6 I24 conv 0 valid 0 distinct 0  5s
+128 dof 7 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  5s
+128 dof 7 Em Ep Ep F1 F3 F6 I4 I4 I4 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  6s
+128 dof 7 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+128 dof 8 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  4s
+128 dof 7 Em Ep Ep F3 F6 F6 I4 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  5s
+128 dof 8 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+128 dof 8 Em Ep Ep F3 F3 F3 F6 I4 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  4s
+128 dof 9 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+128 dof 9 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I4 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+128 dof 9 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  4s
+129 dof 7 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+129 dof 7 Em Ep Ep F1 F3 F6 F6 I1 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  4s
+129 dof 7 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+129 dof 7 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I6 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+129 dof 8 Em Ep Ep F1 F3 F3 F3 F6 I1 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  4s
+129 dof 7 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+129 dof 8 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I4 I6 I24 conv 0 valid 0 distinct 0  4s
+129 dof 8 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+129 dof 8 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  4s
+129 dof 8 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+129 dof 8 Em Ep Ep F3 F6 F6 I1 I4 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  4s
+129 dof 9 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  4s
+129 dof 9 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+129 dof 9 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  4s
+130 dof 7 Em Ep Ep F1 F3 F3 F3 F6 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+130 dof 7 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  4s
+130 dof 7 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I6 I6 I24 conv 0 valid 0 distinct 0  4s
+130 dof 7 Em Ep Ep F1 F3 F6 I4 I4 I6 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  4s
+130 dof 7 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+130 dof 7 Em Ep Ep F3 F3 F3 F6 I4 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  4s
+130 dof 7 Em Ep Ep F3 F3 F6 I4 I4 I4 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+130 dof 7 Em Ep Ep F3 F6 F6 I4 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+130 dof 8 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+130 dof 8 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+130 dof 8 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+130 dof 8 Em Ep Ep F3 F3 F3 F6 I4 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+130 dof 8 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  4s
+130 dof 9 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+130 dof 9 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  5s
+130 dof 9 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I6 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+131 dof 7 Em Ep Ep F1 F3 F3 F3 F6 I1 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  4s
+131 dof 7 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+131 dof 7 Em Ep Ep F1 F3 F6 F6 I1 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+131 dof 7 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I12 I24 conv 0 valid 0 distinct 0  4s
+131 dof 7 Em Ep Ep F1 F3 F6 I1 I4 I4 I6 I6 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+131 dof 7 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  4s
+131 dof 7 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+131 dof 7 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I4 I4 I24 conv 0 valid 0 distinct 0  4s
+131 dof 7 Em Ep Ep F3 F6 F6 I1 I4 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  4s
+131 dof 7 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I6 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+131 dof 8 Em Ep Ep F1 F3 F3 F3 F6 I1 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+131 dof 8 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  4s
+131 dof 8 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I6 I6 I24 conv 0 valid 0 distinct 0  4s
+131 dof 8 Em Ep Ep F1 F3 F6 I1 I4 I4 I6 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  4s
+131 dof 8 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+131 dof 8 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  4s
+131 dof 8 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+131 dof 8 Em Ep Ep F3 F6 F6 I1 I4 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+131 dof 9 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+131 dof 9 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+131 dof 9 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+131 dof 9 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+131 dof 9 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  4s
+132 dof 7 Em Ep Ep F1 F3 F3 F3 F6 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+132 dof 7 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+132 dof 7 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I6 I6 I6 I24 conv 0 valid 0 distinct 0  4s
+132 dof 7 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+132 dof 7 Em Ep Ep F3 F3 F3 F6 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  4s
+132 dof 7 Em Ep Ep F3 F6 F6 I4 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+132 dof 8 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+132 dof 8 Em Ep Ep F1 F3 F6 F6 I4 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  4s
+132 dof 8 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I6 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+132 dof 8 Em Ep Ep F3 F3 F3 F6 I4 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+132 dof 9 Em Ep Ep F1 F3 F3 F3 F6 I4 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  4s
+132 dof 8 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I4 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+132 dof 9 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I4 I4 I6 I24 conv 0 valid 0 distinct 0  4s
+132 dof 9 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+132 dof 9 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  4s
+132 dof 9 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+133 dof 7 Em Ep Ep F1 F3 F3 F3 F6 I1 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  4s
+133 dof 7 Em Ep Ep F1 F3 F6 F6 I1 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+133 dof 7 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I6 I12 I24 conv 0 valid 0 distinct 0  5s
+133 dof 7 Em Ep Ep F1 F3 F6 I1 I4 I6 I6 I6 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+133 dof 7 Em Ep Ep F3 F3 F3 F3 F6 I1 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  4s
+133 dof 7 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+133 dof 7 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I4 I6 I24 conv 0 valid 0 distinct 0  4s
+133 dof 7 Em Ep Ep F3 F3 F6 I1 I4 I4 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+133 dof 7 Em Ep Ep F3 F6 F6 I1 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  4s
+133 dof 8 Em Ep Ep F1 F3 F3 F3 F6 I1 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+133 dof 8 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I4 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+133 dof 8 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I6 I6 I6 I24 conv 0 valid 0 distinct 0  4s
+133 dof 8 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+133 dof 8 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  4s
+133 dof 8 Em Ep Ep F3 F6 F6 I1 I4 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+133 dof 9 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+133 dof 9 Em Ep Ep F1 F3 F6 F6 I1 I4 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  4s
+133 dof 9 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I6 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+133 dof 9 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+134 dof 7 Em Ep Ep F1 F3 F3 F3 F6 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+133 dof 9 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I4 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+134 dof 7 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I4 I4 I24 conv 0 valid 0 distinct 0  4s
+134 dof 7 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I6 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+134 dof 7 Em Ep Ep F1 F3 F6 F6 I4 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  4s
+134 dof 7 Em Ep Ep F1 F3 F6 I4 I4 I4 I6 I6 I6 I6 I24 conv 0 valid 0 distinct 0  4s
+134 dof 7 Em Ep Ep F1 F6 F6 I4 I4 I4 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+134 dof 7 Em Ep Ep F3 F3 F3 F6 I4 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+134 dof 7 Em Ep Ep F3 F6 F6 I4 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+134 dof 7 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+134 dof 8 Em Ep Ep F1 F3 F3 F3 F6 I4 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  4s
+134 dof 8 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+134 dof 8 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I4 I12 I24 conv 0 valid 0 distinct 0  4s
+134 dof 8 Em Ep Ep F1 F3 F6 F6 I4 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+134 dof 8 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  4s
+134 dof 8 Em Ep Ep F1 F3 F6 I4 I4 I4 I6 I6 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+134 dof 8 Em Ep Ep F3 F3 F3 F6 I4 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+134 dof 8 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I4 I4 I4 I24 conv 0 valid 0 distinct 0  4s
+134 dof 8 Em Ep Ep F3 F6 F6 I4 I4 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  4s
+134 dof 8 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I6 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+134 dof 9 Em Ep Ep F1 F3 F3 F3 F6 I4 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+134 dof 9 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  4s
+134 dof 9 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I4 I6 I6 I24 conv 0 valid 0 distinct 0  4s
+134 dof 9 Em Ep Ep F1 F3 F6 I4 I4 I4 I6 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+134 dof 9 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+134 dof 9 Em Ep Ep F3 F3 F3 F6 I4 I4 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  4s
+134 dof 9 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+134 dof 9 Em Ep Ep F3 F6 F6 I4 I4 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+135 dof 7 Em Ep Ep F1 F3 F3 F3 F6 I1 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+135 dof 7 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+135 dof 7 Em Ep Ep F1 F3 F6 F6 I1 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+135 dof 7 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I4 I4 I24 conv 0 valid 0 distinct 0  4s
+135 dof 7 Em Ep Ep F1 F3 F6 I1 I6 I6 I6 I6 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+135 dof 7 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I6 I6 I12 I24 conv 0 valid 0 distinct 0  6s
+135 dof 7 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I6 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+135 dof 7 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  4s
+135 dof 7 Em Ep Ep F3 F3 F3 F3 F6 I1 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  5s
+135 dof 7 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I6 I6 I24 conv 0 valid 0 distinct 0  4s
+135 dof 7 Em Ep Ep F3 F6 F6 I1 I4 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+135 dof 7 Em Ep Ep F3 F3 F6 I1 I4 I6 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+135 dof 8 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I4 I4 I4 I24 conv 0 valid 0 distinct 0  4s
+135 dof 8 Em Ep Ep F1 F3 F3 F3 F6 I1 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  5s
+135 dof 8 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I6 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+135 dof 8 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I6 I6 I6 I6 I24 conv 0 valid 0 distinct 0  4s
+135 dof 8 Em Ep Ep F1 F3 F6 F6 I1 I4 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  5s
+135 dof 8 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+135 dof 8 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+135 dof 8 Em Ep Ep F3 F6 F6 I1 I4 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+135 dof 8 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+135 dof 9 Em Ep Ep F1 F3 F3 F3 F6 I1 I4 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  4s
+135 dof 9 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+135 dof 9 Em Ep Ep F1 F3 F6 F6 I1 I4 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+135 dof 9 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I4 I12 I24 conv 0 valid 0 distinct 0  4s
+135 dof 9 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I6 I6 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+135 dof 9 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  4s
+135 dof 9 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I4 I4 I4 I24 conv 0 valid 0 distinct 0  4s
+135 dof 9 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+135 dof 9 Em Ep Ep F3 F6 F6 I1 I4 I4 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  4s
+135 dof 9 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I6 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+136 dof 7 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I4 I6 I24 conv 0 valid 0 distinct 0  4s
+136 dof 7 Em Ep Ep F1 F3 F3 F3 F3 F6 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  4s
+136 dof 7 Em Ep Ep F1 F3 F6 F6 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  4s
+136 dof 7 Em Ep Ep F1 F3 F3 F6 I4 I4 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+136 dof 7 Em Ep Ep F3 F3 F3 F6 I4 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+136 dof 7 Em Ep Ep F3 F3 F6 F6 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  4s
+136 dof 8 Em Ep Ep F1 F3 F3 F3 F6 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  4s
+136 dof 8 Em Ep Ep F1 F3 F6 F6 I4 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+136 dof 7 Em Ep Ep F3 F3 F6 I4 I4 I4 I6 I12 I12 I12 conv 0 valid 0 distinct 0  4s
+136 dof 8 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I6 I12 I24 conv 0 valid 0 distinct 0  4s
+136 dof 8 Em Ep Ep F3 F3 F3 F3 F6 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  4s
+136 dof 8 Em Ep Ep F1 F3 F6 I4 I4 I6 I6 I6 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+136 dof 8 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I4 I4 I6 I24 conv 0 valid 0 distinct 0  4s
+136 dof 8 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I4 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+136 dof 8 Em Ep Ep F3 F6 F6 I4 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  4s
+136 dof 9 Em Ep Ep F1 F3 F3 F3 F6 I4 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+136 dof 8 Em Ep Ep F3 F3 F6 I4 I4 I4 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+136 dof 9 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I4 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+136 dof 9 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I4 I6 I6 I6 I24 conv 0 valid 0 distinct 0  4s
+136 dof 9 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  4s
+136 dof 9 Em Ep Ep F3 F3 F3 F6 I4 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  4s
+136 dof 9 Em Ep Ep F3 F6 F6 I4 I4 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  4s
+137 dof 7 Em Ep Ep F1 F3 F3 F3 F6 I1 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  3s
+137 dof 7 Em Ep Ep F1 F3 F3 F6 F6 I1 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  3s
+137 dof 7 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I6 I12 I12 I12 conv 0 valid 0 distinct 0  4s
+137 dof 7 Em Ep Ep F1 F3 F6 I1 I4 I4 I6 I6 I6 I12 I24 conv 0 valid 0 distinct 0  4s
+137 dof 7 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I4 I6 I24 conv 0 valid 0 distinct 0  2s
+137 dof 7 Em Ep Ep F1 F6 F6 I1 I4 I4 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  3s
+137 dof 7 Em Ep Ep F3 F3 F3 F3 F6 I1 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  2s
+137 dof 7 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I4 I6 I12 I12 conv 0 valid 0 distinct 0  2s
+137 dof 7 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I6 I6 I6 I24 conv 0 valid 0 distinct 0  2s
+137 dof 7 Em Ep Ep F3 F6 F6 I1 I4 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  2s
+137 dof 8 Em Ep Ep F1 F3 F3 F3 F3 F6 I1 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  1s
+137 dof 8 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I4 I4 I4 I6 I24 conv 0 valid 0 distinct 0  1s
+137 dof 8 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  2s
+137 dof 8 Em Ep Ep F1 F3 F6 F6 I1 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  2s
+137 dof 8 Em Ep Ep F3 F3 F3 F6 I1 I4 I4 I4 I6 I6 I6 I12 conv 0 valid 0 distinct 0  2s
+137 dof 8 Em Ep Ep F3 F3 F6 F6 I1 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  2s
+137 dof 9 Em Ep Ep F1 F3 F3 F3 F6 I1 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  2s
+137 dof 9 Em Ep Ep F1 F3 F6 F6 I1 I4 I4 I4 I4 I4 I6 I6 I6 conv 0 valid 0 distinct 0  2s
+137 dof 8 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I6 I12 I12 I12 conv 0 valid 0 distinct 0  3s
+137 dof 9 Em Ep Ep F1 F3 F6 I1 I4 I4 I4 I4 I4 I6 I12 I24 conv 0 valid 0 distinct 0  3s
+137 dof 9 Em Ep Ep F1 F3 F6 I1 I4 I4 I6 I6 I6 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+137 dof 9 Em Ep Ep F1 F6 F6 I1 I4 I4 I4 I4 I4 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+137 dof 9 Em Ep Ep F3 F3 F3 F3 F6 I1 I4 I4 I4 I4 I4 I4 I6 conv 0 valid 0 distinct 0  5s
+137 dof 9 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I4 I4 I4 I6 I24 conv 0 valid 0 distinct 0  7s
+138 dof 7 Em Ep Ep F1 F3 F3 F3 F3 F6 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  5s
+137 dof 9 Em Ep Ep F3 F3 F6 I1 I4 I4 I4 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  6s
+137 dof 9 Em Ep Ep F3 F6 F6 I1 I4 I4 I4 I4 I4 I4 I6 I12 conv 0 valid 0 distinct 0  6s
+138 dof 7 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I6 I6 I24 conv 0 valid 0 distinct 0  4s
+138 dof 7 Em Ep Ep F1 F3 F3 F3 F6 I4 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  6s
+138 dof 7 Em Ep Ep F1 F3 F3 F6 I4 I6 I6 I6 I6 I12 I12 conv 0 valid 0 distinct 0  5s
+138 dof 7 Em Ep Ep F1 F3 F6 F6 I4 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  5s
+138 dof 7 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I12 I12 I24 conv 0 valid 0 distinct 0  5s
+138 dof 7 Em Ep Ep F3 F3 F3 F3 F6 I4 I4 I4 I4 I4 I12 conv 0 valid 0 distinct 0  4s
+138 dof 7 Em Ep Ep F3 F3 F3 F6 I4 I4 I6 I6 I6 I6 I12 conv 0 valid 0 distinct 0  5s
+138 dof 7 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I12 I12 I12 conv 0 valid 0 distinct 0  6s
+138 dof 7 Em Ep Ep F3 F3 F6 I4 I4 I4 I4 I4 I12 I24 conv 0 valid 0 distinct 0  4s
+138 dof 7 Em Ep Ep F3 F3 F6 F6 I4 I4 I4 I4 I4 I6 I6 conv 0 valid 0 distinct 0  4s
+138 dof 7 Em Ep Ep F3 F3 F6 I4 I4 I6 I6 I12 I12 I12 conv 0 valid 0 distinct 0  6s
+138 dof 7 Em Ep Ep F3 F6 F6 I4 I4 I4 I4 I4 I12 I12 conv 0 valid 0 distinct 0  6s
+138 dof 8 Em Ep Ep F1 F3 F3 F3 F6 I4 I4 I4 I4 I6 I6 I12 conv 0 valid 0 distinct 0  5s
+138 dof 8 Em Ep Ep F1 F3 F3 F6 I4 I4 I4 I4 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+138 dof 8 Em Ep Ep F1 F3 F6 F6 I4 I4 I4 I4 I6 I6 I6 I6 conv 0 valid 0 distinct 0  5s
+138 dof 8 Em Ep Ep F1 F6 F6 I4 I4 I4 I4 I4 I4 I4 I24 conv 0 valid 0 distinct 0  4s
+138 dof 8 Em Ep Ep F1 F3 F6 I4 I4 I4 I4 I6 I6 I12 I24 conv 0 valid 0 distinct 0  6s
+138 dof 8 Em Ep Ep F1 F3 F6 I4 I6 I6 I6 I6 I12 I12 I12 conv 0 valid 0 distinct 0  5s
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\timja\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 113, in spawn_main
+    new_handle = reduction.duplicate(pipe_handle,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\timja\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\reduction.py", line 79, in duplicate
+    return _winapi.DuplicateHandle(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\timja\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\timja\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 132, in _main
+    self = reduction.pickle.load(from_parent)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\timja\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\connection.py", line 1167, in rebuild_pipe_connection
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\timja\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    handle = dh.detach()
+             ^^^^^^^^^^^
+  File "C:\Users\timja\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\reduction.py", line 131, in detach
+    return _winapi.DuplicateHandle(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+    exitcode = _main(fd, parent_sentinel)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\timja\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 132, in _main
+    self = reduction.pickle.load(from_parent)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\timja\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\connection.py", line 1167, in rebuild_pipe_connection
+    handle = dh.detach()
+             ^^^^^^^^^^^
+  File "C:\Users\timja\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\reduction.py", line 131, in detach
+    return _winapi.DuplicateHandle(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "C:\Users\timja\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 122, in spawn_main
+    exitcode = _main(fd, parent_sentinel)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\timja\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\spawn.py", line 132, in _main
+    self = reduction.pickle.load(from_parent)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\timja\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\connection.py", line 1167, in rebuild_pipe_connection
+    handle = dh.detach()
+             ^^^^^^^^^^^
+  File "C:\Users\timja\AppData\Local\Programs\Python\Python312\Lib\multiprocessing\reduction.py", line 131, in detach
+    return _winapi.DuplicateHandle(
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 5] Access is denied

@@ -1899,7 +1899,50 @@ Files:
 - Verification: `results/verify_spaceopt_n{272,298}_k8.log`, `results/stiffness/verify_F32.log`.
 - Meshes: `results/mesh_F32{,b}.sh`, `results/meshhp_F32.sh`, `results/mesh_F32.times`, `results/meshhp_F32.times`, `results/cost_ML6n{298,272}K8_ch248_N*.{json,log}`, `results/meshhp_ML6n272K8_ch248_N{6,7}.{json,log}`, `results/cost_table_F32.json`.
 
+## F33. Free-space search: a 72-node degree-5 and a 44-node degree-4 element exist (proven rules); ML5n106 is the cheapest element below about 8e-9 (numerical costs)
+
+This follows up the prior-art check: applying the space-as-variable idea to the 45-node degree-4 SBP node set of Hicken, Del Rey Fernandez and Zingg (2016) gave a valid element below our 60-node "minimum". All earlier searches fixed the polynomial space first.
+
+**Existence criterion** (proof in the docstring of `src/certify_freespace.py`; not independently reviewed). A positive S4-invariant rule with distinct nodes carries a conforming degree-p element with the accuracy condition if it is exact on P_{2p-2}, has at least p+1 nodes per closed edge, and P_p is injective on the closed-face nodes and on all nodes. The remaining functions are bubbles of high enough degree. So the search needs only 9 / 15 / 23 invariant equations at p = 4 / 5 / 6.
+
+**Smallest elements found** (`src/freespace_search.py`, multi-start LM over all node patterns within its orbit-count caps):
+
+| Degree | Before | Now | Interior/face pattern | Coverage below it |
+|---|---:|---:|---|---|
+| 4 | 60 (45 from the SBP nodes) | **44** | edge 3, F3, I4 I6 | no solution at 39-43 nodes (4,096 starts per pattern) |
+| 5 | 115 | **72** | edge 4, F3 F3, I4 I4 I12 | no solution at 64-71 nodes (4,096 starts per pattern) |
+| 6 | 238 | none found | | nothing to 118 nodes (4,096 starts), nor at 119-150 with at most 6 free parameters (2,048 starts); no edge enrichment tried |
+
+"No solution" is a failed search, not a proof. Certified (Krawczyk radius 1e-40, positivity, distinctness, both ranks): ML4n44, ML4n62, ML5n72, ML5n106, ML5n107 (`results/freespace/cert_*.json`).
+
+**The smallest elements are not the cheapest.** With a plain P_p face trace the dispersion constant barely depends on nodes or space (about 1.9e-9 at degree 5, against 7.8e-12 for ML5n129q-R at kh 1.5), so ML5n72 scores about 3x worse than ML5n129q-R. Enriched edges and faces are needed. Nodes and space were therefore optimized together (`src/freespace_joint.py`: ES along the rule's solution family, L-BFGS with analytic gradients over all equivariant admissible perturbations, face functions included).
+
+Cost at equal error (`cost_table_F33.json`; exact stiffness for the new elements; * = extrapolated):
+
+| Error | ML4n62 | ML4n88d-SR + A91 | ML5n106 | ML5n107 | ML5n129q-R |
+|---|---:|---:|---:|---:|---:|
+| 1e-3 | **2.8e7** | 5.0e7 | 6.2e7* | 1.5e8* | 1.9e8* |
+| 1e-4 | **8.4e7** | 9.8e7 | 1.6e8* | 3.4e8* | 4.1e8* |
+| 1e-5 | 2.8e8 | **1.9e8** | 3.9e8* | 7.9e8 | 9.1e8* |
+| 1e-6 | 9.0e8 | **4.5e8** | 9.8e8 | 1.8e9 | 2.0e9 |
+| 1e-7 | 2.9e9* | **1.5e9** | 2.5e9 | 4.0e9 | 4.4e9 |
+| 1e-8 | 9.5e9* | **5.9e9** | 6.1e9 | 8.3e9 | 9.3e9 |
+| 3e-9 | 1.8e10* | 1.2e10 | **9.8e9** | 1.2e10* | 1.3e10 |
+| 1e-9 | 3.1e10* | 2.1e10 | **1.5e10*** | 1.6e10* | 1.9e10 |
+
+- ML5n106 (edge 5, F1 F6 F6, I4 I4 I12; lambda_max 2,842 against 22,978) is measured at N = 4-8, down to 1.03e-9. It costs 0.49-0.8x ML5n129q-R, and the degree-4/5 crossover moves from 1.6-1.8e-9 to about 8e-9. Four seeds reached the same score within 1%.
+- ML5n107 (F1 F3 F3 F6, I1 I4 I4 I12) was still improving when stopped; its kh 1.5 score is lower (378 against 456).
+- At degree 4 no smaller element beat ML4n88d-SR + A91 between 1e-5 and 1e-8. ML4n62 is cheaper above about 5e-5. The 77-81 node elements were still improving when stopped (scores 86-117 against 67).
+
+**Status.** The final spaces are float and verified at random points (`freespace_verify.py`: nodal, trace, equivariance, P_p and accuracy errors at most 1.2e-12), not certified; existence of some space at these nodes is proven. No stiffness rule was sought for any new element, and degree 6 needs a stronger search.
+
+**Consequence for the paper.** "Nothing below 60 nodes", "no degree-five element below 115 nodes" and the equation-deficit explanation hold only for prescribed spaces. The best degree-5 element, the crossover and the cost table change.
+
+Files: `src/freespace_{search,opt,rank,joint,mesh,show,verify}.py`, `src/certify_freespace.py`; `results/freespace/` (`best_*.json` elements with nodes, weights and nodal basis; `cert_*.json`; `mesh_*.json`; `rules_summary.jsonl`, `joint_summary.jsonl`; search logs). Raw search output is on disk only.
+
 ## Open
+
+- F33: not tried: stiffness rules for ML5n106/ML4n62, a converged ML5n107, richer degree-5 faces above 111 nodes, longer degree-4 runs at 77-88 nodes, and a stronger degree-6 search (edge enrichment, over 150 nodes). F33 supersedes the "best pair" statements below for degree 5.
 
 - F29/F30: ML4n88d-SR + A91 (degree 4, cheapest to 1.6–1.8e-9) and ML5n129q-R (degree 5, below) are the current best pair. Both are fully proven: the spaces (F29), A91, and C6–C8 for ML4n88d-SR + A91 (F30). The costs are numerical. ML5n129q-R's objective was still falling (about 0.5% per 20 generations) at generation 300, and it stops at kh 2. Widening it to kh 3 does not pay (F31): the space falls back to ML5n129q-S's constants. The MPC203 degree-13 family (23 parameters) has not been searched. A rate-objective space for ML5n156a (no node certificate) or ML5n129q at kmax 5 (now seedable) has not been tried.
 - F22/F23/F28/F29: the degree-4/5 crossover is pinned at 1.6–1.8e-9 (F29/F30, ML5n129q-R; degree 4 measured to 2.3e-11 in F28).

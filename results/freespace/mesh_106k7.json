@@ -1,0 +1,35 @@
+[
+ {
+  "element": "ML5n106",
+  "rule": "exact",
+  "N": 3,
+  "dofs": 9613,
+  "rel_error": 1.8777603021158384e-05,
+  "modes": 11,
+  "lambda_max": 27557.772660543127,
+  "work_per_step": 1820232,
+  "cost": 302168230.6793833
+ },
+ {
+  "element": "ML5n106",
+  "rule": "exact",
+  "N": 4,
+  "dofs": 22057,
+  "rel_error": 1.1220472520001579e-06,
+  "modes": 11,
+  "lambda_max": 49333.29623186774,
+  "work_per_step": 4314624,
+  "cost": 958325450.3982793
+ },
+ {
+  "element": "ML5n106",
+  "rule": "exact",
+  "N": 5,
+  "dofs": 42241,
+  "rel_error": 1.1836895175143525e-07,
+  "modes": 11,
+  "lambda_max": 77356.42256173336,
+  "work_per_step": 8427000,
+  "cost": 2343803413.6979055
+ }
+]
