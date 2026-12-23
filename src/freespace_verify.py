@@ -15,7 +15,7 @@ mon = np.array([[np.prod(x ** np.array(m, float)) for m in map(tuple, np.array([
 VX = np.array([[np.prod(x ** np.array(m, float)) for m in __import__('mlcore').monomials(p, 4)] for x in el.X])
 q = np.array([[np.prod(x ** np.array(m, float)) for m in T.qs] for x in el.X]); w, v = np.linalg.eigh(np.einsum("aaij->ij", Sl) * 1.0)
 res = dict(n=el.n, dimU=int(np.linalg.matrix_rank(A, tol=1e-9)), nodal=float(np.abs(val(el.X) - np.eye(el.n)).max()), offface_trace=float(np.abs(B[off]).max()), equivariance=float(dev),
-           Pp_reproduction=float(np.abs(A.T @ VX - mon).max()), C3=float(np.abs(Phi @ T.Mom.T - el.W[:, None] * q).max()), rule=float(np.abs(el.moments()).max()), min_weight_times_n=float(el.W.min() * el.n),
+           Pp_reproduction=float(np.abs(A.T @ VX - mon).max()), C3=float(np.abs(Phi @ T.Mom0.T - el.W[:, None] * q).max()), rule=float(np.abs(el.moments()).max()), min_weight_times_n=float(el.W.min() * el.n),
            min_bary=float(el.X[el.X > 1e-12].min()), stiffness_null=[float(x) for x in w[:2] / w[-1]], lebesgue=float(np.abs(A).sum(0).max()))
 print(res)
 if a.out: json.dump(dict(r, verify=res, monomials="mlcore.monomials(D, 4), D = 4 + kmax, homogeneous", Phi=Phi.tolist(), nodes=el.X.tolist(), weights=el.W.tolist()), open(a.out, "w"))

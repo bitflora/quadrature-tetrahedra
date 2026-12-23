@@ -1940,9 +1940,60 @@ Cost at equal error (`cost_table_F33.json`; exact stiffness for the new elements
 
 Files: `src/freespace_{search,opt,rank,joint,mesh,show,verify}.py`, `src/certify_freespace.py`; `results/freespace/` (`best_*.json` elements with nodes, weights and nodal basis; `cert_*.json`; `mesh_*.json`; `rules_summary.jsonl`, `joint_summary.jsonl`; search logs). Raw search output is on disk only.
 
+## F34. Joint optimization with exact gradients: on the regular mesh degree 4 costs 0.35-0.56x the old best at 1e-8 to 1e-9, but on distorted cube meshes it is no better; degree 5 keeps a gain of 0.5-0.7x with 107 nodes (numerical)
+
+Follows F33. The question was whether the unconverged elements improve further, and whether a stiffness rule helps them.
+
+**Optimizer.** `src/freespace_grad.py` moves the nodes along the rule manifold by BFGS; the envelope theorem gives the node gradient without re-optimizing the space. `src/freespace_newton.py` optimizes the space by trust-region Newton with the exact Hessian (checked against differences of the gradient: 4e-5 to 8e-5). A stiffness rule can sit in the objective, with C8 imposed as linear constraints (`--rule`).
+
+**Three pitfalls met.**
+1. F33's objective used 7 directions. A strong optimizer exploits that (score 42 on those 7, 86-134 on others). It now uses 18 directions over the mesh's symmetry domain; held-out directions agree.
+2. kh must stay below pi (aliased branch). At degree 5, kh 1.5 is at the roundoff floor of the objective, so the final runs use kh 2 and 2.75.
+3. The Bloch score on the Kuhn mesh rewards error cancellation. Below the tuned band the constant rises again (88 nodes: score 15-17 at kh 1.5-3, 39 at kh 0.75, against 64 for ML4n88d-SR + A91), and mesh errors can dip by a sign change (ML5n107b: 1.5e-9 at N = 5, 1.8e-9 at N = 6; N = 5 is left out of the table).
+
+**Regular mesh, cost at equal error** (`src/freespace_table.py`, `cost_table_F34.json`; 11 Dirichlet modes; * = extrapolated):
+
+| Error | ML4n88h | ML4n77 + A91 | ML4n88d-SR + A91 | ML5n102 | ML5n107b | ML5n106 | ML5n129q-R |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1e-5 | 2.6e8 | 3.9e8 | 1.9e8 | 3.1e8* | 4.0e8* | 3.9e8* | 9.1e8* |
+| 1e-6 | 5.7e8 | 7.3e8 | 4.5e8 | 7.9e8 | 9.2e8* | 9.8e8 | 2.0e9 |
+| 1e-7 | 1.4e9 | 1.8e9 | 1.5e9 | 2.0e9 | 2.1e9 | 2.5e9 | 4.4e9 |
+| 1e-8 | 3.3e9 | 4.4e9 | 5.9e9 | 5.1e9* | 4.9e9 | 6.1e9 | 9.3e9 |
+| 3e-9 | 5.0e9 | 7.2e9 | 1.2e10 | 8.2e9* | 7.7e9 | 9.8e9 | 1.3e10 |
+| 1e-9 | 7.3e9 | 1.1e10* | 2.1e10 | 1.3e10* | 1.3e10 | 1.5e10* | 1.9e10 |
+
+ML4n88h has ML4n88d's node pattern with new nodes and a kmax 7 space, exact stiffness, lambda_max 2,127. ML4n77 uses the 91-point rule. On this mesh degree 4 is the cheapest measured degree down to about 6e-10.
+
+**Distorted meshes** (`src/freespace_irregular.py`: interior vertices moved by up to 0.1 h per axis, same meshes for every element; error, cost):
+
+| Element | N = 5, seed 1 | N = 5, seed 2 | N = 6, seed 1 | N = 6, seed 2 | N = 7, seed 1 | N = 8, seed 1 |
+|---|---|---|---|---|---|---|
+| ML4n88d-SR + A91 | 7.1e-8, 1.74e9 | | 2.3e-8, 3.54e9 | 3.0e-8, 3.89e9 | 5.1e-9, 7.0e9 | 1.5e-9, 1.21e10 |
+| ML4n88n | 2.0e-7, 1.60e9 | | 3.2e-8, 3.45e9 | 4.5e-8, 3.48e9 | 6.5e-9, 6.7e9 | 1.9e-9, 1.12e10 |
+| ML4n88h | 1.6e-7, 1.49e9 | | 6.2e-8, 3.12e9 | 8.2e-8, 3.28e9 | 1.4e-8, 6.1e9 | |
+| ML5n102 | 2.2e-7, 1.86e9 | 1.1e-7, 1.83e9 | 3.8e-8, 3.91e9 | | | |
+| ML5n106 (F33) | 1.8e-7, 2.43e9 | 8.1e-8, 2.52e9 | | | | |
+| ML5n107b | 2.4e-8, 4.66e9 | 6.2e-8, 4.77e9 | 4.0e-9, 9.95e9 | | 5.7e-10, 1.94e10 | |
+| ML5n129q-R | 1.6e-8, 1.05e10 | 2.0e-8, 1.06e10 | | | | |
+
+- **Degree 4:** the regular-mesh gain does not carry over to the cube at 0.1 h. ML4n88d-SR + A91 is cheaper at coarse and middle errors, and ML4n88n comes within 3-8% at 5e-9 to 2e-9 (scaled at rate 8) without overtaking it. At 0.2 h the 88-node element of the first pass (ML4n88g) has 0.73-0.75x the error of ML4n88d-SR + A91 at N = 5-6, for 0.93-0.95x the cost.
+- **Interior dispersion** on distorted periodic blocks (`src/freespace_supercell.py`, 2x2x2 cells, kh 2, 4 directions, 2 seeds): score 56 (ML4n88g) against 98 at 0.12 h, and 157 against 263 at 0.22 h, so 0.57-0.60x. The gain is therefore not only a lattice effect. The cube is two wavelengths wide, so a boundary effect is the likely reason it shows less there; this was not tested separately.
+- **Degree 5:** ML5n107b costs about 0.5x (seed 1) and 0.7x (seed 2) of ML5n129q-R at equal error at N = 5 (scaled at rate 10). ML5n106's F33 advantage also holds (about 0.4-0.55x at 0.1 h).
+- On these meshes degree 4 and degree 5 (ML5n107b) meet at about 6e-10 (ML4n88d-SR + A91 extrapolated from 1.5e-9).
+
+**Stiffness rules.** With A91 in the loop at kmax 5, ML4n77 scores 38 against 44 for exact stiffness at kmax 7; it still needs 0.005 as minimum weight times n (the floor). It loses to the 88-node elements with exact stiffness on both mesh families. No rule was tried at degree 5.
+
+**Status.** The rules of ML4n77, ML4n88{g,h,n}, ML5n102, ML5n107{a,b} are certified (`cert_*.json`, existence of an element). The final spaces are float and pass `freespace_verify.py` (all errors at most 2e-12). ML4n88g/h/n and ML5n107a had not converged when stopped; ML5n102 and ML5n107b had (independent starts within 1%). The pattern screens (122 at degree 4, 149 at degree 5) were stopped: too short to rank patterns.
+
+**Consequence.** The paper's degree-4 element survives as the robust choice; its degree-5 element is superseded by ML5n107b and ML5n106. Any cost claim should be shown on a distorted mesh too: scores and costs in F19-F33 are for the regular Kuhn mesh only.
+
+Files: `src/freespace_{grad,newton,band,irregular,supercell,import,table}.py`; `results/freespace/best_*.json` (elements), `cert_*.json`, `fin.log`, `jit.log`, `irr2.log`, `cube.log`, `next.log`, `supercell.log` (in that last file the ML5n106 and ML5n129q-R lines at 0.22 are invalid: node-matching ties, fixed, reruns in `next.log`).
+
 ## Open
 
-- F33: not tried: stiffness rules for ML5n106/ML4n62, a converged ML5n107, richer degree-5 faces above 111 nodes, longer degree-4 runs at 77-88 nodes, and a stronger degree-6 search (edge enrichment, over 150 nodes). F33 supersedes the "best pair" statements below for degree 5.
+- F34: the space objective should include distorted meshes (periodic blocks as in `freespace_supercell.py`), since the regular-mesh score overstates gains. Not tried: a converged ML4n88n, stiffness rules at degree 5, a pattern screen with the Newton solver, degree 6.
+
+- F33 (partly done in F34): still not tried: richer degree-5 faces above 111 nodes and a stronger degree-6 search (edge enrichment, over 150 nodes). F33 supersedes the "best pair" statements below for degree 5.
 
 - F29/F30: ML4n88d-SR + A91 (degree 4, cheapest to 1.6–1.8e-9) and ML5n129q-R (degree 5, below) are the current best pair. Both are fully proven: the spaces (F29), A91, and C6–C8 for ML4n88d-SR + A91 (F30). The costs are numerical. ML5n129q-R's objective was still falling (about 0.5% per 20 generations) at generation 300, and it stops at kh 2. Widening it to kh 3 does not pay (F31): the space falls back to ML5n129q-S's constants. The MPC203 degree-13 family (23 parameters) has not been searched. A rate-objective space for ML5n156a (no node certificate) or ML5n129q at kmax 5 (now seedable) has not been tried.
 - F22/F23/F28/F29: the degree-4/5 crossover is pinned at 1.6–1.8e-9 (F29/F30, ML5n129q-R; degree 4 measured to 2.3e-11 in F28).

@@ -18,7 +18,7 @@ for _v in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS"):
 import argparse, json, time
 from itertools import permutations
 import numpy as np
-from scipy.linalg import eigh
+from scipy.linalg import eigh, cho_factor, cho_solve
 from scipy.optimize import minimize
 from mlcore import monomials, simplex_integral
 from fem_test import kuhn_mesh
@@ -27,9 +27,21 @@ from freespace_search import ORB, basis, resjac, lm
 
 G = list(permutations(range(4)))
 CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "results", "scratch")
-DIRS = np.array([[1, 0, 0], [1, 1, 0], [1, 1, 1], [.3, .5, .81], [1, -1, 0], [1, 1, -1], [-.5, .3, .81]], float)
-DIRS /= np.linalg.norm(DIRS, axis=1)[:, None]
-DCHK = np.concatenate([DIRS, np.random.default_rng(5).normal(size=(12, 3))]); DCHK /= np.linalg.norm(DCHK, axis=1)[:, None]
+
+
+def directions(n, seed=11):
+    """Directions spread over the fundamental domain of the Kuhn mesh's symmetries (axis permutations and inversion)."""
+    P = [list(q) for q in permutations(range(3))]; im = lambda d: np.array([s * d[q] for q in P for s in (1, -1)])
+    D = [np.array(v, float) / np.linalg.norm(v) for v in ((1, 0, 0), (1, 1, 0), (1, 1, 1), (1, -1, 0), (1, 1, -1))]
+    X = np.random.default_rng(seed).normal(size=(3000, 3)); X /= np.linalg.norm(X, axis=1)[:, None]
+    m = np.max([(X @ im(d).T).max(1) for d in D], axis=0)
+    while len(D) < n: i = int(np.argmin(m)); D.append(X[i]); m = np.maximum(m, (X @ im(X[i]).T).max(1))
+    return np.array(D)
+
+
+# F33 used 7 directions; the F34 optimizer can exploit so few (error cancels on them only)
+DIRS = directions(18)
+DCHK = np.random.default_rng(5).normal(size=(40, 3)); DCHK /= np.linalg.norm(DCHK, axis=1)[:, None]
 
 
 def nodes(orbits):
@@ -50,15 +62,25 @@ def null(A, tol=1e-10):
 def equi(rq, rk):
     """Orthonormal basis (s, a, j) of the matrices M with rq(g) M rk(g)^T = M for all g (rq, rk orthogonal)."""
     na, nk = rq[0].shape[0], rk[0].shape[0]
-    P = sum(np.kron(a, b) for a, b in zip(rq, rk)) / len(rq)
-    w, v = np.linalg.eigh((P + P.T) / 2)
-    assert np.abs(w * (1 - w)).max() < 1e-5, "not a projector"
-    return v[:, w > .5].T.reshape(-1, na, nk)
+    m = int(round(sum(np.trace(a) * np.trace(b) for a, b in zip(rq, rk)) / len(rq)))    # rank of the Reynolds projector
+    if not m: return np.zeros((0, na, nk))
+    R = np.random.default_rng(0).normal(size=(min(m + 8, na * nk), na, nk))
+    P = lambda R: sum(np.matmul(a @ R, b.T) for a, b in zip(rq, rk)) / len(rq)
+    u, s, vt = np.linalg.svd(P(P(R)).reshape(len(R), -1), full_matrices=False)
+    assert s[m - 1] > 1e-3 * s[0] and (len(s) == m or s[m] < 1e-8 * s[0]), "not a projector"
+    return vt[:m].reshape(-1, na, nk)
+
+
+def load_rule(path):
+    import stiffness_verify
+    _, X, W = stiffness_verify.load_rule(path); X, W = np.array(X, float), np.array(W, float)
+    return X, W / W.sum()
 
 
 class Mono:
     """Degree-dependent tables (shared between elements)."""
-    def __init__(self, p, kmax):
+    def __init__(self, p, kmax, rule=None):
+        self.rule = rule
         self.p, self.D = p, 4 + kmax
         self.mons = monomials(self.D, 4); self.col = {m: i for i, m in enumerate(self.mons)}
         M = np.array(self.mons); self.M = M
@@ -74,16 +96,56 @@ class Mono:
         self.P = np.array([homog_vec(a, self.D, self.col) for a in monomials(p, 4)])
         self.qs = monomials(p - 2, 4)
         self.Mom = np.array([[float(simplex_integral(tuple(a + b for a, b in zip(m, q)), 3)) for m in self.mons] for q in self.qs])
-        self.gm = [np.array([self.col[tuple(m[g[j]] for j in range(4))] for m in self.mons]) for g in G]
         self.supp = (M > 0).sum(1)
         self.face = M[:, 3] == 0
         self.B = np.where(self.supp == 4)[0]
+        if rule:  # quadrature stiffness and C8 functionals Q(d_a m q) - int(d_a m q), q in P_{p-1}, appended to Mom
+            X, W = load_rule(rule); sel = X[None] ** np.arange(self.D + 1)[:, None, None]   # power, point, coordinate
+            mon = lambda E: np.prod([sel[np.maximum(E[:, j], 0), :, j] for j in range(4)], axis=0) * (E.min(1) >= 0)[:, None]
+            dl = [M[:, j:j + 1] * mon(M - np.eye(4, dtype=int)[j]) for j in range(4)]
+            g = np.array([dl[a] - dl[0] for a in (1, 2, 3)])                                 # direction, monomial, point
+            Sq = np.einsum("aik,bjk,k->abij", g, g, W / 6, optimize=True)  # S uses volume 1/6
+            self.S = Sq; self.SK = np.einsum("ab,abij->ij", Gt[0], Sq)
+            I = lambda e: float(simplex_integral(e, 3)) if min(e) >= 0 else 0.0
+            c8 = []
+            for q in monomials(p - 1, 4):
+                qx = np.prod(X ** np.array(q, float), axis=1)
+                for a in (1, 2, 3):
+                    ex = []
+                    for m in self.mons:
+                        v = 0.0
+                        for j, sg in ((a, 1), (0, -1)):
+                            if m[j]: v += sg * m[j] * I(tuple(m[i] + q[i] - (i == j) for i in range(4)))
+                        ex.append(v)
+                    c8.append(g[a - 1] @ (W * qx) - np.array(ex))
+            # orthonormalize the functionals in the energy norm of the cell bubbles (raw values are 1e-6 to 1e-9)
+            c8 = np.array(c8); c8 = np.vstack([c8, c8[:, [self.col[(m[1], m[0], m[2], m[3])] for m in self.mons]]])  # a rule may be chiral
+            L = np.linalg.cholesky(self.H[np.ix_(self.B, self.B)])
+            u, s_, vt = np.linalg.svd(np.linalg.solve(L, c8[:, self.B].T).T, full_matrices=False); keep = s_ > 1e-9 * s_[0] if s_[0] > 1e-12 else s_ < 0
+            assert np.abs(c8 - u[:, keep] @ (u[:, keep].T @ c8)).max() < 1e-12, "C8 not enforceable by cell bubbles"
+            self.C8 = (u[:, keep] / s_[keep]).T @ c8; self.c8s = s_[keep][-1] / s_[0] if keep.any() else 1.0
+        else: self.C8 = np.zeros((0, len(self.mons)))
+        self.Mom0 = self.Mom; self.Mom = np.vstack([self.Mom, self.C8])
+        self.gm = [np.array([self.col[tuple(m[g[j]] for j in range(4))] for m in self.mons]) for g in G]
         self.F0 = np.where(self.face & (self.supp == 3))[0]
 
 
+def lowest(A, k2, v=None):
+    """Lowest eigenpair of A, known to be near k2: inverse iteration with a Cholesky factor of A - (k2 - 0.02).
+    The Rayleigh quotient error is about |A| r^2, so r < 3e-9 is below roundoff."""
+    if v is None: v = np.ones(len(A), A.dtype) / len(A) ** .5
+    for sh in (.02, .3):
+        try: c = cho_factor(A - (k2 - sh) * np.eye(len(A)), check_finite=False)
+        except np.linalg.LinAlgError: continue
+        for i in range(25):
+            y = cho_solve(c, v, check_finite=False); y /= np.linalg.norm(y); r = np.linalg.norm(y - v * (v.conj() @ y)); v = y
+            if r < 3e-9: return np.array([np.real(v.conj() @ (A @ v))]), v[:, None]
+    return eigh(A, subset_by_index=[0, 0])
+
+
 class Element:
-    def __init__(self, mono, orbits):
-        T = self.T = mono; p = T.p
+    def __init__(self, mono, orbits, check=True):
+        T = self.T = mono; p = T.p; self.warm = {}
         X, W = nodes(orbits); self.X, self.W = X, W; self.n = n = len(W)
         MX = np.prod(X[:, None, :] ** T.M[None].astype(float), axis=2); self.MX = MX
         self.acc_rule = np.abs(MX.T @ W - np.array([float(simplex_integral(m, 3)) for m in T.mons]))[T.M.max(1) >= 0]
@@ -139,12 +201,12 @@ class Element:
         qv = np.array([np.prod(X ** np.array(q, float), axis=1) for q in T.qs])  # q x n
         AB = np.vstack([MX[np.ix_(iint, B)], T.Mom[:, B]])
         cr = Q.T @ Phi[:, rest]
-        rhs = np.vstack([Q[iint] - MX[np.ix_(iint, rest)] @ cr.T, (qv * W) @ Q - T.Mom[:, rest] @ cr.T])
+        rhs = np.vstack([Q[iint] - MX[np.ix_(iint, rest)] @ cr.T, np.vstack([qv * W, np.zeros((len(T.C8), n))]) @ Q - T.Mom[:, rest] @ cr.T])
         HB = T.H[np.ix_(B, B)]; self.HB, self.AB = HB, AB
         c = self.minen(HB, T.H[np.ix_(B, rest)] @ cr.T, AB, rhs)
         Phi[:, B] += Q @ c.T
         self.Phi0 = Phi; self.B, self.rest = B, rest
-        self.errs = self.check(Phi)
+        if check: self.errs = self.check(Phi)
 
     @staticmethod
     def minen(H, h, A, rhs):
@@ -162,8 +224,12 @@ class Element:
         for a in range(4):
             c = np.abs(Phi[np.ix_(X[:, a] > 1e-12, T.M[:, a] == 0)]); off = max(off, c.max())
         eq = max(np.abs(Phi[np.ix_(gx, gm)] - Phi).max() for gx, gm in zip(self.gx, T.gm))
-        return dict(nodal=float(np.abs(Phi @ self.MX.T - np.eye(self.n)).max()), C3=float(np.abs(Phi @ T.Mom.T - (qv * self.W).T).max()),
+        return dict(nodal=float(np.abs(Phi @ self.MX.T - np.eye(self.n)).max()), C8=float(np.abs(Phi @ T.C8.T).max()) if len(T.C8) else 0.0, spurious=self.spurious(Phi), C3=float(np.abs(Phi @ T.Mom0.T - (qv * self.W).T).max()),
                     Pp=float(np.abs((self.MX @ T.P.T).T @ Phi - T.P).max()), offface=float(off), equiv=float(eq), rule=float(np.abs(self.moments()).max()))
+
+    def spurious(self, Phi):
+        """Second smallest eigenvalue of the (quadrature) element stiffness relative to the largest: C7 needs > 0."""
+        w = np.linalg.eigvalsh(Phi @ self.T.SK @ Phi.T); return float(-w[1] / w[-1])
 
     def moments(self):
         m2 = monomials(2 * self.T.p - 2, 4)
@@ -212,6 +278,20 @@ class Element:
         H = self.T.H; Y = np.linalg.lstsq(self.Rr @ H @ self.Rr.T, self.Rr @ (H @ (Phi - self.Phi0).T), rcond=1e-12)[0].T
         return np.tensordot(self.Yz, Y, 2)
 
+    def transport(self, Phi):
+        """A valid basis on these nodes close to Phi (equivariant because Phi is): no perturbation basis needed."""
+        T, B, F0, X = self.T, self.B, self.T.F0, self.X; iint = np.where(X.min(1) > 1e-12)[0]; out = self.Phi0.copy(); fon = self.fon
+        if len(self.KF):
+            d = Phi[np.ix_(fon, F0)] - self.Phi0[np.ix_(fon, F0)]; tF = self.Phi0[np.ix_(fon, F0)] + self.QF @ (self.QF.T @ d @ self.KF.T) @ self.KF
+            for g, gm, gx in zip(G, T.gm, self.gx):
+                if [v for v in g if v != 3] == [0, 1, 2]: out[np.ix_(gx[fon], gm[F0])] = tF
+        Q, rest = self.Q, self.rest; cr = Q.T @ out[:, rest]; n = self.n
+        qv = np.array([np.prod(X ** np.array(q, float), axis=1) for q in T.qs])
+        rhs = np.vstack([Q[iint] - self.MX[np.ix_(iint, rest)] @ cr.T, np.vstack([qv * self.W, np.zeros((len(T.C8), n))]) @ Q - T.Mom[:, rest] @ cr.T])
+        tgt = (Q.T @ Phi[:, B]).T; new = Q.T @ self.Phi0[:, B]
+        c = self.minen(self.HB, -self.HB @ tgt, self.AB, rhs); out[:, B] += Q @ (c.T - new)
+        return out
+
     @staticmethod
     def inv(p):
         r = np.empty_like(p); r[p] = np.arange(len(p)); return r
@@ -227,7 +307,7 @@ class Element:
         self.d, self.sh, self.s = D, np.array(sh_), (1 / np.sqrt(M))[D]   # (6, n), (6, n, 3), (6, n)
         self.ix = (D[:, :, None] * nc + D[:, None, :]).ravel()
         # theta in {0, pi}^3 up to axis permutations (a symmetry of the Kuhn mesh and of the element)
-        self.C8 = [self.gather(np.pi * np.array(t)).real for t in ((0, 0, 0), (1, 0, 0), (1, 1, 0), (1, 1, 1))]
+        self.C8 = [self.gather(np.pi * np.array(t)).real for t in (((0, 0, 0), (1, 0, 0), (1, 1, 0), (1, 1, 1)) if not self.T.rule else np.ndindex(2, 2, 2))]
 
     def gather(self, th):
         return np.exp(1j * (self.sh @ np.asarray(th, float))) * self.s
@@ -248,12 +328,13 @@ class Element:
         e = {k: max(abs(eigh(self.ops(Ke, self.gather(k * d)), eigvals_only=True, subset_by_index=[0, 0])[0] / k ** 2 - 1) for d in dirs) for k in ks}
         return lm_, e
 
-    def objective(self, z, Ck, ks, q=30, reg=0.0):
+    def objective(self, z, Ck, ks, q=30, reg=0.0, Ke=None):
         """log sqrt(lmax_q) + (2/p) log C_r; Ck: gather operators per (k, dir)."""
         p = self.T.p
-        Ke, Y = self.Sl(z); GS = np.zeros_like(Ke); lam, vec = [], []
+        if Ke is None: Ke, Y = self.Sl(z)
+        GS = np.zeros_like(Ke); lam, vec = [], []
         for C in self.C8:
-            w, v = np.linalg.eigh(self.ops(Ke, C)); lam.append(w); vec.append(v)
+            w, v = eigh(self.ops(Ke, C), subset_by_index=[max(0, self.nc - 40), self.nc - 1], check_finite=False); lam.append(w); vec.append(v)
         lam = np.array(lam); top = lam.max(); r = np.clip(lam / top, 0, None)
         sq = (r ** q).sum(); f = 0.5 * (np.log(top) + np.log(sq) / q)
         wt = 0.5 * r ** (q - 1) / (sq * top)
@@ -264,13 +345,14 @@ class Element:
                 u = c[:, None] * vec[i][d][:, m]; GS += (u * wt[i][m]) @ u.T
         es, us = [], []
         for (k, C) in Ck:
-            w, v = eigh(self.ops(Ke, C), subset_by_index=[0, 0]); es.append((w[0] / k ** 2 - 1) / k ** (2 * p)); us.append(v[:, 0])
+            w, v = lowest(self.ops(Ke, C), k * k, self.warm.get(len(es))); self.warm[len(es)] = v[:, 0]; es.append((w[0] / k ** 2 - 1) / k ** (2 * p)); us.append(v[:, 0])
         es = np.array(es); t = 8; mx = np.abs(es).max(); rr = np.abs(es) / mx; sr = (rr ** t).sum()
         f += (2 / p) * (np.log(mx) + np.log(sr) / t)
         we = (2 / p) * rr ** (t - 1) * np.sign(es) / (sr * mx)
         for (k, C), a, v in zip(Ck, we, us):
             U = C * v[self.d]
             GS += (a / k ** (2 * p + 2)) * (U.real.T @ U.real + U.imag.T @ U.imag)
+        if z is None: return f
         gz = np.tensordot(self.Yz, 2 * GS @ (self.S1.T + Y @ self.S2), 2)
         return f + reg * (z @ z), gz + 2 * reg * z
 

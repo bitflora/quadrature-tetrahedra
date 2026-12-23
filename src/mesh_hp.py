@@ -93,6 +93,44 @@ def gram_dd(A, Bh, Bl):
     return 0.5 * (G + G.T)
 
 
+def refined(X, W, Sl, N, name, rule="exact", mode="2,2,2", t0=None):
+    """Mesh errors of an element given by nodes, weights and reference stiffness (one result row)."""
+    t0 = t0 or time.time()
+    els, K, M = mesh(N, X, W, Sl)
+    n = K.shape[0]
+    mode = [int(x) for x in mode.split(",")]
+    target = np.pi ** 2 * sum(x * x for x in mode)
+    ex = np.sort([np.pi ** 2 * (i * i + j * j + k * k) for i in range(1, 12) for j in range(1, 12)
+                  for k in range(1, 12)])
+    m = int(np.searchsorted(ex, target * (1 + 1e-12), side="right"))
+    s = 1 / np.sqrt(M)
+    A = (sp.diags(s) @ K @ sp.diags(s)).tocsr()
+    lam, Yv = spla.eigsh(A, k=m + 3, which="SA", ncv=max(80, 4 * m), tol=1e-14)
+    o = np.argsort(lam)
+    lam, Yv = lam[o], Yv[:, o]
+    top = spla.eigsh(A, k=1, which="LA", return_eigenvectors=False)[0]
+    t1 = time.time()
+    Xv = s[:, None] * Yv                                 # M^-1/2 y: K x = lam M x
+    Kh, Kl = kx_dd(els, Xv)
+    H = gram_dd(Xv, Kh, Kl)
+    mh, ml = _two_prod(M[:, None], Xv)
+    G = gram_dd(Xv, mh, ml)
+    ritz = eigh(H, G, eigvals_only=True)
+    res = np.linalg.norm(A @ Yv[:, :m] - Yv[:, :m] * lam[:m], axis=0)
+    sd = (lam[:m] - ex[:m]) / ex[:m]
+    sr = (ritz[:m] - ex[:m]) / ex[:m]
+    nel = 6 * N ** 3
+    work = nel * len(W) ** 2
+    r = {"element": name, "rule": rule, "N": N, "dofs": n,
+         "rel_error": float(np.abs(sr).max()), "rel_error_double": float(np.abs(sd).max()), "modes": m,
+         "lambda_max": float(top), "work_per_step": work, "cost": float(work * np.sqrt(top)),
+         "signed_refined": sr.tolist(), "signed_double": sd.tolist(),
+         "ritz_minus_lanczos": (ritz[:m] - lam[:m]).tolist(), "residual": res.tolist(),
+         "floor_eps_lmax_rel": float(np.finfo(float).eps * top / ex[0]),
+         "time_eigsh": t1 - t0, "time_refine": time.time() - t1}
+    return r
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("element")
@@ -122,38 +160,7 @@ def main():
         from stiffness_verify import load_rule, quad_stiffness, lagrange_gradients_hp
         _, Xq, Wq = load_rule(a.rule)
         Sl = quad_stiffness(lagrange_gradients_hp(space, X, Xq), Wq)
-    els, K, M = mesh(a.N, X, W, Sl)
-    n = K.shape[0]
-    mode = [int(x) for x in a.mode.split(",")]
-    target = np.pi ** 2 * sum(x * x for x in mode)
-    ex = np.sort([np.pi ** 2 * (i * i + j * j + k * k) for i in range(1, 12) for j in range(1, 12)
-                  for k in range(1, 12)])
-    m = int(np.searchsorted(ex, target * (1 + 1e-12), side="right"))
-    s = 1 / np.sqrt(M)
-    A = (sp.diags(s) @ K @ sp.diags(s)).tocsr()
-    lam, Yv = spla.eigsh(A, k=m + 3, which="SA", ncv=max(80, 4 * m), tol=1e-14)
-    o = np.argsort(lam)
-    lam, Yv = lam[o], Yv[:, o]
-    top = spla.eigsh(A, k=1, which="LA", return_eigenvectors=False)[0]
-    t1 = time.time()
-    Xv = s[:, None] * Yv                                 # M^-1/2 y: K x = lam M x
-    Kh, Kl = kx_dd(els, Xv)
-    H = gram_dd(Xv, Kh, Kl)
-    mh, ml = _two_prod(M[:, None], Xv)
-    G = gram_dd(Xv, mh, ml)
-    ritz = eigh(H, G, eigvals_only=True)
-    res = np.linalg.norm(A @ Yv[:, :m] - Yv[:, :m] * lam[:m], axis=0)
-    sd = (lam[:m] - ex[:m]) / ex[:m]
-    sr = (ritz[:m] - ex[:m]) / ex[:m]
-    nel = 6 * a.N ** 3
-    work = nel * len(W) ** 2
-    r = {"element": e["name"], "rule": os.path.basename(a.rule) or "exact", "N": a.N, "dofs": n,
-         "rel_error": float(np.abs(sr).max()), "rel_error_double": float(np.abs(sd).max()), "modes": m,
-         "lambda_max": float(top), "work_per_step": work, "cost": float(work * np.sqrt(top)),
-         "signed_refined": sr.tolist(), "signed_double": sd.tolist(),
-         "ritz_minus_lanczos": (ritz[:m] - lam[:m]).tolist(), "residual": res.tolist(),
-         "floor_eps_lmax_rel": float(np.finfo(float).eps * top / ex[0]),
-         "time_eigsh": t1 - t0, "time_refine": time.time() - t1}
+    r = refined(X, W, Sl, a.N, e["name"], os.path.basename(a.rule) or "exact", a.mode, t0)
     print(json.dumps(r), flush=True)
     if a.out:
         json.dump([r], open(a.out, "w"), indent=1)

@@ -1,0 +1,299 @@
+{"element": "ML4n77", "rule": "CA-T3-11-91-PI-MPC.json", "N": 3, "dofs": 5012, "rel_error": 7.677227045509093e-05, "rel_error_double": 7.677227045783975e-05, "modes": 11, "lambda_max": 53459.52017809041, "work_per_step": 960498, "cost": 222079766.99626747, "floor_eps_lmax_rel": 4.0090759315255596e-13, "time_eigsh": 8.728883266448975, "time_refine": 3.624303102493286}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n77_N3.json\r'
+{"element": "ML4n88h", "rule": "exact", "N": 3, "dofs": 6416, "rel_error": 3.420719250187956e-05, "rel_error_double": 3.420719245436416e-05, "modes": 11, "lambda_max": 18914.59802364053, "work_per_step": 1254528, "cost": 172535678.81306076, "floor_eps_lmax_rel": 1.418457543921915e-13, "time_eigsh": 5.11592435836792, "time_refine": 1.9779558181762695}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n88h_N3.json\r'
+{"element": "ML4n88n", "rule": "exact", "N": 3, "dofs": 6416, "rel_error": 2.1754792142036412e-05, "rel_error_double": 2.1754792099440535e-05, "modes": 11, "lambda_max": 23417.879199679595, "work_per_step": 1254528, "cost": 191979183.1781735, "floor_eps_lmax_rel": 1.7561709411916025e-13, "time_eigsh": 6.039026498794556, "time_refine": 1.9435992240905762}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n88n_N3.json\r'
+{"element": "ML4n88n", "rule": "exact", "N": 4, "dofs": 15691, "rel_error": 1.1726421629589288e-06, "rel_error_double": 1.172642149280253e-06, "modes": 11, "lambda_max": 41849.856890387346, "work_per_step": 2973696, "cost": 608336055.2630508, "floor_eps_lmax_rel": 3.1384354636576565e-13, "time_eigsh": 18.908239603042603, "time_refine": 5.806023597717285}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n88n_N4.json\r'
+{"element": "ML5n102", "rule": "exact", "N": 4, "dofs": 17351, "rel_error": 1.418408034941385e-06, "rel_error_double": 1.4184080247423722e-06, "modes": 11, "lambda_max": 29037.114552596824, "work_per_step": 3995136, "cost": 680782364.3533497, "floor_eps_lmax_rel": 2.177572800615525e-13, "time_eigsh": 27.480432271957397, "time_refine": 7.4611101150512695}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML5n102_N4.json\r'
+{"element": "ML4n88h", "rule": "exact", "N": 4, "dofs": 15691, "rel_error": 1.1048004872086636e-06, "rel_error_double": 1.10480047484986e-06, "modes": 11, "lambda_max": 33784.763480891066, "work_per_step": 2973696, "cost": 546584120.2489496, "floor_eps_lmax_rel": 2.5336120053511904e-13, "time_eigsh": 22.507991313934326, "time_refine": 5.225649356842041}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n88h_N4.json\r'
+{"element": "ML4n77", "rule": "CA-T3-11-91-PI-MPC.json", "N": 4, "dofs": 12331, "rel_error": 1.1072866577053247e-06, "rel_error_double": 1.1072865667541288e-06, "modes": 11, "lambda_max": 95901.99162781895, "work_per_step": 2276736, "cost": 705060667.6660163, "floor_eps_lmax_rel": 7.191953185132168e-13, "time_eigsh": 29.399680137634277, "time_refine": 3.7090704441070557}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n77_N4.json\r'
+{"element": "ML5n102", "rule": "exact", "N": 5, "dofs": 34589, "rel_error": 1.5835341270005336e-07, "rel_error_double": 1.583534194194029e-07, "modes": 11, "lambda_max": 45572.61126255386, "work_per_step": 7803000, "cost": 1665764352.3543074, "floor_eps_lmax_rel": 3.4176150167609224e-13, "time_eigsh": 46.376901626586914, "time_refine": 18.164355039596558}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML5n102_N5.json\r'
+{"element": "ML5n107b", "rule": "exact", "N": 4, "dofs": 18407, "rel_error": 1.593182902991121e-07, "rel_error_double": 1.5931825442258497e-07, "modes": 11, "lambda_max": 168392.17325854328, "work_per_step": 4396416, "cost": 1804096361.8558342, "floor_eps_lmax_rel": 1.2628190575208086e-12, "time_eigsh": 64.46350193023682, "time_refine": 9.360340118408203}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML5n107b_N4.json\r'
+{"element": "ML5n107a", "rule": "exact", "N": 4, "dofs": 19271, "rel_error": 2.1619498526849087e-07, "rel_error_double": 2.1619495959097647e-07, "modes": 11, "lambda_max": 328993.3529748625, "work_per_step": 4396416, "cost": 2521693746.745079, "floor_eps_lmax_rel": 2.4672113192365875e-12, "time_eigsh": 96.49800086021423, "time_refine": 9.552562475204468}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML5n107a_N4.json\r'
+{"element": "ML4n77", "rule": "CA-T3-11-91-PI-MPC.json", "N": 5, "dofs": 24624, "rel_error": 1.0571780223022409e-07, "rel_error_double": 1.0571779515090938e-07, "modes": 11, "lambda_max": 150544.49656405667, "work_per_step": 4446750, "cost": 1725341845.4824717, "floor_eps_lmax_rel": 1.1289744385808116e-12, "time_eigsh": 48.94103765487671, "time_refine": 7.964073419570923}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n77_N5.json\r'
+{"element": "ML4n88h", "rule": "exact", "N": 5, "dofs": 31224, "rel_error": 1.1281818474738544e-07, "rel_error_double": 1.1281814443128807e-07, "modes": 11, "lambda_max": 52916.397231698356, "work_per_step": 5808000, "cost": 1336047016.832438, "floor_eps_lmax_rel": 3.9683456532704246e-13, "time_eigsh": 55.59520363807678, "time_refine": 10.386448383331299}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n88h_N5.json\r'
+{"element": "ML4n88n", "rule": "exact", "N": 5, "dofs": 31224, "rel_error": 1.2045537802082626e-07, "rel_error_double": 1.204552599522554e-07, "modes": 11, "lambda_max": 65572.32662519765, "work_per_step": 5808000, "cost": 1487260023.0663671, "floor_eps_lmax_rel": 4.91744848385212e-13, "time_eigsh": 62.121877908706665, "time_refine": 9.927290916442871}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n88n_N5.json\r'
+ML4n88h    N 5 jitter0.1  err 1.58e-07 rms 7.92e-08 lmax h2 2648 cost 1.49e+09
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_irregular.py", line 40, in <module>
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/finj_ML4n88h_N5.json\r'
+ML5n102    N 5 jitter0.1  err 2.21e-07 rms 7.45e-08 lmax h2 2274 cost 1.86e+09
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_irregular.py", line 40, in <module>
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/finj_ML5n102_N5.json\r'
+{"element": "ML5n107b", "rule": "exact", "N": 5, "dofs": 36689, "rel_error": 1.4591665333035684e-09, "rel_error_double": 1.4600029614275504e-09, "modes": 11, "lambda_max": 265026.08433599473, "work_per_step": 8586750, "cost": 4420517648.59184, "floor_eps_lmax_rel": 1.987503240579689e-12, "time_eigsh": 165.48773097991943, "time_refine": 16.82550311088562}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML5n107b_N5.json\r'
+{"element": "ML4n88n", "rule": "exact", "N": 6, "dofs": 54629, "rel_error": 1.8106187186262168e-08, "rel_error_double": 1.8106233741755558e-08, "modes": 11, "lambda_max": 94578.24214234354, "work_per_step": 10036224, "cost": 3086497750.2999907, "floor_eps_lmax_rel": 7.092681583293814e-13, "time_eigsh": 109.66947722434998, "time_refine": 18.558749675750732}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n88n_N6.json\r'
+{"element": "ML4n88h", "rule": "exact", "N": 6, "dofs": 54629, "rel_error": 1.6219455023479638e-08, "rel_error_double": 1.6219450703897775e-08, "modes": 11, "lambda_max": 76304.97822445737, "work_per_step": 10036224, "cost": 2772341858.212464, "floor_eps_lmax_rel": 5.722319441629176e-13, "time_eigsh": 95.59224534034729, "time_refine": 16.872135639190674}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n88h_N6.json\r'
+ML4n77     N 5 jitter0.1  err 4.07e-07 rms 1.85e-07 lmax h2 7085 cost 1.87e+09
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_irregular.py", line 40, in <module>
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/finj_ML4n77_N5.json\r'
+{"element": "ML4n77", "rule": "CA-T3-11-91-PI-MPC.json", "N": 6, "dofs": 43181, "rel_error": 1.634086107127485e-08, "rel_error_double": 1.634090018748837e-08, "modes": 11, "lambda_max": 217350.9993352679, "work_per_step": 7683984, "cost": 3582343878.2814765, "floor_eps_lmax_rel": 1.629974712128395e-12, "time_eigsh": 137.11887192726135, "time_refine": 18.818604707717896}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n77_N6.json\r'
+ML4n88n    N 5 jitter0.1  err 2.03e-07 rms 6.64e-08 lmax h2 3055 cost 1.6e+09
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_irregular.py", line 40, in <module>
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/finj_ML4n88n_N5.json\r'
+{"element": "ML5n107a", "rule": "exact", "N": 5, "dofs": 38339, "rel_error": 1.6655208442192084e-08, "rel_error_double": 1.6655741070633214e-08, "modes": 11, "lambda_max": 515585.69355060393, "work_per_step": 8586750, "cost": 6165655393.626521, "floor_eps_lmax_rel": 3.866518419482144e-12, "time_eigsh": 239.52059316635132, "time_refine": 17.412410259246826}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML5n107a_N5.json\r'
+ML5n102    N 4 jitter0.1  err 1.46e-06 rms 5.03e-07 lmax h2 2232 cost 7.55e+08
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_irregular.py", line 40, in <module>
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/finj_ML5n102_N4.json\r'
+ML5n107b   N 5 jitter0.1  err 2.35e-08 rms 1.06e-08 lmax h2 11759 cost 4.66e+09
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_irregular.py", line 40, in <module>
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/finj_ML5n107b_N5.json\r'
+ML4n88h    N 6 jitter0.1  err 6.19e-08 rms 2.77e-08 lmax h2 2683 cost 3.12e+09
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_irregular.py", line 40, in <module>
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/finj_ML4n88h_N6.json\r'
+ML5n107b   N 4 jitter0.1  err 2.82e-07 rms 1.23e-07 lmax h2 12155 cost 1.94e+09
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_irregular.py", line 40, in <module>
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/finj_ML5n107b_N4.json\r'
+ML4n88n    N 6 jitter0.1  err 3.24e-08 rms 1.22e-08 lmax h2 3290 cost 3.45e+09
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_irregular.py", line 40, in <module>
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/finj_ML4n88n_N6.json\r'
+ML4n77     N 6 jitter0.1  err 1.12e-07 rms 5.40e-08 lmax h2 7562 cost 4.01e+09
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_irregular.py", line 40, in <module>
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/finj_ML4n77_N6.json\r'
+ML5n107a   N 5 jitter0.1  err 4.12e-08 rms 1.51e-08 lmax h2 24195 cost 6.68e+09
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_irregular.py", line 40, in <module>
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/finj_ML5n107a_N5.json\r'
+{"element": "ML4n88h", "rule": "exact", "N": 7, "dofs": 87520, "rel_error": 2.7676273714054067e-09, "rel_error_double": 2.767600613995546e-09, "modes": 11, "lambda_max": 103948.70379790892, "work_per_step": 15937152, "cost": 5138309427.806465, "floor_eps_lmax_rel": 7.79539818391917e-13, "time_eigsh": 150.3805866241455, "time_refine": 41.79536557197571}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n88h_N7.json\r'
+{"element": "ML4n88n", "rule": "exact", "N": 7, "dofs": 87520, "rel_error": 3.361300743337138e-09, "rel_error_double": 3.361431650665202e-09, "modes": 11, "lambda_max": 128864.27305706812, "work_per_step": 15937152, "cost": 5721066274.849385, "floor_eps_lmax_rel": 9.663885007302426e-13, "time_eigsh": 197.79291033744812, "time_refine": 43.3375723361969}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n88n_N7.json\r'
+{"element": "ML4n77", "rule": "CA-T3-11-91-PI-MPC.json", "N": 7, "dofs": 69292, "rel_error": 3.595739689455288e-09, "rel_error_double": 3.595744968944229e-09, "modes": 11, "lambda_max": 296312.1281324853, "work_per_step": 12201882, "cost": 6642040732.389986, "floor_eps_lmax_rel": 2.2221258573920446e-12, "time_eigsh": 265.2144732475281, "time_refine": 38.793615102767944}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n77_N7.json\r'
+{"element": "ML5n107b", "rule": "exact", "N": 6, "dofs": 64259, "rel_error": 1.8316583339742321e-09, "rel_error_double": 1.832116689605032e-09, "modes": 11, "lambda_max": 383286.52654740895, "work_per_step": 14837904, "cost": 9186166936.531763, "floor_eps_lmax_rel": 2.8743707076686642e-12, "time_eigsh": 291.45999217033386, "time_refine": 30.095198154449463}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML5n107b_N6.json\r'
+{"element": "ML5n102", "rule": "exact", "N": 6, "dofs": 60587, "rel_error": 2.5880143220955764e-08, "rel_error_double": 2.5880214254079698e-08, "modes": 11, "lambda_max": 65800.83939300322, "work_per_step": 13483584, "cost": 3458765050.4293995, "floor_eps_lmax_rel": 4.934585282581396e-13, "time_eigsh": 90.55544877052307, "time_refine": 26.72917342185974}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML5n102_N6.json\r'
+{"element": "ML4n88h", "rule": "exact", "N": 8, "dofs": 131511, "rel_error": 5.868433530831458e-10, "rel_error_double": 5.870010978133267e-10, "modes": 11, "lambda_max": 135846.75730309213, "work_per_step": 23789568, "cost": 8768215068.643757, "floor_eps_lmax_rel": 1.0187520637396687e-12, "time_eigsh": 350.7461714744568, "time_refine": 46.60830640792847}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n88h_N8.json\r'
+{"element": "ML4n77", "rule": "CA-T3-11-91-PI-MPC.json", "N": 8, "dofs": 104247, "rel_error": 1.0317924816433524e-09, "rel_error_double": 1.0319017910621111e-09, "modes": 11, "lambda_max": 387424.57411911845, "work_per_step": 18213888, "cost": 11336950329.202164, "floor_eps_lmax_rel": 2.9054030604993343e-12, "time_eigsh": 375.4603416919708, "time_refine": 37.211143016815186}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n77_N8.json\r'
+{"element": "ML4n88n", "rule": "exact", "N": 8, "dofs": 131511, "rel_error": 6.827945049331197e-10, "rel_error_double": 6.827603082433873e-10, "modes": 11, "lambda_max": 168428.71184222217, "work_per_step": 23789568, "cost": 9763254701.446243, "floor_eps_lmax_rel": 1.2630930703737319e-12, "time_eigsh": 374.5956304073334, "time_refine": 37.01518368721008}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML4n88n_N8.json\r'
+{"element": "ML5n107a", "rule": "exact", "N": 6, "dofs": 67067, "rel_error": 2.340469320654308e-09, "rel_error_double": 2.341058703601556e-09, "modes": 11, "lambda_max": 743777.380195614, "work_per_step": 14837904, "cost": 12796583654.721272, "floor_eps_lmax_rel": 5.577790416789866e-12, "time_eigsh": 479.4972972869873, "time_refine": 64.35347652435303}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML5n107a_N6.json\r'
+{"element": "ML5n107b", "rule": "exact", "N": 7, "dofs": 103025, "rel_error": 6.833990064168814e-10, "rel_error_double": 6.828541391604778e-10, "modes": 11, "lambda_max": 523120.6496280325, "work_per_step": 23562042, "cost": 17041736958.754284, "floor_eps_lmax_rel": 3.9230251201679866e-12, "time_eigsh": 599.4877133369446, "time_refine": 80.6489109992981}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML5n107b_N7.json\r'
+{"element": "ML5n107a", "rule": "exact", "N": 7, "dofs": 107435, "rel_error": 4.894373020686017e-10, "rel_error_double": 4.900398837382029e-10, "modes": 11, "lambda_max": 1013511.1774150226, "work_per_step": 23562042, "cost": 23720683404.712814, "floor_eps_lmax_rel": 7.600598086497526e-12, "time_eigsh": 911.9469876289368, "time_refine": 21.094340085983276}
+Traceback (most recent call last):
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 39, in <module>
+    main()
+  File "C:\Users\timja\code\quadrature-tetrahedra\src\freespace_mesh.py", line 35, in main
+    if a.out: json.dump(rows, open(a.out, "w"), indent=1)
+                              ^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: '../results/freespace/fin_ML5n107a_N7.json\r'
+done

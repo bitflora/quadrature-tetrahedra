@@ -44,7 +44,10 @@ class State:
         self.z = z; self.refine(iters)
 
     def refine(self, iters, q=60):
-        if len(self.z):
+        if len(self.z) and os.environ.get("FS_NEWTON"):
+            from freespace_newton import newton
+            self.z, self.f, self.gz, self.delta = newton(self.el, self.z, self.Ck, self.ks, max(3, iters // 8), q)
+        elif len(self.z):
             r = minimize(self.el.objective, self.z, args=(self.Ck, self.ks, q), jac=True, method="L-BFGS-B", options=dict(maxiter=iters, maxcor=30, maxfun=2 * iters))
             self.z = r.x; self.f = r.fun
         else:

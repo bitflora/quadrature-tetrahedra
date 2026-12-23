@@ -1,0 +1,15 @@
+102        N 5 jitter0.1  err 1.06e-07 rms 4.95e-08 lmax h2 2212 cost 1.83e+09
+106        N 5 jitter0.1  err 8.13e-08 rms 4.09e-08 lmax h2 3565 cost 2.52e+09
+88h        N 6 jitter0.1  err 8.15e-08 rms 3.85e-08 lmax h2 2960 cost 3.28e+09
+SR+A91     N 6 jitter0.1  err 2.96e-08 rms 1.16e-08 lmax h2 4179 cost 3.89e+09
+88n        N 6 jitter0.1  err 4.51e-08 rms 1.55e-08 lmax h2 3344 cost 3.48e+09
+107b       N 5 jitter0.1  err 6.17e-08 rms 2.29e-08 lmax h2 12351 cost 4.77e+09
+102        N 6 jitter0.1  err 3.82e-08 rms 1.24e-08 lmax h2 2333 cost 3.91e+09
+88h        N 7 jitter0.1  err 1.38e-08 rms 5.70e-09 lmax h2 2949 cost 6.06e+09
+88n        N 7 jitter0.1  err 6.45e-09 rms 2.42e-09 lmax h2 3649 cost 6.74e+09
+107b       N 6 jitter0.1  err 3.97e-09 rms 1.95e-09 lmax h2 12503 cost 9.95e+09
+129R       N 5 jitter0.1  err 1.96e-08 rms 6.25e-09 lmax h2 28721 cost 1.06e+10
+SR+A91     N 8 jitter0.1  err 1.54e-09 rms 6.21e-10 lmax h2 4034 cost 1.21e+10
+88n        N 8 jitter0.1  err 1.89e-09 rms 7.63e-10 lmax h2 3460 cost 1.12e+10
+107b       N 7 jitter0.1  err 5.67e-10 rms 2.52e-10 lmax h2 13822 cost 1.94e+10
+done
