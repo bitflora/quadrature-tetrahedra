@@ -1,0 +1,5 @@
+246s f -6.8758 |g| 359.305 a 0.002 -> None
+490s f -6.9182 |g| 339.977 a 0.002 -> None
+749s f -6.9986 |g| 394.220 a 0.002 -> None
+997s f -7.0494 |g| 442.950 a 0.002 -> None
+d0_i88_a91.jsonl -6.7083 -> -7.2265 steps 2 |g| 0.00e+00 1144s | regular-lattice 88 Ep Ep F1 F3 F6 I4 I4 I12 npar [65, 30] f -7.226 | lmax 2521 nc 269 C 8.97e-10 1.13e-09 cost 69.9 78.4 | minw*n 0.019 minb 0.091 ev 2 sig 0.0e+00 err 5e-07

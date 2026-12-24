@@ -1,0 +1,1 @@
+final_ML4n77.jsonl -5.8322 -> -6.7516 steps 0 |g| 7.31e+01 210s | regular-lattice 77 Ep Ep F3 F3 F3 I1 I12 npar [66, 29] f -6.752 | lmax 6637 nc 215 C 2.33e-09 1.55e-09 cost 140 114 | minw*n 0.005 minb 0.095 ev 0 sig 7.3e+01 err 1e-07

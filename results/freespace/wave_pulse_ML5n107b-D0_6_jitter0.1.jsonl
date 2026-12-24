@@ -1,0 +1,1 @@
+{"test": "pulse", "element": "ML5n107b-D0", "n": 107, "p": 5, "mesh": "jitter0.1", "N": 6, "seed": 1, "rms": 1.0808099281756206e-05, "lambda_max": 452637.6008818817, "dofs": 64259, "elements": 1296, "cost": 9982696577.881945}

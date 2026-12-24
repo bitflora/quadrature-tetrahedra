@@ -1989,9 +1989,75 @@ ML4n88h has ML4n88d's node pattern with new nodes and a kmax 7 space, exact stif
 
 Files: `src/freespace_{grad,newton,band,irregular,supercell,import,table}.py`; `results/freespace/best_*.json` (elements), `cert_*.json`, `fin.log`, `jit.log`, `irr2.log`, `cube.log`, `next.log`, `supercell.log` (in that last file the ML5n106 and ML5n129q-R lines at 0.22 are invalid: node-matching ties, fixed, reruns in `next.log`).
 
+## F35. The cube eigenvalue test hides direction-dependent errors: for travelling waves on distorted meshes the new degree-4 element costs 0.3-0.5x ML4n88d-SR + A91, and ML5n102 costs 0.3-0.6x ML5n129q-R (numerical)
+
+Follows F34, where degree-4 elements with a much better interior dispersion score showed no gain on distorted cubes.
+
+**Why the two tests disagreed.** A Dirichlet cube mode (a, b, c) superposes the waves (+-a, +-b, +-c), so its eigenvalue error is close to the *signed mean* of the dispersion error over those directions (`src/freespace_cubepredict.py`, 8 modes, 3 blocks, 0.1 h). ML4n88d-SR + A91 has errors of opposite sign along the cube diagonals, and they cancel:
+
+| Predicted max error, N = 5 | with cancellation | mean of absolute values | (2,2,2), four directions |
+|---|---:|---:|---|
+| ML4n88d-SR + A91 | 3.2e-8 | 4.6e-7 | +8.5e-7, -3.1e-7, -3.4e-7, -3.3e-7 |
+| ML4n88n-D | 1.8e-8 | 3.0e-8 | -4.7e-8, -7e-9, -8e-9, -1.0e-8 |
+
+This is a prediction from the interior alone. ML4n88n-D's measured cube error (8-12e-8 at N = 5) is above it, so the cube has a further contribution that was not identified. In the cube the cancellation is physical (parallel walls send a wave through all four directions); a wave crossing a mesh once does not get it.
+
+**Distorted-mesh objective** (`src/freespace_distort.py`): lambda_max and rms |dispersion error| over random periodic blocks at 0.1, 0.15 and 0.2 h, with exact gradient and Hessian. "D0" = space only, 3 blocks; "D" = nodes and space, 6 blocks. On 6 unseen blocks the score falls from 114 / 123 (ML4n88d-SR + A91, kh 1.3 / 2) to 46 / 65 (ML4n88n, F34) and 32 / 34 (ML4n88n-D).
+
+**Test without cancellation** (`src/freespace_wave.py`). One plane wave crosses a distorted periodic mesh; its error splits into
+- a *field error*, constant in time, rate p + 1;
+- a *drift* from dispersion, growing with distance, rate 2p. This is the only part that F19-F34 measured.
+
+The closed form agrees with time stepping within 0.4%, and the operator with an independent assembly to 1e-10. At kh 2, 0.1 h distortion:
+
+| Element | lambda_max | field error | drift (relative eigenvalue error) |
+|---|---:|---:|---:|
+| ML4n88d-SR + A91 | 3,499 | 1.8e-4 | 1.1e-7 |
+| ML4n88n (F34) | 3,105 | 7.4e-5 | 3.2e-8 |
+| ML4n88n-D | 3,130 | 7.0e-5 | 2.4e-8 |
+| ML5n129q-R | 28,630 | 1.2e-5 | 3.1e-9 |
+| ML5n107b | 12,109 | 2.5e-5 | 4.7e-9 |
+| ML5n102-D0 | 2,365 | 2.5e-5 | 4.6e-8 |
+
+The drift of ML4n88d-SR + A91 reaches its field error only after about 500 wavelengths. Below that distance the field error decides, and no element here was optimized for it.
+
+**Cost at equal error by distance travelled** (`src/freespace_wavetable.py`, `wave_table_F35.json`; work per unit volume and time, arbitrary unit; 0.1 h; * = extrapolated in kh):
+
+| Wavelengths, error | ML4n88d-SR + A91 | ML4n88n-D | ML5n102-D0 | ML5n106-D0 | ML5n107b | ML5n129q-R |
+|---|---:|---:|---:|---:|---:|---:|
+| 10, 1e-3 | 4.5e4 | 2.2e4* | **1.7e4*** | 2.1e4* | 4.2e4* | 5.9e4* |
+| 10, 1e-4 | 2.8e5 | 1.3e5 | **7.6e4** | 9.4e4 | 1.9e5 | 2.6e5 |
+| 10, 1e-5 | 1.8e6* | 7.2e5 | **3.6e5** | 4.5e5 | 8.9e5 | 1.2e6 |
+| 100, 1e-3 | 4.8e4 | **2.4e4*** | 3.5e4* | 4.4e4* | 5.0e4* | 6.2e4* |
+| 100, 1e-4 | 2.8e5 | 1.3e5 | **9.9e4** | 1.2e5 | 1.9e5 | 2.7e5 |
+| 1000, 1e-3 | 1.1e5 | **4.7e4** | 8.8e4 | 1.1e5 | 1.2e5 | 1.4e5* |
+| 1000, 1e-4 | 3.9e5 | **1.7e5** | 2.2e5 | 2.7e5 | 2.7e5 | 4.0e5 |
+| 1000, 1e-5 | 1.8e6* | 7.7e5 | **5.9e5** | 7.1e5 | 9.3e5 | 1.4e6 |
+
+At 0.2 h the cheapest element is the same except at 1000 wavelengths and 1e-4, where ML5n102-D0 is slightly cheaper than ML4n88n-D (3.8e5 against 4.2e5).
+
+**With walls, and on another mesh layout** (`freespace_wave.py pulse`): a smooth pulse in the Dirichlet cube to time 2, against the exact sine sum. Relative L2 error, cost:
+
+| Element | jittered Kuhn 0.1 h, N = 5 | N = 6 | body-centred 0.1 h, N = 5 | N = 6 |
+|---|---|---|---|---|
+| ML4n88d-SR + A91 | 1.9e-4, 1.74e9 | 7.6e-5, 3.54e9 | 3.8e-5, 6.81e9 | 1.5e-5, 1.39e10 |
+| ML4n88n-D | 7.8e-5, 1.61e9 | 2.9e-5, 3.46e9 | 9.2e-6, 6.01e9 | 3.7e-6, 1.26e10 |
+| ML5n102-D0 | 3.4e-5, 1.87e9 | 1.1e-5, 3.93e9 | 2.7e-6, 7.68e9 | 9.4e-7, 1.62e10 |
+| ML5n129q-R | 1.6e-5, 1.05e10 | 5.3e-6, 2.23e10 | 1.7e-6, 4.00e10 | 5.7e-7, 8.18e10 |
+
+At equal error (rate p + 1, N = 6) ML4n88n-D costs 0.45x (jittered) and 0.29x (body-centred) of ML4n88d-SR + A91, and ML5n102-D0 0.29x and 0.28x of ML5n129q-R. One mesh seed per family.
+
+**Status.** ML4n88n-D and ML4n88h-D: node rules certified (`cert_*.json`; existence of an element). ML4n88{n,h}-D and ML5n{102,106,107b}-D0: float spaces, pass `freespace_verify.py` (all errors at most 1e-12). The two D runs had not converged (line search failing at |g| about 40-60). A91 elements optimized the same way (from ML4n88d-SR + A91) drifted off the accuracy condition by 4e-7 and were discarded; the baseline itself is clean (1.7e-15).
+
+**Consequence.** This reverses F34's conclusion that ML4n88d-SR + A91 "survives as the robust choice": it leads only in the cube eigenvalue test. ML4n88n-D replaces it, and for field accuracy ML5n102 is the best degree-5 element. The degree-4/5 crossover depends on what is measured: 6e-10 to 8e-9 for cube eigenvalues, but for the field error of a travelling wave it is above 1e-3 at 10 wavelengths, between 1e-3 and 1e-4 at 100, and between 1e-4 and 1e-5 at 1000 (0.1 h). The paper's cost section must say which error it means.
+
+Files: `src/freespace_{distort,wave,wavetable,cubepredict}.py`; `results/freespace/` (`best_*-D{,0}.json`, `cert_*-D.json`, `wave_*`, `distort_heldout_p{4,5}.log`, `cubepredict_F35.log`, `cube_distorted_F35.json`, `d0_*.log`, `d1_*.log`).
+
 ## Open
 
-- F34: the space objective should include distorted meshes (periodic blocks as in `freespace_supercell.py`), since the regular-mesh score overstates gains. Not tried: a converged ML4n88n, stiffness rules at degree 5, a pattern screen with the Newton solver, degree 6.
+- F35: optimize for the field error (rate p + 1), which decides below several hundred wavelengths and has not been an objective so far; ML5n102's pattern is the natural start. Also: why the cube error of ML4n88n-D exceeds the interior prediction, more mesh seeds, and ML4n60 in the travelling-wave test for the paper's baseline.
+
+- F34 (distorted-mesh objective: done in F35). Not tried: a converged ML4n88n, stiffness rules at degree 5, a pattern screen with the Newton solver, degree 6.
 
 - F33 (partly done in F34): still not tried: richer degree-5 faces above 111 nodes and a stronger degree-6 search (edge enrichment, over 150 nodes). F33 supersedes the "best pair" statements below for degree 5.
 

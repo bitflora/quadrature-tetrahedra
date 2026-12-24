@@ -1,0 +1,1 @@
+i88_a91.jsonl -6.2192 -> -6.8389 steps 0 |g| 1.89e+00 279s | regular-lattice 88 Ep Ep F1 F3 F6 I4 I4 I12 npar [65, 30] f -6.839 | lmax 2599 nc 269 C 1.44e-09 1.54e-09 cost 90 92.8 | minw*n 0.019 minb 0.091 ev 0 sig 1.9e+00 err 4e-07

@@ -64,7 +64,7 @@ def fgh(el, z, Ck, ks, q=60, t=8, hess=True):
     return f, gz, .5 * (H + H.T)
 
 
-def newton(el, z, Ck, ks, iters=25, q=60, tol=1e-5, verbose=False, delta=None):
+def newton(el, z, Ck, ks, iters=25, q=60, tol=1e-5, verbose=False, delta=None, fgh=fgh):
     """Trust-region Newton in the metric of z; returns z, f, |g|, radius."""
     f, g, H = fgh(el, z, Ck, ks, q); delta = delta or .1 * max(1, np.linalg.norm(z)); nrej = 0
     w, V = np.linalg.eigh(H); 

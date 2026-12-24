@@ -44,6 +44,9 @@ def grad(T, S, N, d, h=1e-3):
     return np.array([(frozen(T, S, project(S.pat, S.t + h * v, d)) - frozen(T, S, project(S.pat, S.t - h * v, d))) / (2 * h) for v in N])
 
 
+ON_STEP = None    # called with (T, S, number of steps, |g|) after every accepted step (checkpointing)
+
+
 def run(T, S, seconds, inner=40, tol=2e-4, verbose=False, floor=(5e-3, 5e-3)):
     d = 2 * T.p - 2; t0 = time.time(); N = tangent(S.pat, S.t, d); H = None; g = None; hist = [S.f]; stall = 0; step = .1
     if not len(N): S.refine(400); return S, hist, 0.0
@@ -72,6 +75,7 @@ def run(T, S, seconds, inner=40, tol=2e-4, verbose=False, floor=(5e-3, 5e-3)):
         if H is not None and sy > 1e-8 * np.linalg.norm(s) * np.linalg.norm(y):
             r = 1 / sy; I = np.eye(len(s)); H = (I - r * np.outer(s, y)) @ H @ (I - r * np.outer(y, s)) + r * np.outer(s, s)
         N = N1; g = gn; hist.append(S.f)
+        if ON_STEP: ON_STEP(T, S, len(hist), float(np.linalg.norm(g)))
         if len(hist) > 6 and hist[-6] - hist[-1] < tol * 5: S.refine(4 * inner); stall += 1; H = None; g = None
         if stall > 3: break
     S.refine(3 * inner); hist.append(S.f)

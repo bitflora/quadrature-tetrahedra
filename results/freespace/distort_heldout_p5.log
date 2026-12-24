@@ -1,0 +1,8 @@
+i129_ex.jsonl                n 129 f -5.1119 jitter 0.1 lmax 27821 score 421.4 595.2 | jitter 0.2 lmax 43366 score 583.2 902.7 | mean kh 1.4: 495.8 kh 2: 733.0
+final_ML5n107b.jsonl         n 107 f -5.2857 jitter 0.1 lmax 11741 score 290.4 204.1 | jitter 0.2 lmax 16968 score 460.3 536.9 | mean kh 1.4: 365.6 kh 2: 331.0
+final_ML5n102.jsonl          n 102 f -5.1201 jitter 0.1 lmax 2156 score 289.5 333.9 | jitter 0.2 lmax 3569 score 427.4 470.2 | mean kh 1.4: 351.7 kh 2: 396.2
+final_ML5n106.jsonl          n 106 f -5.0208 jitter 0.1 lmax 3466 score 350.1 407.6 | jitter 0.2 lmax 5177 score 499.1 551.4 | mean kh 1.4: 418.0 kh 2: 474.1
+d0_final_ML5n107b.jsonl      n 107 f -5.3695 jitter 0.1 lmax 11964 score 238.7 179.8 | jitter 0.2 lmax 16346 score 477.0 513.3 | mean kh 1.4: 337.4 kh 2: 303.8
+d0_final_ML5n107a.jsonl      n 107 f -5.0762 jitter 0.1 lmax 22619 score 299.8 224.6 | jitter 0.2 lmax 31274 score 708.5 707.9 | mean kh 1.4: 460.9 kh 2: 398.8
+d0_final_ML5n102.jsonl       n 102 f -5.1334 jitter 0.1 lmax 2271 score 287.7 336.0 | jitter 0.2 lmax 3578 score 414.3 460.5 | mean kh 1.4: 345.3 kh 2: 393.4
+d0_final_ML5n106.jsonl       n 106 f -5.0396 jitter 0.1 lmax 3431 score 341.5 406.1 | jitter 0.2 lmax 5068 score 483.3 542.9 | mean kh 1.4: 406.3 kh 2: 469.6

@@ -1,0 +1,1 @@
+i88_ex.jsonl -6.2146 -> -6.9089 steps 0 |g| 2.57e+01 401s | regular-lattice 88 Ep Ep F1 F3 F6 I4 I4 I12 npar [217, 58] f -6.909 | lmax 3341 nc 269 C 2.06e-09 4.74e-10 cost 122 58.4 | minw*n 0.019 minb 0.091 ev 0 sig 2.6e+01 err 3e-05

@@ -1,0 +1,1 @@
+final_ML5n107b.jsonl -5.5684 -> -5.8064 steps 0 |g| 1.70e+00 494s | regular-lattice 107 Em Ep Ep F1 F3 F3 F6 I1 I4 I4 I12 npar [181, 55] f -5.806 | lmax 11423 nc 318 C 2.34e-11 cost 411 | minw*n 0.016 minb 0.059 ev 0 sig 1.7e+00 err 1e-04

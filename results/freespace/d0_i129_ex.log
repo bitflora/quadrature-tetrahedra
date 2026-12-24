@@ -1,0 +1,1 @@
+i129_ex.jsonl -5.2301 -> -5.2304 steps 0 |g| 3.15e+03 303s | regular-lattice 129 Em Ep Ep F3 F3 F3 F6 I1 I4 I6 I12 I12 npar [216, 62] f -5.230 | lmax 22978 nc 426 C 1.16e-11 cost 639 | minw*n 0.008 minb 0.063 ev 0 sig 3.1e+03 err 8e-05

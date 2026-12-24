@@ -1,0 +1,1460 @@
+[
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 0.001,
+  "kh": 2.804061522215555,
+  "cost": 44454.637492116955,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 0.0001,
+  "kh": 1.7712037856919767,
+  "cost": 279249.94610746496,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 1e-05,
+  "kh": 1.1176618535292915,
+  "cost": 1761268.270425347,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML4n88n",
+  "error": 0.001,
+  "kh": 3.273022680903281,
+  "cost": 22560.394223241394,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML4n88n",
+  "error": 0.0001,
+  "kh": 2.119010640890783,
+  "cost": 128413.35515588055,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML4n88n",
+  "error": 1e-05,
+  "kh": 1.3566954522782826,
+  "cost": 764210.9685234249,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML4n88n-D",
+  "error": 0.001,
+  "kh": 3.281057554198763,
+  "cost": 22428.644669210957,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML4n88n-D",
+  "error": 0.0001,
+  "kh": 2.1365560696810912,
+  "cost": 124738.70954530303,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML4n88n-D",
+  "error": 1e-05,
+  "kh": 1.3787171894356878,
+  "cost": 719378.847494451,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML4n88h-D",
+  "error": 0.001,
+  "kh": 3.1237342995008777,
+  "cost": 25046.28729097024,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML4n88h-D",
+  "error": 0.0001,
+  "kh": 2.0339383048259774,
+  "cost": 139344.10530313666,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML4n88h-D",
+  "error": 1e-05,
+  "kh": 1.301070255583653,
+  "cost": 832217.2423961167,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML5n129q-R",
+  "error": 0.001,
+  "kh": 4.10917660907009,
+  "cost": 59255.08403302183,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML5n129q-R",
+  "error": 0.0001,
+  "kh": 2.834108747191375,
+  "cost": 261865.81377187587,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML5n129q-R",
+  "error": 1e-05,
+  "kh": 1.9483700180266286,
+  "cost": 1172354.880667641,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML5n107b",
+  "error": 0.001,
+  "kh": 3.667287606529545,
+  "cost": 41791.17302739671,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML5n107b",
+  "error": 0.0001,
+  "kh": 2.5217083696799176,
+  "cost": 186932.582133353,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML5n107b",
+  "error": 1e-05,
+  "kh": 1.707355207956288,
+  "cost": 889547.0219084756,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML5n107b-D0",
+  "error": 0.001,
+  "kh": 3.6554729081050614,
+  "cost": 42418.12049861201,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML5n107b-D0",
+  "error": 0.0001,
+  "kh": 2.5283530640558256,
+  "cost": 185342.41667540566,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML5n107b-D0",
+  "error": 1e-05,
+  "kh": 1.7175170238550672,
+  "cost": 870405.2421375194,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML5n106-D0",
+  "error": 0.001,
+  "kh": 3.720854529218902,
+  "cost": 20810.72069897626,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML5n106-D0",
+  "error": 0.0001,
+  "kh": 2.554800889738703,
+  "cost": 93633.15347127554,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML5n106-D0",
+  "error": 1e-05,
+  "kh": 1.7260138450351934,
+  "cost": 449449.3793206864,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML5n102-D0",
+  "error": 0.001,
+  "kh": 3.6552239829793245,
+  "cost": 17006.36065995011,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML5n102-D0",
+  "error": 0.0001,
+  "kh": 2.5160212925181504,
+  "cost": 75754.79284454741,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 10.0,
+  "element": "ML5n102-D0",
+  "error": 1e-05,
+  "kh": 1.7101698140981516,
+  "cost": 354903.610381921,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 0.001,
+  "kh": 2.746497547229151,
+  "cost": 48300.35948049966,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 0.0001,
+  "kh": 1.7672457568051885,
+  "cost": 281760.0623616673,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 1e-05,
+  "kh": 1.1176934633871256,
+  "cost": 1761069.0348398283,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML4n88n",
+  "error": 0.001,
+  "kh": 3.179744929289338,
+  "cost": 25326.408638777903,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML4n88n",
+  "error": 0.0001,
+  "kh": 2.112289735062411,
+  "cost": 130055.51988166853,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML4n88n",
+  "error": 1e-05,
+  "kh": 1.3565208179422272,
+  "cost": 764604.5732419096,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML4n88n-D",
+  "error": 0.001,
+  "kh": 3.241708023548432,
+  "cost": 23537.63593223472,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML4n88n-D",
+  "error": 0.0001,
+  "kh": 2.133138979273045,
+  "cost": 125539.91143578048,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML4n88n-D",
+  "error": 1e-05,
+  "kh": 1.3784615838816479,
+  "cost": 719912.5682201292,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML4n88h-D",
+  "error": 0.001,
+  "kh": 3.0926968906899703,
+  "cost": 26066.95319289581,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML4n88h-D",
+  "error": 0.0001,
+  "kh": 2.0306508255275815,
+  "cost": 140248.65173066434,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML4n88h-D",
+  "error": 1e-05,
+  "kh": 1.3008581407588025,
+  "cost": 832760.1726036103,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML5n129q-R",
+  "error": 0.001,
+  "kh": 4.063159206230627,
+  "cost": 61985.411581236614,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML5n129q-R",
+  "error": 0.0001,
+  "kh": 2.8218096610588166,
+  "cost": 266461.2024466224,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML5n129q-R",
+  "error": 1e-05,
+  "kh": 1.9473856974104649,
+  "cost": 1174726.98045525,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML5n107b",
+  "error": 0.001,
+  "kh": 3.5006637815248136,
+  "cost": 50334.16163004649,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML5n107b",
+  "error": 0.0001,
+  "kh": 2.503446270459748,
+  "cost": 192447.0884205435,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML5n107b",
+  "error": 1e-05,
+  "kh": 1.7071306014711385,
+  "cost": 890015.263680422,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML5n107b-D0",
+  "error": 0.001,
+  "kh": 3.38515020129369,
+  "cost": 57678.49584420973,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML5n107b-D0",
+  "error": 0.0001,
+  "kh": 2.4917737549972805,
+  "cost": 196467.749644345,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML5n107b-D0",
+  "error": 1e-05,
+  "kh": 1.716965674843644,
+  "cost": 871523.7928036732,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML5n106-D0",
+  "error": 0.001,
+  "kh": 3.081772461482353,
+  "cost": 44223.75395427336,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML5n106-D0",
+  "error": 0.0001,
+  "kh": 2.3880542320824993,
+  "cost": 122653.83846353974,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML5n106-D0",
+  "error": 1e-05,
+  "kh": 1.7119714545930103,
+  "cost": 464378.1844487334,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML5n102-D0",
+  "error": 0.001,
+  "kh": 3.0503874077008337,
+  "cost": 35062.86225655264,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML5n102-D0",
+  "error": 0.0001,
+  "kh": 2.3512188189488654,
+  "cost": 99333.36936636402,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 100.0,
+  "element": "ML5n102-D0",
+  "error": 1e-05,
+  "kh": 1.694255447976753,
+  "cost": 368427.2972712502,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 0.001,
+  "kh": 2.260695763097033,
+  "cost": 105220.10808686404,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 0.0001,
+  "kh": 1.6350654512201188,
+  "cost": 384526.83820297796,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 1e-05,
+  "kh": 1.1145244083265087,
+  "cost": 1781184.4245932915,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML4n88n",
+  "error": 0.001,
+  "kh": 2.5827701804460714,
+  "cost": 58183.479474670974,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML4n88n",
+  "error": 0.0001,
+  "kh": 1.935107773872997,
+  "cost": 184638.43615665747,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML4n88n",
+  "error": 1e-05,
+  "kh": 1.342181073644602,
+  "cost": 797807.8437081687,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML4n88n-D",
+  "error": 0.001,
+  "kh": 2.7257467790058088,
+  "cost": 47088.666799407656,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML4n88n-D",
+  "error": 0.0001,
+  "kh": 1.991445958130076,
+  "cost": 165266.30717689195,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML4n88n-D",
+  "error": 1e-05,
+  "kh": 1.357664090183953,
+  "cost": 765048.7327033805,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML4n88h-D",
+  "error": 0.001,
+  "kh": 2.6195161928255954,
+  "cost": 50647.18980693584,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML4n88h-D",
+  "error": 0.0001,
+  "kh": 1.8894575385415429,
+  "cost": 187107.4830919724,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML4n88h-D",
+  "error": 1e-05,
+  "kh": 1.283925998165766,
+  "cost": 877565.8834949738,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML5n129q-R",
+  "error": 0.001,
+  "kh": 3.3258830422612338,
+  "cost": 138075.60548575973,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML5n129q-R",
+  "error": 0.0001,
+  "kh": 2.555824185119595,
+  "cost": 395932.31182377023,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML5n129q-R",
+  "error": 1e-05,
+  "kh": 1.881318332878316,
+  "cost": 1348638.9462768903,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML5n107b",
+  "error": 0.001,
+  "kh": 2.83564306352128,
+  "cost": 116911.75825019616,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML5n107b",
+  "error": 0.0001,
+  "kh": 2.2983411061855423,
+  "cost": 270898.4413991973,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML5n107b",
+  "error": 1e-05,
+  "kh": 1.6886696603233078,
+  "cost": 929577.5828175803,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML5n107b-D0",
+  "error": 0.001,
+  "kh": 2.7352563253126077,
+  "cost": 135311.14705165382,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML5n107b-D0",
+  "error": 0.0001,
+  "kh": 2.2130271413289377,
+  "cost": 315775.7232493098,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML5n107b-D0",
+  "error": 1e-05,
+  "kh": 1.6855723729146992,
+  "cost": 938287.8270060994,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML5n106-D0",
+  "error": 0.001,
+  "kh": 2.4571809907870277,
+  "cost": 109423.17138252647,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML5n106-D0",
+  "error": 0.0001,
+  "kh": 1.9574337514224507,
+  "cost": 271712.48559879925,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML5n106-D0",
+  "error": 1e-05,
+  "kh": 1.538313044726411,
+  "cost": 712326.3238031667,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML5n102-D0",
+  "error": 0.001,
+  "kh": 2.423963908552954,
+  "cost": 87935.20226154412,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML5n102-D0",
+  "error": 0.0001,
+  "kh": 1.9210839768766763,
+  "cost": 222885.5762475306,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.1,
+  "waves": 1000.0,
+  "element": "ML5n102-D0",
+  "error": 1e-05,
+  "kh": 1.5041261089828284,
+  "cost": 593103.3318833609,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 0.001,
+  "kh": 2.715747032351511,
+  "cost": 76296.52064557631,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 0.0001,
+  "kh": 1.721117847725012,
+  "cost": 472954.71020454785,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 1e-05,
+  "kh": 1.087711400877742,
+  "cost": 2964880.988314401,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML4n88n",
+  "error": 0.001,
+  "kh": 3.098561365587802,
+  "cost": 37155.64194814862,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML4n88n",
+  "error": 0.0001,
+  "kh": 2.0247546476881424,
+  "cost": 203786.56891075976,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML4n88n",
+  "error": 1e-05,
+  "kh": 1.3011488341890847,
+  "cost": 1194970.730024347,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML4n88n-D",
+  "error": 0.001,
+  "kh": 3.1078174738277236,
+  "cost": 36710.6776222434,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML4n88n-D",
+  "error": 0.0001,
+  "kh": 2.0425938837071658,
+  "cost": 196737.11986284808,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML4n88n-D",
+  "error": 1e-05,
+  "kh": 1.3206567850381834,
+  "cost": 1125782.6467112966,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML4n88h-D",
+  "error": 0.001,
+  "kh": 2.95287299169848,
+  "cost": 44216.638973705645,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML4n88h-D",
+  "error": 0.0001,
+  "kh": 1.9363465998731224,
+  "cost": 239129.08877296787,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML4n88h-D",
+  "error": 1e-05,
+  "kh": 1.2484637444357727,
+  "cost": 1383760.911158059,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML5n129q-R",
+  "error": 0.001,
+  "kh": 3.871001669941612,
+  "cost": 99883.16643769128,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML5n129q-R",
+  "error": 0.0001,
+  "kh": 2.705413897243313,
+  "cost": 418649.78255292244,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML5n129q-R",
+  "error": 1e-05,
+  "kh": 1.8710659304900412,
+  "cost": 1829908.491988831,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML5n107b",
+  "error": 0.001,
+  "kh": 3.367809014397852,
+  "cost": 74762.89167026822,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML5n107b",
+  "error": 0.0001,
+  "kh": 2.409240710681562,
+  "cost": 285466.4920442342,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML5n107b",
+  "error": 1e-05,
+  "kh": 1.6363256591857558,
+  "cost": 1341519.372033387,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML5n107b-D0",
+  "error": 0.001,
+  "kh": 3.3549484686636584,
+  "cost": 74607.49619051622,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML5n107b-D0",
+  "error": 0.0001,
+  "kh": 2.4136961554592373,
+  "cost": 278480.94638692896,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML5n107b-D0",
+  "error": 1e-05,
+  "kh": 1.6437732159883258,
+  "cost": 1294667.607832921,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML5n106-D0",
+  "error": 0.001,
+  "kh": 3.4534900839993434,
+  "cost": 36839.1821699648,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML5n106-D0",
+  "error": 0.0001,
+  "kh": 2.417827235775352,
+  "cost": 153335.1675423826,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML5n106-D0",
+  "error": 1e-05,
+  "kh": 1.6421241822717,
+  "cost": 720640.8007872406,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML5n102-D0",
+  "error": 0.001,
+  "kh": 3.4021456620444375,
+  "cost": 31063.843671752424,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML5n102-D0",
+  "error": 0.0001,
+  "kh": 2.384415917418432,
+  "cost": 128747.4861868658,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 10.0,
+  "element": "ML5n102-D0",
+  "error": 1e-05,
+  "kh": 1.6231520778340016,
+  "cost": 599556.284168027,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 0.001,
+  "kh": 2.49268841771194,
+  "cost": 107495.43086988293,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 0.0001,
+  "kh": 1.6940259201755528,
+  "cost": 503943.42483800056,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 1e-05,
+  "kh": 1.0887043869948905,
+  "cost": 2954078.9367047045,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML4n88n",
+  "error": 0.001,
+  "kh": 2.773297052625443,
+  "cost": 57900.14015927196,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML4n88n",
+  "error": 0.0001,
+  "kh": 1.9817911252286418,
+  "cost": 222041.2473924509,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML4n88n",
+  "error": 1e-05,
+  "kh": 1.298703434061189,
+  "cost": 1203996.4871582096,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML4n88n-D",
+  "error": 0.001,
+  "kh": 2.814032532886225,
+  "cost": 54613.24244700598,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML4n88n-D",
+  "error": 0.0001,
+  "kh": 2.0070202633030214,
+  "cost": 211060.7071115652,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML4n88n-D",
+  "error": 1e-05,
+  "kh": 1.318415293042671,
+  "cost": 1133458.150444559,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML4n88h-D",
+  "error": 0.001,
+  "kh": 2.719673296252542,
+  "cost": 61446.59893313315,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML4n88h-D",
+  "error": 0.0001,
+  "kh": 1.903146452317904,
+  "cost": 256257.13071471822,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML4n88h-D",
+  "error": 1e-05,
+  "kh": 1.2463812224152082,
+  "cost": 1393032.369841635,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML5n129q-R",
+  "error": 0.001,
+  "kh": 3.71223438887351,
+  "cost": 118098.44465215044,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML5n129q-R",
+  "error": 0.0001,
+  "kh": 2.6722026008418003,
+  "cost": 439853.65680966876,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML5n129q-R",
+  "error": 1e-05,
+  "kh": 1.870363239903613,
+  "cost": 1832660.0094833598,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML5n107b",
+  "error": 0.001,
+  "kh": 3.1751712518222877,
+  "cost": 94625.30572489293,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML5n107b",
+  "error": 0.0001,
+  "kh": 2.3795666421384367,
+  "cost": 299974.5580841727,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML5n107b",
+  "error": 1e-05,
+  "kh": 1.6354947540805604,
+  "cost": 1344247.6596977648,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML5n107b-D0",
+  "error": 0.001,
+  "kh": 3.110005821698745,
+  "cost": 101037.14664457618,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML5n107b-D0",
+  "error": 0.0001,
+  "kh": 2.3630121481322686,
+  "cost": 303153.13490815077,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML5n107b-D0",
+  "error": 1e-05,
+  "kh": 1.6418667259074127,
+  "cost": 1300691.418106897,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML5n106-D0",
+  "error": 0.001,
+  "kh": 2.937663349718932,
+  "cost": 70361.44235346407,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML5n106-D0",
+  "error": 0.0001,
+  "kh": 2.263375857569154,
+  "cost": 199671.51682831527,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML5n106-D0",
+  "error": 1e-05,
+  "kh": 1.6307072464137324,
+  "cost": 741035.185341706,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML5n102-D0",
+  "error": 0.001,
+  "kh": 2.903355668062908,
+  "cost": 58568.734821487946,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML5n102-D0",
+  "error": 0.0001,
+  "kh": 2.2303557913838277,
+  "cost": 168178.39932818033,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 100.0,
+  "element": "ML5n102-D0",
+  "error": 1e-05,
+  "kh": 1.6113829961335702,
+  "cost": 617265.0697471126,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 0.001,
+  "kh": 1.922356092359976,
+  "cost": 303897.15489883756,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 0.0001,
+  "kh": 1.4235358383464318,
+  "cost": 1010621.1128417962,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML4n88d-SR+A91",
+  "error": 1e-05,
+  "kh": 1.0444039772509115,
+  "cost": 3488091.908395577,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML4n88n",
+  "error": 0.001,
+  "kh": 2.172084027206958,
+  "cost": 153871.67720171154,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML4n88n",
+  "error": 0.0001,
+  "kh": 1.658412685987873,
+  "cost": 452787.8144987452,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML4n88n",
+  "error": 1e-05,
+  "kh": 1.225417338780379,
+  "cost": 1518899.6829091778,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML4n88n-D",
+  "error": 0.001,
+  "kh": 2.2186336941427593,
+  "cost": 141342.25004707562,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML4n88n-D",
+  "error": 0.0001,
+  "kh": 1.6906126417877878,
+  "cost": 419216.11524523754,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML4n88n-D",
+  "error": 1e-05,
+  "kh": 1.244866418696747,
+  "cost": 1426012.7586182638,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML4n88h-D",
+  "error": 0.001,
+  "kh": 2.12317600496617,
+  "cost": 165432.49072262066,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML4n88h-D",
+  "error": 0.0001,
+  "kh": 1.6032873070970999,
+  "cost": 508767.52304215624,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML4n88h-D",
+  "error": 1e-05,
+  "kh": 1.1764396876000605,
+  "cost": 1755036.4042010282,
+  "extrapolated": true
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML5n129q-R",
+  "error": 0.001,
+  "kh": 2.9611067220848635,
+  "cost": 291722.21036478085,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML5n129q-R",
+  "error": 0.0001,
+  "kh": 2.402225535644912,
+  "cost": 673489.1747153709,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML5n129q-R",
+  "error": 1e-05,
+  "kh": 1.8222732277747957,
+  "cost": 2033910.1213099111,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML5n107b",
+  "error": 0.001,
+  "kh": 2.604204547855035,
+  "cost": 209110.3547746242,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML5n107b",
+  "error": 0.0001,
+  "kh": 2.084295749891723,
+  "cost": 509610.70113246713,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML5n107b",
+  "error": 1e-05,
+  "kh": 1.5952716567701588,
+  "cost": 1485037.1365707123,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML5n107b-D0",
+  "error": 0.001,
+  "kh": 2.535481458914389,
+  "cost": 228709.4580165537,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML5n107b-D0",
+  "error": 0.0001,
+  "kh": 2.0285218559629925,
+  "cost": 558222.2150976849,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML5n107b-D0",
+  "error": 1e-05,
+  "kh": 1.5695471118949824,
+  "cost": 1557501.4385911885,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML5n106-D0",
+  "error": 0.001,
+  "kh": 2.3427219899676084,
+  "cost": 173964.17322895332,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML5n106-D0",
+  "error": 0.0001,
+  "kh": 1.858468791113267,
+  "cost": 439260.0875665829,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML5n106-D0",
+  "error": 1e-05,
+  "kh": 1.452504688739636,
+  "cost": 1177260.7417116556,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML5n102-D0",
+  "error": 0.001,
+  "kh": 2.3089951739917107,
+  "cost": 146411.33705318515,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML5n102-D0",
+  "error": 0.0001,
+  "kh": 1.8256128770842692,
+  "cost": 374655.4425314438,
+  "extrapolated": false
+ },
+ {
+  "jitter": 0.2,
+  "waves": 1000.0,
+  "element": "ML5n102-D0",
+  "error": 1e-05,
+  "kh": 1.4250115835661985,
+  "cost": 1009237.1511153156,
+  "extrapolated": false
+ }
+]

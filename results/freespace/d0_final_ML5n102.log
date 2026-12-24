@@ -1,0 +1,1 @@
+final_ML5n102.jsonl -5.2005 -> -5.2246 steps 0 |g| 2.53e-05 291s | regular-lattice 102 Em Ep Ep F3 F3 F6 I4 I4 I12 npar [165, 51] f -5.225 | lmax 2098 nc 300 C 2.45e-10 cost 409 | minw*n 0.009 minb 0.079 ev 0 sig 2.5e-05 err 1e-04

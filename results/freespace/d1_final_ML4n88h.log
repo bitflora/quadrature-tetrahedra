@@ -1,0 +1,5 @@
+419s f -7.5589 |g| 73.316 a 0.002 -> None
+788s f -7.5856 |g| 48.642 a 0.002 -> None
+1165s f -7.6033 |g| 40.818 a 0.002 -> None
+1473s f -7.6243 |g| 37.559 a 0.002 -> None
+d0_final_ML4n88h.jsonl -7.5171 -> -7.6450 steps 2 |g| 0.00e+00 1702s | regular-lattice 88 Ep Ep F1 F3 F6 I4 I4 I12 npar [217, 58] f -7.645 | lmax 2186 nc 269 C 9.84e-10 7.44e-10 cost 68.2 59.3 | minw*n 0.030 minb 0.093 ev 2 sig 0.0e+00 err 3e-05

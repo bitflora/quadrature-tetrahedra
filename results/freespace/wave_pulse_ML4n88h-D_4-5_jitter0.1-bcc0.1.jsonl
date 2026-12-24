@@ -1,0 +1,4 @@
+{"test": "pulse", "element": "ML4n88h-D", "n": 88, "p": 4, "mesh": "jitter0.1", "N": 4, "seed": 1, "rms": 0.00030850396022230505, "lambda_max": 41299.92140436293, "dofs": 15691, "elements": 384, "cost": 604325863.4845481}
+{"test": "pulse", "element": "ML4n88h-D", "n": 88, "p": 4, "mesh": "jitter0.1", "N": 5, "seed": 1, "rms": 9.942425085794094e-05, "lambda_max": 65457.54687553455, "dofs": 31224, "elements": 750, "cost": 1485957780.8693058}
+{"test": "pulse", "element": "ML4n88h-D", "n": 88, "p": 4, "mesh": "bcc0.1", "N": 4, "seed": 1, "rms": 3.9557616618021557e-05, "lambda_max": 124519.58295389946, "dofs": 40011, "elements": 960, "cost": 2623344981.931733}
+{"test": "pulse", "element": "ML4n88h-D", "n": 88, "p": 4, "mesh": "bcc0.1", "N": 5, "seed": 1, "rms": 1.2877082232455719e-05, "lambda_max": 194436.2018631415, "dofs": 75949, "elements": 1800, "cost": 6146479165.812342}
