@@ -6,6 +6,7 @@
 \pgfplotsset{compat=1.17}
 \usepackage[hidelinks]{hyperref}
 
+\setlength{\belowcaptionskip}{4pt}
 \newtheorem{proposition}{Proposition}
 \newcommand{\U}{\mathcal{U}}
 \newcommand{\Pp}{\mathcal{P}}
@@ -20,14 +21,14 @@
 
 \begin{abstract}
 Continuous mass-lumped finite elements on tetrahedra were known up to degree four.
-We report the first elements of degree five (115, 123 and 129 nodes in prescribed spaces) and degree six (238 to 311 nodes), found by a systematic search over enriched polynomial spaces and node orbit patterns.
-Existence, positivity of the weights, interiority of the nodes and unisolvence are proven for every reported element by interval Krawczyk tests.
-Equation counting explains why degree five was not reached by hand: in Mulder's family of spaces the smallest ones have fewer unknowns than accuracy equations.
-Two further observations decide the efficiency of the elements.
-First, enriching the edges (edge degree $p+1$) lowers the dispersion error constant by up to an order of magnitude; it also yields new degree-four elements with 72, 88 and 94 nodes.
-Second, with the nodes and weights fixed, the accuracy conditions are linear in the space, so the space itself can be optimized; doing so against a small-wavenumber dispersion objective lowers both the largest eigenvalue and the error constant about 2.5-fold at degrees four and five, and the optimized spaces are again certified.
-In a cost model for explicit time stepping, the resulting degree-four element is 5--14 times cheaper than the best published degree-four element at relative eigenvalue errors of $10^{-4}$ to $10^{-6}$; a degree-five element is cheaper below an error of about $1.7\cdot10^{-9}$; and degree six remains 2.7--3.4 times costlier than degree five down to $10^{-11}$.
-We also give new and certified quadrature rules for the stiffness matrices, and prove that symmetric elements with positive weights need at least 11, 24, 44 and 72 nodes at degrees two to five, and that these counts are attained.
+We report the first elements of degree five (from 72 nodes) and degree six (238 to 311 nodes).
+The first of them were found by a systematic search over enriched polynomial spaces and node orbit patterns.
+The better ones come from treating the finite element space itself as an unknown: we show that every positive symmetric quadrature rule that is exact to degree $2p-2$ and has enough nodes on edges and faces carries a conforming and accurate space of degree $p$, and that the remaining freedom in this space can be optimized together with the nodes.
+As a consequence the minimum node counts of symmetric elements with positive weights can be determined: they are 11, 24, 44 and 72 at degrees two to five.
+Existence, positivity of the weights, unisolvence and conformity are proven by interval arithmetic for all elements and for the optimized spaces at degrees four and five.
+In a cost model for explicit time stepping, an 88-node degree-four element is 5--14 times cheaper than the best published one at relative eigenvalue errors of $10^{-4}$ to $10^{-6}$ on a regular mesh.
+Which element is cheapest depends on the error that is measured: eigenvalues of a cube benefit from cancellation between wave directions that a travelling wave does not see. For travelling waves on distorted meshes, elements with optimized nodes and spaces cost 0.38--0.51 times (degree four, 88 nodes) and 0.29--0.64 times (degree five, 102 nodes) as much as our best elements whose nodes were found in a prescribed space.
+We also give new and certified quadrature rules for the stiffness matrices.
 \end{abstract}
 
 \section{Introduction}
@@ -40,11 +41,11 @@ On tetrahedra the highest degree has been four: Geevers, Mulder and van der Vegt
 
 This paper makes five contributions.
 \begin{enumerate}
-\item A systematic search, exhaustive over the orbit patterns admitted by each space, that reproduces the published elements and finds elements of degree five and six (Section~\ref{sec:elements}). Each element comes with a computer-assisted existence proof.
-\item An explanation of the difficulty: the minimal spaces at degree five and six have an equation deficit (Section~\ref{sec:counts}).
-\item The observation that the space is a design variable as important as the nodes. At fixed nodes the accuracy equations are linear in the space; optimizing it, including the face trace, gives the cheapest elements at every accuracy we could measure (Section~\ref{sec:spaceopt}).
-\item A cost comparison across degrees four to six at equal accuracy down to relative errors of $10^{-11}$, together with stiffness quadrature rules matched to the elements (Sections~\ref{sec:stiffness}--\ref{sec:cost}).
-\item The minimum node counts at degrees two to five when the space is left free, with proof (Section~\ref{sec:minimal}).
+\item A systematic search, exhaustive over the orbit patterns admitted by each prescribed space, that reproduces the published elements and finds elements of degree five and six (Section~\ref{sec:elements}). Each element comes with a computer-assisted existence proof.
+\item An explanation of the difficulty: the smallest of the prescribed spaces at degree five and six have an equation deficit (Section~\ref{sec:counts}).
+\item The observation that the space is a design variable as important as the nodes. At fixed nodes the accuracy equations are linear in the space, so it can be optimized, including the face trace (Section~\ref{sec:spaceopt}).
+\item Elements with a free space: a criterion for a quadrature rule to carry an element, the minimum node counts at degrees two to five, elements whose nodes and space are optimized together, and a short proof technique for their spaces (Section~\ref{sec:free}).
+\item A cost comparison across degrees four to six at equal accuracy, for eigenvalues of a cube and for travelling waves on distorted meshes, together with stiffness quadrature rules matched to the elements (Sections~\ref{sec:stiffness}, \ref{sec:cost} and~\ref{sec:waves}).
 \end{enumerate}
 All elements, spaces, rules, certificates and code are available in the supplementary repository.
 
@@ -94,7 +95,7 @@ Elements are compared on the Dirichlet Laplacian on the unit cube, meshed with $
 
 \section{Equation counts}\label{sec:counts}
 
-Table~\ref{tab:counts} lists the invariant equations and the best surplus of unknowns for Mulder's spaces of degree five and six. All 9{,}684 spaces of the form $\Pp_5$ plus at most two face orbits (degrees 6--8) and two interior orbits (degrees 6--9) have fewer unknowns than equations; with up to three orbits each, 89{,}719 spaces below 123 nodes give 308 with surplus $\ge0$, the smallest at 104 nodes. A nonnegative surplus is necessary but far from sufficient: among the edge-enriched spaces scanned at degrees four to six, no space with surplus $\le1$ gave any exact solution, and the square system $\U(6,6,8,10)$ gave none in $6.6\cdot10^5$ starts.
+This section and the next concern prescribed spaces; with a free space there are far fewer equations (Section~\ref{sec:free}). Table~\ref{tab:counts} lists the invariant equations and the best surplus of unknowns for Mulder's spaces of degree five and six. All 9{,}684 spaces of the form $\Pp_5$ plus at most two face orbits (degrees 6--8) and two interior orbits (degrees 6--9) have fewer unknowns than equations; with up to three orbits each, 89{,}719 spaces below 123 nodes give 308 with surplus $\ge0$, the smallest at 104 nodes. A nonnegative surplus is necessary but far from sufficient: among the edge-enriched spaces scanned at degrees four to six, no space with surplus $\le1$ gave any exact solution, and the square system $\U(6,6,8,10)$ gave none in $6.6\cdot10^5$ starts.
 
 \begin{table}[t]\centering\small
 \caption{Invariant accuracy equations and the best surplus (unknowns $-$ equations) over admissible patterns. $^\dagger$: spaces containing elements reported here.}\label{tab:counts}
@@ -115,10 +116,10 @@ $\U(5,5,7,9)$ & 144 & 28 & $+2$ & $\U(6,6,9,12)^\dagger$ & 311 & 54 & $+9$\\
 
 \section{Elements}\label{sec:elements}
 
-The search reproduces the triangles of degrees 2--5 (including Mulder's one-parameter family at degree five) and the tetrahedra ML2n15, ML3n32, ML4n60 and ML4n61 of \cite{Geevers2018}. A sweep of $\Pp_4$ plus up to two face and two interior orbits found nothing below 60 nodes. The new elements are listed in Table~\ref{tab:elements}; all are proven in the sense of Section~\ref{sec:method}.
+The search reproduces the triangles of degrees 2--5 (including Mulder's one-parameter family at degree five) and the tetrahedra ML2n15, ML3n32, ML4n60 and ML4n61 of \cite{Geevers2018}. A sweep of $\Pp_4$ plus up to two face and two interior orbits found nothing below 60 nodes within that family of spaces. The new elements are listed in Table~\ref{tab:elements}; all are proven in the sense of Section~\ref{sec:method}.
 
-\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{4pt}
-\caption{New mass-lumped tetrahedra (all proven). $w_{\min}$: certified lower bound on the smallest weight (unit volume). $\lmax$: Bloch value $\times h^2$ with exact stiffness, own space.}\label{tab:elements}
+\begin{table}[t]\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{New mass-lumped tetrahedra in prescribed spaces (all proven). $w_{\min}$: certified lower bound on the smallest weight (unit volume). $\lmax$: Bloch value $\times h^2$ with exact stiffness, own space.}\label{tab:elements}
 \begin{tabular}{llllrr}
 \toprule
 Element & Space & Pattern & Eq./unk. & $w_{\min}$ & $\lmax$\\
@@ -135,13 +136,13 @@ ML6n283 & $\U(6,6,8,12)$ & V, E2, 2E, 3F, 2F6, C, 2I4, 2I6, 8I12, 2I24 & 52/59 &
 ML6n298 & $\U(6,6,10,11)$ & V, E2, 2E, 4F, 4F6, 3I4, 7I12, I24 & 49/57 & $3.0\cdot10^{-5}$ & $2.21\cdot10^5$\\
 ML6n311b & $\U(6,6,9,12)$ & V, E2, 2E, F3, 3F, 3F6, C, 2I4, 2I6, 8I12, 2I24 & 54/63 & $2.5\cdot10^{-5}$ & $2.5\cdot10^{5\ddagger}$\\
 \bottomrule
-\multicolumn{6}{l}{\footnotesize $^a$ face orbits 4.1.1, 3.2.1, 3.3.1; interior orbits 4.1.1.1, 4.2.1.1, 3.2.2.1 (exponent patterns of symmetrized monomials).}\\
-\multicolumn{6}{l}{\footnotesize $^\ddagger$ Dirichlet mesh value at $N=1$. For reference, ML4n60 (best space of \cite{Geevers2018}): $\lmax=8.43\cdot10^3$; ML3n32: 506; ML2n15: 162.}
+\multicolumn{6}{l}{\scriptsize $^a$ face orbits 4.1.1, 3.2.1, 3.3.1; interior orbits 4.1.1.1, 4.2.1.1, 3.2.2.1 (exponent patterns of symmetrized monomials).}\\
+\multicolumn{6}{l}{\scriptsize $^\ddagger$ Dirichlet mesh value at $N=1$. For reference, ML4n60 (best space of \cite{Geevers2018}): $\lmax=8.43\cdot10^3$; ML3n32: 506; ML2n15: 162.}
 \end{tabular}
 \end{table}
 
 \paragraph{Degree five.}
-The first element found, ML5n123 in $\U(5,5,7,8)$, lies on a one-parameter family; 6{,}000 random starts gave 30 exact solutions of which 2 were valid. A wider sweep found the square 115-node system, whose interior orbits coincide with ML5n123's; no valid element was found at 104--113 nodes (1{,}500 starts per pattern; exact solutions at 109 and 113 nodes all have a negative weight). Both converge at the expected rate $h^{2p}=h^{10}$ in the eigenvalue test. Their time step, however, is poor: $\lmax$ is 5--10 times that of ML4n60.
+The first element found, ML5n123 in $\U(5,5,7,8)$, lies on a one-parameter family; 6{,}000 random starts gave 30 exact solutions of which 2 were valid. A wider sweep found the square 115-node system, whose interior orbits coincide with ML5n123's; no valid element was found at 104--113 nodes in such spaces (1{,}500 starts per pattern; exact solutions at 109 and 113 nodes all have a negative weight). Both converge at the expected rate $h^{2p}=h^{10}$ in the eigenvalue test. Their time step, however, is poor: $\lmax$ is 5--10 times that of ML4n60.
 
 \paragraph{Edge enrichment.}
 The dispersion error constant varies far more between spaces than along a solution family. Raising the edge degree to $p_1=p+1$ lowers it consistently: all twelve positive solutions first found in $\U(5,6,7,8)$ have constants 8--25 times smaller than ML5n123's, some at nearly the same $\lmax$, which makes ML5n129 2.2--2.5 times cheaper than ML5n123 at every error. At degree four the same step gives ML4n72, and one more face and interior degree gives ML4n88 and ML4n94; the smallest spaces with surplus three are the best, not the largest. ML4n88d and ML5n129q are the points of their families obtained by annealing the node parameters on the score \eqref{eq:score} with a stiffness rule in the loop (Section~\ref{sec:stiffness}). Their nodes and weights are given in Appendix~\ref{app:nodes}.
@@ -202,13 +203,92 @@ Counting the C8 equations exactly reproduces the parameter counts of \cite{Geeve
 \end{itemize}
 All other rules satisfy C6--C8 to $2.5\cdot10^{-15}$ in double precision. Two lessons recur. A rule must be scored together with its element: the same rule raised one element's error constant fourfold and lowered another's, and no fixed rule improved the face-move spaces until the space was re-optimized with the rule in the loop. And the fewest points is not the best: the 54-point ML4n72 rule has a 1.56 times larger error constant than q55. Attempts to find smaller degree-15/16 rules by homotopy continuation failed because the C8 Jacobian at random starts has condition numbers of $10^{11}$--$10^{19}$; no smaller rule is known or excluded.
 
-\section{Cost at equal accuracy}\label{sec:cost}
+\section{Elements with a free space}\label{sec:free}
+
+So far the space was fixed first and changed afterwards at fixed nodes. We now drop the prescribed space altogether.
+
+\begin{proposition}\label{prop:exist}
+Let a rule with distinct nodes in $S_4$ orbits and positive weights be exact on $\Pp_{2p-2}$, and let every closed edge contain at least $p+1$ nodes and $\Pp_p$ be injective on the nodes of a closed face and on all nodes. Then there is a space $\U\supseteq\Pp_p$ such that (C1)--(C4) hold.
+\end{proposition}
+
+\begin{proof}
+We extend nodal data to polynomials, keeping $\Pp_p$ fixed. On edges use Lagrange interpolation. On a face write the data as $\Pp_p$-data plus a remainder; extend the first part by the polynomial itself and the second by its edge traces plus a face bubble of sufficiently high degree that matches the interior face nodes. In the cell do the same; the bubble must match the interior nodal values and the moments against $\Pp_{p-2}$ required by (C3). These functionals are linearly independent on bubbles of high degree, because a nonzero polynomial density is not a finite sum of point masses. For data from $\Pp_p$ the polynomial itself satisfies (C3), since the rule is exact on $\Pp_{2p-2}$. The admissible extensions form an affine set that is stable under $S_4$, so averaging makes the extension equivariant.
+\end{proof}
+
+A search for elements is thus a search for rules with only 9, 15 and 23 invariant equations at degrees four, five and six, against 14--16, 24 and 45--54 in the spaces of Table~\ref{tab:elements}. Node sets of multidimensional summation-by-parts operators are rules of a related kind; the 45-node set of degree four in \cite{Hicken2016} carries an element in our sense.
+
+\subsection{Minimal node counts}\label{sec:minimal}
+
+\begin{proposition}\label{prop:minimal}
+Among all elements satisfying (C1)--(C4), with no restriction on $\U\supseteq\Pp_p$, the minimum number of nodes is $11$, $24$, $44$ and $72$ at degrees $p=2,3,4,5$.
+\end{proposition}
+
+\begin{proof}[Proof (computer-assisted for $p=4,5$)]
+\emph{Necessary conditions.} Since $\Pp_p\Pp_{p-2}$ spans $\Pp_{2p-2}$, the nodal rule is exact on $\Pp_{2p-2}$. By (C2) the nodal function of a node outside a closed face vanishes on that face, hence the traces on closed edges and vertices are also determined by the nodes there, and $\Pp_p$ is injective on the nodes of each closed vertex, edge, face and of the cell. So the vertices are nodes, every open edge holds at least $p-1$ nodes, every open face at least $\binom{p-1}{2}$ and the interior at least $\binom{p-1}{3}$. For $p\ge5$ the open-face nodes cannot be a single F6 orbit: its six points lie on a conic $x_0x_1+x_0x_2+x_1x_2=c$, so a face bubble of degree five vanishes on them. Finitely many orbit patterns remain below a given node count: 1, 2, 11 and 98 below 11, 24, 44 and 72 nodes.
+
+\emph{Exclusion.} A pattern admits no rule with nonnegative weights if some $f\in\Pp_{2p-2}$ is nonnegative at all its possible node positions and has a negative mean. Let $e_k$ be the elementary symmetric polynomials of the barycentric coordinates. For $p=2$ the only pattern is V, E2, and $f=1-4e_2$ has the values $1$ and $0$ and mean $-\frac15$. For $p=3$ the patterns consist of V, one E$(a)$, F3 and possibly C, and $f=(1-4e_2)^2-3e_3-16e_4$ is $1$ at V, a square on the edges, $0$ at the two centroids, and has mean $-\frac1{30}$. For $p=4,5$ the domain of the position parameters is bisected into boxes, each with its own $f$; nonnegativity is certified by the Bernstein coefficients of $f$ on the box in exact rational arithmetic. This takes 36 polynomials for $p=4$ and 5{,}317 for $p=5$; a second program that shares no code with the first verifies them.
+
+\emph{Existence.} Krawczyk tests prove rules that satisfy the assumptions of Proposition~\ref{prop:exist} with the patterns V, E2, C; V, E, F3, I4; V, E2, E, F, I4, I6; and V, 2E, 2F, 2I4, I12. For these four rules we have also constructed spaces explicitly, of polynomial degrees 6, 8, 9 and 11, and proven (C1)--(C3) for them as described below.
+\end{proof}
+
+The published elements have 15, 32 and 60 nodes at degrees two to four \cite{Geevers2018}. At degree six a partial search over patterns of up to 150 nodes found no rule; this is not a proof.
+
+\subsection{Joint optimization of nodes and space}\label{sec:joint}
+
+Minimal elements are not the cheapest. With a plain $\Pp_p$ face trace the dispersion constant hardly depends on the nodes or the space, and the 72-node element scores about three times worse than ML5n129q-R. Enriched edges and faces are needed, and the nodes and the space should be optimized together. For given nodes, the nodal bases that satisfy (C1)--(C3) form an affine space; we minimize the dispersion score over it by a trust-region Newton method with exact Hessian, and move the nodes along the solution family of the rule with the gradient given by the envelope theorem. The spaces of Table~\ref{tab:free} have 68--275 free parameters and the rules 4--9.
+
+Three precautions proved necessary. The objective must sample enough directions: with 7 directions the optimizer produced elements that were 2--3 times worse in others, so we use 18 and check on unseen ones. The wavenumbers must satisfy $kh<\pi$. And a score on the regular mesh rewards cancellation: below the band used in the optimization ($kh=1.5$--3) the error constant rises again. For the elements marked D the score is therefore evaluated on random distortions of a periodic mesh block (interior vertices moved by 0.1--0.2 mesh widths); on unseen distortions the score of ML4n88n-D is about 3.6 times lower than that of ML4n88d-SR + A91.
+
+\begin{table}[t]\centering\small
+\caption{Elements with a free space (all proven; exact stiffness). The invariant equations number 2, 5, 9 and 15 at degrees two to five. $D$: polynomial degree of the space; $w_{\min}$: smallest weight; $\lmax$: Bloch value $\times h^2$ on the regular mesh. The minimal elements (first group) were not optimized.}\label{tab:free}
+\begin{tabular}{llrrrr}
+\toprule
+Element & Pattern & Unk. & $D$ & $w_{\min}$ & $\lmax$\\
+\midrule
+ML2n11 & V, E2, C & 3 & 6 & $2.5\cdot10^{-2}$ & --\\
+ML3n24 & V, E, F3, I4 & 6 & 8 & $4.3\cdot10^{-3}$ & --\\
+ML4n44 & V, E2, E, F, I4, I6 & 10 & 9 & $1.1\cdot10^{-3}$ & --\\
+ML5n72 & V, 2E, 2F, 2I4, I12 & 16 & 11 & $8.9\cdot10^{-5}$ & --\\
+\midrule
+ML4n62 & V, 2E, 2F, I4, I6 & 13 & 9 & $2.8\cdot10^{-4}$ & 902\\
+ML4n88h & V, 2E, F3, F, F6, 2I4, I12 & 18 & 11 & $3.4\cdot10^{-4}$ & 2{,}127\\
+ML4n88n-D & V, 2E, F3, F, F6, 2I4, I12 & 18 & 11 & $2.7\cdot10^{-4}$ & 2{,}688\\
+ML5n102-D & V, E2, 2E, 2F, F6, 2I4, I12 & 20 & 11 & $8.7\cdot10^{-5}$ & 2{,}098\\
+ML5n106-D & V, E2, 2E, F3, 2F6, 2I4, I12 & 20 & 11 & $2.3\cdot10^{-4}$ & 2{,}945\\
+ML5n107b & V, E2, 2E, F3, 2F, F6, C, 2I4, I12 & 22 & 11 & $1.5\cdot10^{-4}$ & 10{,}429\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Certification of free spaces}\label{sec:certfree}
+
+The optimized nodal bases are floating-point matrices. An exact basis next to each of them can be written down explicitly. Let $\varphi_i$ be the nodal functions, written in homogeneous barycentric monomials of degree $D$. Conformity holds if $\varphi_i$ contains only monomials whose support (the set of coordinates that occur) includes the support of $x_i$, for then $\varphi_i$ vanishes on every closed face that does not contain $x_i$. Treat the supports $s$ in the order vertices, edges, faces, cell, and let $\Phi$ be the coefficients of the functions of the nodes on closed $s$ at the monomials with support exactly $s$. Given the lower levels, the remaining conditions are
+\[
+V^{T}\Phi=M\quad(\Pp_p\text{ is reproduced}),\qquad \Phi R=T\quad(\text{nodal values and moments}),
+\]
+where the moments against $\Pp_{p-2}$ occur only in the cell. Here $V$ holds the values of $\Pp_p|_s$ at the nodes, $R$ the values of the monomials at the nodes in the interior of $s$ and their moments, and $M$, $T$ are known.
+
+\begin{proposition}\label{prop:cert}
+If the rule is exact on $\Pp_{2p-2}$ and $V$ and $R$ have full column rank, then for every matrix $\Phi_0$ with the zero pattern above
+\[
+\Phi_1=\Phi_0+V(V^{T}V)^{-1}(M-V^{T}\Phi_0),\qquad \Phi=\Phi_1+(T-\Phi_1R)(R^{T}R)^{-1}R^{T}
+\]
+satisfies both conditions.
+\end{proposition}
+
+\begin{proof}
+The second condition is immediate, and $V^{T}\Phi_1=M$. It remains to show $V^{T}(T-\Phi_1R)=V^{T}T-MR=0$. For a column of $R$ that belongs to a node $x_j$, both $V^{T}T$ and $MR$ contain the value of $m\in\Pp_p$ at $x_j$ minus the part of $m$ carried by the lower levels. For a column that belongs to a moment against $q$, they contain $\sum_i w_i m(x_i)q(x_i)$ and $\int mq$ minus the same lower part, and these agree because the rule is exact on $\Pp_{2p-2}$.
+\end{proof}
+
+We evaluate the formula in ball arithmetic \cite{Arb} over the certified node box, with the floating-point basis as $\Phi_0$; the verified linear solves prove the rank conditions. Averaging over $S_4$ gives equivariance. This proves all elements of Table~\ref{tab:free} with their spaces. The exact nodal functions differ from the stored ones by at most $1.6\cdot10^{-9}$ on the tetrahedron. With $\Phi_0=0$ the same formula constructs the spaces of the minimal elements.
+
+\section{Cost at equal accuracy: eigenvalues of a cube}\label{sec:cost}
 
 \begin{figure}[t]\centering
 \begin{tikzpicture}
 \begin{loglogaxis}[width=0.85\textwidth,height=0.55\textwidth,
   xlabel={worst relative error, 11 lowest eigenvalues},ylabel={cost $6N^3n^2\sqrt{\lmax}$},
-  x dir=reverse,legend pos=north west,legend style={font=\footnotesize},grid=major,
+  x dir=reverse,legend columns=3,legend cell align=left,legend style={font=\scriptsize,at={(0.5,-0.2)},anchor=north,/tikz/every even column/.append style={column sep=8pt}},grid=major,
   xmin=5e-12,xmax=1e-2]
 \addplot[mark=o,gray] coordinates {(2.4e-4,1.8e8)(4.3e-5,5.7e8)};
 \addlegendentry{ML3n32 \cite{Geevers2018}}
@@ -222,55 +302,69 @@ All other rules satisfy C6--C8 to $2.5\cdot10^{-15}$ in double precision. Two le
 \addlegendentry{ML5n129q-R}
 \addplot[mark=diamond*,black!60!green] coordinates {(2.40e-7,1.01e10)(8.21e-9,3.19e10)(5.88e-10,7.79e10)(6.71e-11,1.62e11)(1.05e-11,2.99e11)};
 \addlegendentry{ML6n272-K + CH248}
+\input{fig_cost_free.tex}
 \end{loglogaxis}
 \end{tikzpicture}
-\caption{Cost against error on the unit-cube eigenproblem, meshes $N=2$--16 (one marker per mesh). Errors below $10^{-10}$ are refined in double-double.}\label{fig:cost}
+\caption{Cost against error on the unit-cube eigenproblem, regular meshes $N=2$--16 (one marker per mesh). Dashed colored curves: elements with a free space. Errors below $10^{-10}$ in this figure are refined in double-double.}\label{fig:cost}
 \end{figure}
 
-\begin{table}[t]\centering\small
-\caption{Cost at equal error (log--log interpolation between meshes; $^*$ extrapolated from the last two meshes).}\label{tab:cost}
-\begin{tabular}{lrrrrr}
-\toprule
-Error & ML4n60 & ML5n123 & ML4n88d-SR + A91 & ML5n129q-R & ML6n272-K + CH248\\
-\midrule
-$10^{-4}$ & $5.4\cdot10^8$ & $1.3\cdot10^9$ & $\mathbf{9.8\cdot10^7}$ & -- & --\\
-$10^{-5}$ & $1.9\cdot10^9$ & $3.5\cdot10^9$ & $\mathbf{1.9\cdot10^8}$ & -- & --\\
-$10^{-6}$ & $6.3\cdot10^{9*}$ & $9.6\cdot10^9$ & $\mathbf{4.5\cdot10^8}$ & -- & --\\
-$10^{-7}$ & -- & -- & $\mathbf{1.5\cdot10^9}$ & $4.4\cdot10^9$ & $1.4\cdot10^{10}$\\
-$10^{-8}$ & -- & -- & $\mathbf{5.9\cdot10^9}$ & $9.3\cdot10^9$ & $3.0\cdot10^{10}$\\
-$10^{-9}$ & -- & -- & $2.1\cdot10^{10}$ & $\mathbf{1.9\cdot10^{10}}$ & $6.5\cdot10^{10}$\\
-$10^{-10}$ & -- & -- & $7.2\cdot10^{10}$ & $\mathbf{4.5\cdot10^{10}}$ & $1.4\cdot10^{11}$\\
-$2\cdot10^{-11}$ & -- & -- & $1.7\cdot10^{11*}$ & $\mathbf{8.8\cdot10^{10}}$ & $2.4\cdot10^{11}$\\
-\bottomrule
-\end{tabular}
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{Cost at equal error on regular meshes (log--log interpolation between meshes; $^*$ extrapolated). Bold: cheapest measured value. $^\dagger$ ML4n88g, measured up to $N=10$: it has the nodes of ML4n88n-D and a space optimized on the regular mesh. ML5n102 likewise has the nodes of ML5n102-D.}\label{tab:cost}
+\input{tab_cost.tex}
 \end{table}
 
-Figure~\ref{fig:cost} and Table~\ref{tab:cost} compare the best element of each degree with published elements. ML4n88d-SR + A91 is 5.5, 10 and about 14 times cheaper than ML4n60 at errors $10^{-4}$, $10^{-5}$ and $10^{-6}$ (ML4n60 with its better space and exact stiffness). Its mesh rate rises from 7.5 to 7.7 between $N=12$ and 16, approaching $2p=8$, and an extrapolation from $N=12$ predicted the $N=16$ cost to two digits. The degree-four and degree-five curves cross once, at $1.6$--$1.8\cdot10^{-9}$ depending on the interpolation; the two are within a factor 1.15 of each other between $3\cdot10^{-9}$ and $10^{-9}$, and below $3\cdot10^{-10}$ degree five is 1.4--1.8 times cheaper, with the gap widening. Degree six, even after a face-move optimization that lowers its $\lmax$ sixfold at unchanged error constant, is 2.7--3.4 times costlier than degree five wherever both are measured; extrapolating the measured rates (12 against 9.65), the two meet only near $10^{-17}$. By \eqref{eq:score} the error constant enters the cost only as $C^{2/p}$, so at degree six the lever is $\lmax$; at its current constant degree six would need a $\lmax$ about five times smaller to compete at $10^{-12}$.
+Figure~\ref{fig:cost} and Table~\ref{tab:cost} compare the elements on regular meshes.
 
-The comparison has three limitations. The cost model counts stored element matrices; with matrix-free quadrature the rule's point count enters directly. The mesh errors are maxima over eleven modes and can converge irregularly before the asymptotic regime, so rates from two meshes are unsafe when a stiffness rule is used (we saw rate jumps of 3--4 within one refinement). And below about $10^{-10}$, double-precision eigenvalues are unreliable at degrees five and six without the refinement step.
+\paragraph{Nodes from prescribed spaces.}
+ML4n88d-SR + A91 is 5.5, 10 and about 14 times cheaper than ML4n60 at errors $10^{-4}$, $10^{-5}$ and $10^{-6}$ (ML4n60 with its better space and exact stiffness). Its mesh rate rises from 7.5 to 7.7 between $N=12$ and 16, approaching $2p=8$, and an extrapolation from $N=12$ predicted the $N=16$ cost to two digits. It meets ML5n129q-R at $1.6$--$1.8\cdot10^{-9}$. Degree six, even after a face-move optimization that lowers its $\lmax$ sixfold at unchanged error constant, is 2.7--3.4 times costlier than ML5n129q-R wherever both are measured; extrapolating the measured rates (12 against 9.65), the two meet only near $10^{-17}$. By \eqref{eq:score} the error constant enters the cost only as $C^{2/p}$, so at degree six the lever is $\lmax$.
 
-\section{Minimal node counts}\label{sec:minimal}
+\paragraph{Free spaces.}
+ML4n62 is the cheapest element at errors above about $5\cdot10^{-5}$. ML4n88h costs 0.35--0.56 times as much as ML4n88d-SR + A91 at errors $10^{-8}$ to $10^{-9}$, and ML5n107b about half as much as ML5n129q-R from $10^{-7}$ to $10^{-8}$ and 0.7 times at $10^{-9}$. On regular meshes degree four is the cheapest at every error down to $7\cdot10^{-11}$: ML4n88g reaches $6.9\cdot10^{-11}$ at 0.45 times the cost of ML5n129q-R (in double precision, without the refinement step). These numbers must not be extrapolated. Between $N=7$ and 8 the error of ML4n88h falls at rate 11.6, well above the asymptotic rate 8, because the optimized elements profit from error cancellation in the range of wavenumbers they were tuned for.
 
-The searches above fix the space first. If the space is left free, the smallest possible elements can be determined.
+\paragraph{Distorted meshes.}
+If the interior vertices are moved randomly by up to $0.1h$ per axis, this advantage disappears at degree four: ML4n88d-SR + A91 is then as cheap as the free-space elements or cheaper. At degree five it remains: ML5n107b costs about 0.5 and 0.7 times as much as ML5n129q-R on two such meshes with $N=5$. The next section shows that the cube test hides a large part of the difference between the degree-four elements.
 
-\begin{proposition}\label{prop:minimal}
-Among all elements satisfying (C1)--(C4), with no restriction on $\U\supseteq\Pp_p$, the minimum number of nodes is $11$, $24$, $44$ and $72$ at degrees $p=2,3,4,5$.
-\end{proposition}
+The cube test has three technical limitations. The cost model counts stored element matrices; with matrix-free quadrature the rule's point count enters directly. The mesh errors are maxima over eleven modes and can converge irregularly before the asymptotic regime, so rates from two meshes are unsafe when a stiffness rule is used (we saw rate jumps of 3--4 within one refinement). And below about $10^{-10}$, double-precision eigenvalues are unreliable at degrees five and six without the refinement step.
 
-\begin{proof}[Proof (computer-assisted for $p=4,5$)]
-\emph{Necessary conditions.} Since $\Pp_p\Pp_{p-2}$ spans $\Pp_{2p-2}$, the nodal rule is exact on $\Pp_{2p-2}$. By (C2) the nodal function of a node outside a closed face vanishes on that face, hence the traces on closed edges and vertices are also determined by the nodes there, and $\Pp_p$ is injective on the nodes of each closed vertex, edge, face and of the cell. So the vertices are nodes, every open edge holds at least $p-1$ nodes, every open face at least $\binom{p-1}{2}$ and the interior at least $\binom{p-1}{3}$. For $p\ge5$ the open-face nodes cannot be a single F6 orbit: its six points lie on a conic $x_0x_1+x_0x_2+x_1x_2=c$, so a face bubble of degree five vanishes on them. Finitely many orbit patterns remain below a given node count: 1, 2, 11 and 98 below 11, 24, 44 and 72 nodes.
+\section{Cost at equal accuracy: travelling waves}\label{sec:waves}
 
-\emph{Exclusion.} A pattern admits no rule with nonnegative weights if some $f\in\Pp_{2p-2}$ is nonnegative at all its possible node positions and has a negative mean. Let $e_k$ be the elementary symmetric polynomials of the barycentric coordinates. For $p=2$ the only pattern is V, E2, and $f=1-4e_2$ has the values $1$ and $0$ and mean $-\frac15$. For $p=3$ the patterns consist of V, one E$(a)$, F3 and possibly C, and $f=(1-4e_2)^2-3e_3-16e_4$ is $1$ at V, a square on the edges, $0$ at the two centroids, and has mean $-\frac1{30}$. For $p=4,5$ the domain of the position parameters is bisected into boxes, each with its own $f$; nonnegativity is certified by the Bernstein coefficients of $f$ on the box in exact rational arithmetic. This takes 36 polynomials for $p=4$ and 5{,}317 for $p=5$; a second program that shares no code with the first verifies them.
+\paragraph{Cancellation in the cube.}
+A Dirichlet eigenfunction of the cube with mode numbers $(a,b,c)$ superposes the plane waves $(\pm a,\pm b,\pm c)$. Its eigenvalue error is therefore close to the \emph{signed mean} of the dispersion error over these directions. On distorted meshes the dispersion error of ML4n88d-SR + A91 has opposite signs along the four diagonals of the cube: for mode $(2,2,2)$ at $N=5$ we compute $8.5$, $-3.1$, $-3.4$ and $-3.3$ (times $10^{-7}$). The predicted worst error over eight modes is $3.2\cdot10^{-8}$ with cancellation, but $4.6\cdot10^{-7}$ for the mean of the absolute values; for ML4n88n-D the two numbers are $1.8\cdot10^{-8}$ and $3.0\cdot10^{-8}$. In a cube the cancellation is physical, since the walls send a wave through all four directions. A wave that crosses a mesh once does not benefit from it. (This is a prediction from the interior of the mesh; the measured cube errors of ML4n88n-D are larger, 8--$12\cdot10^{-8}$, so the cube has a further contribution that we have not identified.)
 
-\emph{Existence.} Let a positive symmetric rule with distinct nodes be exact on $\Pp_{2p-2}$, with at least $p+1$ nodes on every closed edge and $\Pp_p$ injective on the closed-face nodes and on all nodes. Interpolate on edges by Lagrange polynomials, and extend to faces and the cell by bubbles of sufficiently high degree, keeping $\Pp_p$ fixed. In the cell the bubble must match the interior nodal values and the moments against $\Pp_{p-2}$; these functionals are linearly independent on bubbles of high degree, because a nonzero polynomial density is not a finite sum of point masses. Averaging over $S_4$ gives a space satisfying (C1)--(C4). For the four rules below we also construct such spaces explicitly, of polynomial degrees 6, 8, 9 and 11, and prove (C1)--(C3) in interval arithmetic. Krawczyk tests prove such rules with the patterns V, E2, C; V, E, F3, I4; V, E2, E, F, I4, I6; and V, 2E, 2F, 2I4, I12.
-\end{proof}
+\paragraph{Field error and drift.}
+We let a plane wave cross a periodic mesh whose vertices are randomly distorted. Its relative $L^2$ error has two parts: a \emph{field error}, constant in time and of order $p+1$, and a \emph{drift} caused by the dispersion error, of order $2p$ and growing with the distance. Eigenvalue tests see only the second. Table~\ref{tab:field} shows both at $kh=2$. The drift of ML4n88d-SR + A91 reaches its field error only after about 500 wavelengths, so for shorter distances the field error decides.
 
-The published elements have 15, 32 and 60 nodes at degrees two to four \cite{Geevers2018}. Minimal elements are not the cheapest: with a plain $\Pp_p$ face trace the dispersion constant is large, and in our dispersion score the 72-node element is about three times worse than the best 129-node element of Section~\ref{sec:spaceopt}.
+\begin{table}[t]\centering\small
+\caption{Plane waves at $kh=2$ on periodic meshes with vertices distorted by up to $0.1h$: largest eigenvalue ($\times h^2$), relative field error, and drift (relative eigenvalue error).}\label{tab:field}
+\input{tab_field.tex}
+\end{table}
+
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{Cost at equal $L^2$ error for a plane wave after a given number of wavelengths (work per unit volume and time, arbitrary unit), vertices distorted by up to $0.1h$. $^*$ extrapolated beyond the measured range of $kh$. Bold: cheapest.}\label{tab:wave}
+\input{tab_wave.tex}
+\end{table}
+
+\paragraph{Cost.}
+Table~\ref{tab:wave} gives the cost at equal error. ML4n88n-D costs 0.41--0.51 times as much as ML4n88d-SR + A91, and ML5n102-D 0.29--0.64 times as much as ML5n129q-R; at a distortion of $0.2h$ the ranges are 0.38--0.51 and 0.31--0.56. ML5n102-D owes this to its small $\lmax$: its error constants are worse than those of ML5n129q-R, but its time step is 3.5 times larger and it has fewer nodes. The error at which degree five becomes cheaper than degree four depends on the distance: it lies above $10^{-3}$ at 10 wavelengths, between $10^{-3}$ and $10^{-4}$ at 100, and between $10^{-4}$ and $10^{-5}$ at 1000.
+
+\paragraph{A pulse in a cube.}
+As a test with walls and with a second mesh type, a smooth pulse is propagated in the Dirichlet cube to time 2 and compared with the exact solution (Table~\ref{tab:pulse}). Scaled to equal error with the rate $p+1$ at $N=6$, ML4n88n-D costs 0.45 times (distorted Kuhn mesh) and 0.29 times (distorted body-centred mesh) as much as ML4n88d-SR + A91, and ML5n102-D 0.29 and 0.28 times as much as ML5n129q-R.
+
+\begin{table}[t]\centering\small
+\caption{Smooth pulse in the unit cube at time 2, $N=6$, vertices distorted by up to $0.1h$: relative $L^2$ error and cost.}\label{tab:pulse}
+\input{tab_pulse.tex}
+\end{table}
+
+\paragraph{Limitations.}
+The pulse test uses one random mesh per family. The published elements were not included in the travelling-wave tests, so the factors of this section are relative to our own earlier elements only. The optimization of ML4n88n-D had not converged when it was stopped, and no element here was optimized for the field error itself, although it decides over most practical distances. No stiffness rules were sought for the free-space elements of this section; all of them use exact stiffness matrices.
 
 \section{Conclusions}
 
-Mass-lumped tetrahedra exist at degrees five and six, with proven existence. Their practical value depends less on the node count than on the space: edge enrichment and space optimization at fixed nodes, scored by a dispersion objective matched to the target error, change the cost by an order of magnitude, while more random starts within a space changed it by at most a few percent. For relative errors above about $1.7\cdot10^{-9}$ the best choice we found is a degree-four element with 88 nodes and a 91-point stiffness rule; below that, a degree-five element with 129 nodes.
-With the space left free, the minimum node counts at degrees two to five are 11, 24, 44 and 72 (Proposition~\ref{prop:minimal}). Within a prescribed space, and at degree six, nonexistence is not claimed: there the searches are exhaustive over patterns but not over solutions, and the negative results (such as none in $\U(5,7,7,8)$, whose families stall at a margin of $-0.014$) rest on random starts. Certified global methods appear out of reach for these systems (Bézout numbers, or Jacobian conditions beyond double precision).
+Mass-lumped tetrahedra exist at degrees five and six, with proven existence. The finite element space need not be prescribed: any sufficiently exact positive rule with enough nodes on edges and faces carries one. This settles the minimum node counts at degrees two to five, 11, 24, 44 and 72 (Proposition~\ref{prop:minimal}). It also gives better elements, because the practical value of an element depends less on its node count than on its space: edge enrichment and optimization of the space change the cost by an order of magnitude, while more random starts within a prescribed space changed it by at most a few percent.
+
+Which element to use depends on the error of interest. For waves that travel up to about a hundred wavelengths through an unstructured mesh, the 88-node degree-four element ML4n88n-D and the 102-node degree-five element ML5n102-D were the cheapest we found, with degree five ahead at errors of $10^{-4}$ and below. For eigenvalues in a cube, ML4n88d-SR with a 91-point stiffness rule remains competitive on distorted meshes. Degree six does not pay in any test we made. A comparison on eigenvalues of a regular mesh alone, as is common, can be misleading in both directions.
+
+Within a prescribed space, and at degree six, nonexistence is not claimed: there the searches are exhaustive over patterns but not over solutions, and the negative results (such as none in $\U(5,7,7,8)$, whose families stall at a margin of $-0.014$) rest on random starts. Certified global methods appear out of reach for the systems of prescribed spaces (B\'ezout numbers, or Jacobian conditions beyond double precision).
 
 \paragraph{Data availability.}
 Nodes, weights (50 digits), spaces, stiffness rules, interval certificates and all scripts are in the supplementary repository.
@@ -278,30 +372,39 @@ Nodes, weights (50 digits), spaces, stiffness rules, interval certificates and a
 \appendix
 \section{Nodes and weights}\label{app:nodes}
 
-Orbit representatives in barycentric coordinates and weights per node, normalized to unit volume (16 digits; 50-digit values and certificates are in the supplementary files). The same nodes and weights serve the optimized spaces ML4n88d-SR and ML5n129q-R.
+Orbit representatives in barycentric coordinates and weights per node, normalized to unit volume (16 digits; 50-digit values and certificates are in the supplementary files). The same nodes and weights serve the optimized spaces ML4n88d-SR and ML5n129q-R. The nodal bases of the free-space elements are in the supplementary files.
 
-\begin{table}[h]\centering\scriptsize
+\begin{table}[h]\centering\scriptsize\setlength{\tabcolsep}{3pt}
 \caption{ML4n88d.}
-\begin{tabular}{@{}lrlllll@{}}
-\toprule
-Orbit & Size & $x_0$ & $x_1$ & $x_2$ & $x_3$ & Weight\\
-\midrule
 \input{tab_ML4n88d.tex}
-\bottomrule
-\end{tabular}
 \end{table}
 
-\begin{table}[h]\centering\scriptsize
+\begin{table}[h]\centering\scriptsize\setlength{\tabcolsep}{3pt}
 \caption{ML5n129q.}
-\begin{tabular}{@{}lrlllll@{}}
-\toprule
-Orbit & Size & $x_0$ & $x_1$ & $x_2$ & $x_3$ & Weight\\
-\midrule
 \input{tab_ML5n129q.tex}
-\bottomrule
-\end{tabular}
 \end{table}
 
+\begin{table}[h]\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{ML4n88n-D.}
+\input{tab_ML4n88n-D.tex}
+\end{table}
+
+\begin{table}[h]\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{ML5n102-D.}
+\input{tab_ML5n102.tex}
+\end{table}
+
+\begin{table}[h]\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{ML5n107b.}
+\input{tab_ML5n107b.tex}
+\end{table}
+
+\begin{table}[h]\centering\scriptsize\setlength{\tabcolsep}{3pt}
+\caption{The minimal elements ML2n11, ML3n24, ML4n44 and ML5n72 (one member of each solution family).}
+\input{tab_minimal.tex}
+\end{table}
+
+\clearpage
 \begin{thebibliography}{99}\small
 \bibitem{CohenJolyTordjman} G.~Cohen, P.~Joly, J.~E.~Roberts, N.~Tordjman, Higher order triangular finite elements with mass lumping for the wave equation, \emph{SIAM J. Numer. Anal.} 38 (2001) 2047--2078.
 \bibitem{ChinJoeKong1999} M.~J.~S.~Chin-Joe-Kong, W.~A.~Mulder, M.~van Veldhuizen, Higher-order triangular and tetrahedral finite elements with mass lumping for solving the wave equation, \emph{J. Eng. Math.} 35 (1999) 405--426.
@@ -312,6 +415,7 @@ Orbit & Size & $x_0$ & $x_1$ & $x_2$ & $x_3$ & Weight\\
 \bibitem{Mulder2022} W.~A.~Mulder, More continuous mass-lumped triangular finite elements, \emph{J. Sci. Comput.} 92 (2022) 38.
 \bibitem{Mulder2023} W.~A.~Mulder, Unisolvence of symmetric node patterns for polynomial spaces on the simplex, \emph{J. Sci. Comput.} 95 (2023) 45.
 \bibitem{Mulder2026} W.~A.~Mulder, arXiv:2607.04995 (2026).
+\bibitem{Hicken2016} J.~E.~Hicken, D.~C.~Del Rey Fern\'andez, D.~W.~Zingg, Multidimensional summation-by-parts operators: general theory and application to simplex elements, \emph{SIAM J. Sci. Comput.} 38 (2016) A1935--A1958.
 \bibitem{JaskowiecSukumar2020} J.~Ja\'skowiec, N.~Sukumar, High-order cubature rules for tetrahedra, \emph{Int. J. Numer. Methods Eng.} 121 (2020) 2418--2436.
 \bibitem{Chuluunbaatar2022} G.~Chuluunbaatar, O.~Chuluunbaatar, A.~A.~Gusev, S.~I.~Vinitsky, PI-type fully symmetric quadrature rules on the 3-, \dots, 6-simplexes, \emph{Comput. Math. Appl.} 124 (2022) 89--97.
 \bibitem{CubatureAtlas} J.~Kubitz et al., Cubature Atlas, \url{https://github.com/jukzi/cubature_atlas}, rule CA-T3-11-91-PI-MPC.
