@@ -1,0 +1,11 @@
+degree 2, 11 nodes, D 6: weights sum +0e+00 min 2.5e-02; nodal 2e-16; P_p 7e-16; off-face trace 0e+00 (on-face max 1.0); accuracy 3e-17; equivariance 7e-16; max |phi| 1.1
+degree 3, 24 nodes, D 8: weights sum -2e-16 min 4.3e-03; nodal 6e-16; P_p 6e-16; off-face trace 0e+00 (on-face max 1.0); accuracy 1e-17; equivariance 1e-15; max |phi| 1.1
+degree 4, 44 nodes, D 9: weights sum +0e+00 min 1.1e-03; nodal 6e-16; P_p 6e-16; off-face trace 0e+00 (on-face max 1.8); accuracy 2e-17; equivariance 1e-15; max |phi| 1.6
+degree 5, 72 nodes, D 11: weights sum -2e-16 min 8.9e-05; nodal 1e-15; P_p 7e-16; off-face trace 0e+00 (on-face max 1.1); accuracy 1e-17; equivariance 2e-15; max |phi| 1.0
+unchanged -> proven {'nodal': '1e-34', 'reproduction': '3e-30', 'accuracy': '7e-36', 'equivariance': '2e-30'} shift 1.6e-08
+weight 0 off by 1e-12 relative -> not proven {'nodal': '1e-34', 'reproduction': '2e-09', 'accuracy': '7e-36', 'equivariance': '2e-30'} shift 1.6e-08
+node position 2 off by 1e-12 relative -> not proven {'nodal': '1e-34', 'reproduction': '1e-08', 'accuracy': '7e-36', 'equivariance': '2e-30'} shift 2.8e-08
+unproven rule -> refused AssertionError
+one basis function off by 1% (must be repaired, large shift) -> proven {'nodal': '6e-30', 'reproduction': '1e-25', 'accuracy': '2e-31', 'equivariance': '9e-26'} shift 2.4e+02
+degree-4 rule claimed as degree 5 -> not proven {'nodal': '3e-21', 'reproduction': '2e+03', 'accuracy': '9e-23', 'equivariance': '6e-17'} shift 2.5e+05
+all as expected

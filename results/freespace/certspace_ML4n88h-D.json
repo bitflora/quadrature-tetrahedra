@@ -1,0 +1,33 @@
+{
+ "element": "ML4n88h-D",
+ "rule_certificate": "cert_ML4n88h.json",
+ "node_shift": 1.1546319456101628e-14,
+ "sha256": "9a8b5f622376d262a2871ef9a55970145001a1568552a68c0328af20248a4b08",
+ "p": 4,
+ "n": 88,
+ "D": 11,
+ "pattern": [
+  "V",
+  "Ep",
+  "Ep",
+  "F1",
+  "F3",
+  "F6",
+  "I4",
+  "I4",
+  "I12"
+ ],
+ "residual_bounds": {
+  "nodal": 3.208408992137011e-33,
+  "reproduction": 3.0627190392138164e-28,
+  "accuracy": 1.4996701564438047e-34,
+  "equivariance": 2.0582687158830357e-28
+ },
+ "max_coefficient": 3153709.2126810914,
+ "max_ball_radius": 1.0291343579415179e-28,
+ "max_shift": 1.8920220909880393e-05,
+ "max_dropped_coefficient": 2.161556267310516e-09,
+ "max_function_shift": 2.0485649558139775e-10,
+ "proven": true,
+ "seconds": 0.7
+}

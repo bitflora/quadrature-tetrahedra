@@ -4,9 +4,9 @@ ML2n11 11 nodes: rank of bubble conditions 2 of 2 residual 4.4e-16
   N 3 dofs 287 rel. error 1.07e-02 rate 3.08 (expect 4)
   N 4 dofs 727 rel. error 3.91e-03 rate 3.49 (expect 4)
   N 6 dofs 2627 rel. error 8.75e-04 rate 3.69 (expect 4)
-ML3n24 24 nodes: rank of bubble conditions 8 of 8 residual 8.9e-16
-  dim U 24 cond 5999 C3 error 2.8e-14 trace of off-face nodes 0.0e+00
-  N 2 dofs 317 rel. error 4.63e-03 
-  N 3 dofs 1160 rel. error 4.71e-04 rate 5.63 (expect 6)
-  N 4 dofs 2867 rel. error 8.51e-05 rate 5.95 (expect 6)
-  N 6 dofs 10097 rel. error 7.26e-06 rate 6.07 (expect 6)
+ML3n24 24 nodes: rank of bubble conditions 8 of 8 residual 6.9e-16
+  dim U 24 cond 39 C3 error 1.7e-16 trace of off-face nodes 0.0e+00
+  N 2 dofs 317 rel. error 3.97e-03 
+  N 3 dofs 1160 rel. error 4.05e-04 rate 5.63 (expect 6)
+  N 4 dofs 2867 rel. error 7.32e-05 rate 5.95 (expect 6)
+  N 6 dofs 10097 rel. error 6.26e-06 rate 6.07 (expect 6)

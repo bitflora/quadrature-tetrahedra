@@ -1,0 +1,36 @@
+{
+ "element": "ML5n107a",
+ "rule_certificate": "cert_ML5n107a.json",
+ "node_shift": 1.7369439220260574e-13,
+ "sha256": "13736ca1ff45a05595603d677fc44a23dc0b03fa9f2e0133d8922590345c7bd2",
+ "p": 5,
+ "n": 107,
+ "D": 11,
+ "pattern": [
+  "V",
+  "Em",
+  "Ep",
+  "Ep",
+  "F3",
+  "F3",
+  "F6",
+  "I1",
+  "I4",
+  "I4",
+  "I4",
+  "I12"
+ ],
+ "residual_bounds": {
+  "nodal": 2.7341834767098882e-30,
+  "reproduction": 1.5535253164116621e-25,
+  "accuracy": 5.257770987479183e-32,
+  "equivariance": 1.1369467137258063e-25
+ },
+ "max_coefficient": 9946090.70573487,
+ "max_ball_radius": 5.684733568629031e-26,
+ "max_shift": 0.00012038417124442938,
+ "max_dropped_coefficient": 1.3342287275008857e-09,
+ "max_function_shift": 1.5019180953270083e-09,
+ "proven": true,
+ "seconds": 0.9
+}

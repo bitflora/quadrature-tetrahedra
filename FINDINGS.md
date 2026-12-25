@@ -2075,7 +2075,7 @@ F33 found a 44-node degree-4 and a 72-node degree-5 element and nothing smaller,
 - Degree 2: below 11 nodes only V, Em is possible. f = 1 - 4 e2 is 1 and 0 there, and its mean is -1/5.
 - Degree 3: below 24 nodes only V, Ep, F1 (and I1) is possible. f = (1 - 4 e2)^2 - 3 e3 - 16 e4 is 1 at V, a square on the edges, and 0 at F1 and I1; its mean is -1/30.
 
-**Upper bound.** Rules certified by `certify_freespace.py` (Krawczyk radius 1e-40): `cert_ML4n44.json`, `cert_ML5n72.json` (F33) and `cert_ML2n11.json`, `cert_ML3n24.json` (new). Existence of a space on them is F33's existence theorem, still not independently reviewed. ML2n11 and ML3n24 were also built explicitly (`src/minimal_direct.py`, P_p plus interior bubbles): accuracy errors 6e-16 and 3e-14, conforming face traces, and the lowest cube eigenvalue converges at rates 3.7 (N = 4 to 6) and 6.1 (expected 4 and 6).
+**Upper bound.** Rules certified by `certify_freespace.py` (Krawczyk radius 1e-40): `cert_ML4n44.json`, `cert_ML5n72.json` (F33) and `cert_ML2n11.json`, `cert_ML3n24.json` (new). Existence of a space on them is F33's existence theorem; F37 also constructs proven spaces explicitly. ML2n11 and ML3n24 were also built explicitly (`src/minimal_direct.py`, P_p plus interior bubbles): accuracy errors below 1e-15, conforming face traces, and the lowest cube eigenvalue converges at rates 3.7 (N = 4 to 6) and 6.1 (expected 4 and 6).
 
 **Checks.** `src/minimal_check.py` shares no code with the prover: it enumerates the patterns again, replays every bisection tree, and re-verifies every polynomial by exact substitution and monomial-by-monomial integration (python-flint). All four certificates verify. Every damaged certificate it was given (missing pattern, missing leaf, negated, zeroed or lowered polynomial, raised claim, unsplit box) is rejected. Control: the patterns of ML4n44 and ML5n72 are not provable; the boxes shrink around the rules without closing.
 
@@ -2083,9 +2083,31 @@ F33 found a 44-node degree-4 and a 72-node degree-5 element and nothing smaller,
 
 Files: `src/minimal_{prove,check,direct}.py`; `results/minimal/` (`below_p*_n*.json` certificates, `check_p*.log`, `cert_ML2n11.json`, `cert_ML3n24.json`, `direct.log`).
 
+## F37. The optimized free spaces of F33-F35 are proven, and the minimal elements have explicit proven spaces
+
+F33-F35 certified only the nodes and weights of the new elements; their optimized spaces were float. Now all 15 stored elements (ML4n62, 77, 88{g,h,n}, 88{h,n}-D; ML5n102, 106, 107, 107{a,b}, 102-D0, 106-D0, 107b-D0) are proven: an exact space satisfying C1-C3 lies next to each stored one.
+
+**Method** (`src/certify_phi.py`, arb balls over the true nodes and weights). Conformity is a zero pattern: the function of node x contains only monomials whose support includes that of x. The other conditions are treated on vertices, edges, faces and the cell in turn. On each, the unknown coefficient block Phi has a left condition V^T Phi = M (P_p is reproduced) and a right condition Phi R = T (nodal values; in the cell also the moments against P_{p-2}). They are compatible, V^T T = M R, exactly because the rule is exact on P_{2p-2}. Then
+
+    Phi_1 = Phi_f + V (V^T V)^-1 (M - V^T Phi_f),   Phi* = Phi_1 + (T - Phi_1 R) (R^T R)^-1 R^T
+
+satisfies both. Only the two Gram matrices must be invertible, which the interval solves prove. Averaging over S4 makes Phi* equivariant. No bookkeeping of dependent equations is needed (unlike `certify_space.py`, F29), and each element takes about a second.
+
+**Result** (`results/freespace/certspace_*.json`, with the SHA-256 of the element file, line endings normalized to LF). The nodal functions of the proven space differ from the stored ones by at most 1.5e-9 anywhere on the tetrahedron (coefficients up to 1e7), the nodes by at most 5e-13. As a guard against programming errors, all conditions are evaluated again on the final balls: every residual is below 2e-25.
+
+**Minimal elements.** The formula also works from Phi_f = 0, so it gives explicit proven spaces on the minimal rules: `results/minimal/space_{ML2n11,ML3n24,ML4n44,ML5n72}.json` (degrees 6, 8, 9, 11). The upper bounds of F36 therefore no longer rest on F33's general existence theorem.
+
+**Checks** (`src/certify_phi_test.py`). Separate float code confirms the four explicit spaces (all errors at most 1e-15). A weight or node off by 1e-12, an unproven rule, and a degree-4 rule used at degree 5 are not proven. A basis function damaged by 1% is repaired, with a large reported shift.
+
+**What this does not cover.** lambda_max, dispersion scores and costs remain numerical. The elements use exact stiffness, so no stiffness rule needs a proof; the exception is ML4n77 with A91. There A91 (proven in F30) has the degree C8 needs (3 + 8 = 11), but C7 was not certified. ML4n88n and ML4n88n-D have the same nodes as ML4n88g: the "D" run of F35 changed only the space of ML4n88n.
+
+ML5n106-D0 had no node certificate (its nodes differ from ML5n106 by up to 4e-3); it now has one (`cert_ML5n106-D0.json`).
+
+Files: `src/certify_phi{,_test}.py`; `results/freespace/certspace_*.json`, `certspace.log`; `results/minimal/space_*.{json,log}`, `certify_phi_test.log`.
+
 ## Open
 
-- F36: degree 6 minimality or a smaller degree-6 element (the same test can rule out patterns before searching them); space optimization of ML2n11 and ML3n24; certificates for the optimized spaces of F33-F35, whose nodes are certified but whose spaces are float (ML4n88n-D and ML5n102-D0 first; ML5n106-D0's nodes differ from the certified ML5n106 and have no stored certificate).
+- F36: degree 6 minimality or a smaller degree-6 element (the same test can rule out patterns before searching them); space optimization of ML2n11 and ML3n24. (Space certificates for F33-F35: done in F37.)
 
 - F35: optimize for the field error (rate p + 1), which decides below several hundred wavelengths and has not been an objective so far; ML5n102's pattern is the natural start. Also: why the cube error of ML4n88n-D exceeds the interior prediction, more mesh seeds, and ML4n60 in the travelling-wave test for the paper's baseline.
 
