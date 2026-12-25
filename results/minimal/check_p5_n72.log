@@ -1,0 +1,9 @@
+degree 5, below 72 nodes: 98 admissible patterns, 0 uncovered; 28 trees, 0 bad; 5317 polynomials; 2s -> VERIFIED
+  pattern removed: degree 5, below 72 nodes: 98 admissible patterns, 2 uncovered; 27 trees, 0 bad; 5274 polynomials; 2s -> REJECTED [['V', 'Ep', 'Ep', 'F3', 'F3', 'I4', 'I6', 'I6'], ['V', 'Ep', 'Ep', 'F3', 'F3', 'I1', 'I4', 'I6', 'I6']] []
+  last leaf removed: degree 5, below 72 nodes: 98 admissible patterns, 0 uncovered; 28 trees, 1 bad; 5316 polynomials; 2s -> REJECTED [] [(['V', 'Ep', 'Ep', 'F3', 'F3', 'I1', 'I4', 'I6', 'I6'], 'uncovered boxes')]
+  negated polynomial: degree 5, below 72 nodes: 98 admissible patterns, 0 uncovered; 28 trees, 1 bad; 5283 polynomials; 2s -> REJECTED [] [(['V', 'Ep', 'Ep', 'F3', 'F3', 'I1', 'I4', 'I6', 'I6'], 'mean not negative')]
+  zero polynomial: degree 5, below 72 nodes: 98 admissible patterns, 0 uncovered; 28 trees, 1 bad; 5283 polynomials; 2s -> REJECTED [] [(['V', 'Ep', 'Ep', 'F3', 'F3', 'I1', 'I4', 'I6', 'I6'], 'mean not negative')]
+  constant lowered: degree 5, below 72 nodes: 98 admissible patterns, 0 uncovered; 28 trees, 1 bad; 5283 polynomials; 2s -> REJECTED [] [(['V', 'Ep', 'Ep', 'F3', 'F3', 'I1', 'I4', 'I6', 'I6'], 'not nonnegative')]
+  claim raised by one orbit: degree 5, below 73 nodes: 117 admissible patterns, 19 uncovered; 28 trees, 0 bad; 5317 polynomials; 2s -> REJECTED [['V', 'Ep', 'Ep', 'F3', 'F6', 'I4', 'I4'], ['V', 'Ep', 'Ep', 'F3', 'F3', 'I4', 'I4', 'I12']] []
+  split replaced by its first leaf: degree 5, below 72 nodes: 98 admissible patterns, 0 uncovered; 28 trees, 1 bad; 5275 polynomials; 2s -> REJECTED [] [(['V', 'Ep', 'Ep', 'F3', 'F3', 'I1', 'I4', 'I6', 'I6'], 'not nonnegative')]
+selftest passed: all damaged certificates rejected

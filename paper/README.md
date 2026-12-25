@@ -6,4 +6,4 @@
 latexmk -pdf main.tex
 ```
 
-The node tables `tab_ML4n88d.tex` and `tab_ML5n129q.tex` are generated from the certified element files by `python make_tables.py`. Every number in the text comes from `../FINDINGS.md` (F1–F32) and the files it cites.
+The node tables `tab_ML4n88d.tex` and `tab_ML5n129q.tex` are generated from the certified element files by `python make_tables.py`. Every number in the text comes from `../FINDINGS.md` (F1–F32, and F33/F36 for the minimal node counts) and the files it cites.

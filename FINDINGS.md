@@ -1913,7 +1913,7 @@ This follows up the prior-art check: applying the space-as-variable idea to the 
 | 5 | 115 | **72** | edge 4, F3 F3, I4 I4 I12 | no solution at 64-71 nodes (4,096 starts per pattern) |
 | 6 | 238 | none found | | nothing to 118 nodes (4,096 starts), nor at 119-150 with at most 6 free parameters (2,048 starts); no edge enrichment tried |
 
-"No solution" is a failed search, not a proof. Certified (Krawczyk radius 1e-40, positivity, distinctness, both ranks): ML4n44, ML4n62, ML5n72, ML5n106, ML5n107 (`results/freespace/cert_*.json`).
+"No solution" is a failed search, not a proof (at degrees 4 and 5 it is proven in F36). Certified (Krawczyk radius 1e-40, positivity, distinctness, both ranks): ML4n44, ML4n62, ML5n72, ML5n106, ML5n107 (`results/freespace/cert_*.json`).
 
 **The smallest elements are not the cheapest.** With a plain P_p face trace the dispersion constant barely depends on nodes or space (about 1.9e-9 at degree 5, against 7.8e-12 for ML5n129q-R at kh 1.5), so ML5n72 scores about 3x worse than ML5n129q-R. Enriched edges and faces are needed. Nodes and space were therefore optimized together (`src/freespace_joint.py`: ES along the rule's solution family, L-BFGS with analytic gradients over all equivariant admissible perturbations, face functions included).
 
@@ -2053,7 +2053,39 @@ At equal error (rate p + 1, N = 6) ML4n88n-D costs 0.45x (jittered) and 0.29x (b
 
 Files: `src/freespace_{distort,wave,wavetable,cubepredict}.py`; `results/freespace/` (`best_*-D{,0}.json`, `cert_*-D.json`, `wave_*`, `distort_heldout_p{4,5}.log`, `cubepredict_F35.log`, `cube_distorted_F35.json`, `d0_*.log`, `d1_*.log`).
 
+## F36. The smallest symmetric mass-lumped tetrahedra have 11, 24, 44 and 72 nodes at degrees 2-5 (proven)
+
+F33 found a 44-node degree-4 and a 72-node degree-5 element and nothing smaller, but only by failed searches. This is now a theorem.
+
+**Theorem.** Among all elements with S4-symmetric nodes, positive weights, C0 conformity, P_p in U and accuracy on U x P_{p-2} (C1-C4, no restriction on the space U), the minimum node counts are
+
+| Degree | Minimum | Attained by | Published (Geevers et al. 2018) | Certificate for "none below" |
+|---|---:|---|---:|---|
+| 2 | **11** | V, Em, I1 | 15 | 1 pattern, 1 polynomial |
+| 3 | **24** | V, Ep, F1, I4 | 32 | 2 patterns, 1 polynomial |
+| 4 | **44** | V, Em, Ep, F3, I4, I6 | 60 | 11 patterns (4 maximal), 36 polynomials |
+| 5 | **72** | V, 2 Ep, 2 F3, 2 I4, I12 | none | 98 patterns (28 maximal), 5,317 polynomials |
+
+**Lower bound** (`src/minimal_prove.py`; conditions (1)-(4) in its docstring).
+- The rule must be exact on P_{2p-2}, and P_p must be determined by the nodes on every closed vertex, edge, face and the cell. This leaves finitely many orbit patterns below a given node count. Conformity is only needed on faces: the function of a node off an edge vanishes on some face containing that edge, so edge traces depend on edge nodes only.
+- For each pattern, a polynomial f of degree <= 2p-2 that is >= 0 at every admissible node position and has a negative mean rules out every rule with weights >= 0. The node positions (up to 8 parameters) are bisected until each box has its own f. An LP proposes f; its sign is proven by exact Bernstein coefficients.
+- The proof also covers weights equal to zero and coinciding nodes.
+
+**By hand at degrees 2 and 3.**
+- Degree 2: below 11 nodes only V, Em is possible. f = 1 - 4 e2 is 1 and 0 there, and its mean is -1/5.
+- Degree 3: below 24 nodes only V, Ep, F1 (and I1) is possible. f = (1 - 4 e2)^2 - 3 e3 - 16 e4 is 1 at V, a square on the edges, and 0 at F1 and I1; its mean is -1/30.
+
+**Upper bound.** Rules certified by `certify_freespace.py` (Krawczyk radius 1e-40): `cert_ML4n44.json`, `cert_ML5n72.json` (F33) and `cert_ML2n11.json`, `cert_ML3n24.json` (new). Existence of a space on them is F33's existence theorem, still not independently reviewed. ML2n11 and ML3n24 were also built explicitly (`src/minimal_direct.py`, P_p plus interior bubbles): accuracy errors 6e-16 and 3e-14, conforming face traces, and the lowest cube eigenvalue converges at rates 3.7 (N = 4 to 6) and 6.1 (expected 4 and 6).
+
+**Checks.** `src/minimal_check.py` shares no code with the prover: it enumerates the patterns again, replays every bisection tree, and re-verifies every polynomial by exact substitution and monomial-by-monomial integration (python-flint). All four certificates verify. Every damaged certificate it was given (missing pattern, missing leaf, negated, zeroed or lowered polynomial, raised claim, unsplit box) is rejected. Control: the patterns of ML4n44 and ML5n72 are not provable; the boxes shrink around the rules without closing.
+
+**Limits.** Elements without S4 symmetry or with zero or negative weights are not covered. Minimal is not cheapest: ML5n72 scores about 3x worse than ML5n129q-R (F33); ML2n11 and ML3n24 were not optimized or scored. No literature check was made for the 11- and 24-node elements beyond the sources already cited here. Degree 6 was not attempted: no element below 238 nodes is known, and F33's failed search reached 150.
+
+Files: `src/minimal_{prove,check,direct}.py`; `results/minimal/` (`below_p*_n*.json` certificates, `check_p*.log`, `cert_ML2n11.json`, `cert_ML3n24.json`, `direct.log`).
+
 ## Open
+
+- F36: degree 6 minimality or a smaller degree-6 element (the same test can rule out patterns before searching them); space optimization of ML2n11 and ML3n24; certificates for the optimized spaces of F33-F35, whose nodes are certified but whose spaces are float (ML4n88n-D and ML5n102-D0 first; ML5n106-D0's nodes differ from the certified ML5n106 and have no stored certificate).
 
 - F35: optimize for the field error (rate p + 1), which decides below several hundred wavelengths and has not been an objective so far; ML5n102's pattern is the natural start. Also: why the cube error of ML4n88n-D exceeds the interior prediction, more mesh seeds, and ML4n60 in the travelling-wave test for the paper's baseline.
 

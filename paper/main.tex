@@ -20,14 +20,14 @@
 
 \begin{abstract}
 Continuous mass-lumped finite elements on tetrahedra were known up to degree four.
-We report the first elements of degree five (115, 123 and 129 nodes) and degree six (238 to 311 nodes), found by a systematic search over enriched polynomial spaces and node orbit patterns.
+We report the first elements of degree five (115, 123 and 129 nodes in prescribed spaces) and degree six (238 to 311 nodes), found by a systematic search over enriched polynomial spaces and node orbit patterns.
 Existence, positivity of the weights, interiority of the nodes and unisolvence are proven for every reported element by interval Krawczyk tests.
 Equation counting explains why degree five was not reached by hand: in Mulder's family of spaces the smallest ones have fewer unknowns than accuracy equations.
 Two further observations decide the efficiency of the elements.
 First, enriching the edges (edge degree $p+1$) lowers the dispersion error constant by up to an order of magnitude; it also yields new degree-four elements with 72, 88 and 94 nodes.
 Second, with the nodes and weights fixed, the accuracy conditions are linear in the space, so the space itself can be optimized; doing so against a small-wavenumber dispersion objective lowers both the largest eigenvalue and the error constant about 2.5-fold at degrees four and five, and the optimized spaces are again certified.
 In a cost model for explicit time stepping, the resulting degree-four element is 5--14 times cheaper than the best published degree-four element at relative eigenvalue errors of $10^{-4}$ to $10^{-6}$; a degree-five element is cheaper below an error of about $1.7\cdot10^{-9}$; and degree six remains 2.7--3.4 times costlier than degree five down to $10^{-11}$.
-We also give new and certified quadrature rules for the stiffness matrices.
+We also give new and certified quadrature rules for the stiffness matrices, and prove that symmetric elements with positive weights need at least 11, 24, 44 and 72 nodes at degrees two to five, and that these counts are attained.
 \end{abstract}
 
 \section{Introduction}
@@ -38,12 +38,13 @@ On simplices, plain $\Pp_p$ Lagrange elements do not lump accurately for $p\ge2$
 Triangular elements are known to degree nine \cite{Mulder2013,Cui2017,Mulder2022}.
 On tetrahedra the highest degree has been four: Geevers, Mulder and van der Vegt \cite{Geevers2018} introduced a weaker accuracy criterion and found elements with 60, 61 and 65 nodes, choosing spaces and nodes ``by trying''; later work \cite{Mulder2023,Mulder2026} lists no tetrahedron beyond degree four.
 
-This paper makes four contributions.
+This paper makes five contributions.
 \begin{enumerate}
 \item A systematic search, exhaustive over the orbit patterns admitted by each space, that reproduces the published elements and finds elements of degree five and six (Section~\ref{sec:elements}). Each element comes with a computer-assisted existence proof.
 \item An explanation of the difficulty: the minimal spaces at degree five and six have an equation deficit (Section~\ref{sec:counts}).
 \item The observation that the space is a design variable as important as the nodes. At fixed nodes the accuracy equations are linear in the space; optimizing it, including the face trace, gives the cheapest elements at every accuracy we could measure (Section~\ref{sec:spaceopt}).
 \item A cost comparison across degrees four to six at equal accuracy down to relative errors of $10^{-11}$, together with stiffness quadrature rules matched to the elements (Sections~\ref{sec:stiffness}--\ref{sec:cost}).
+\item The minimum node counts at degrees two to five when the space is left free, with proof (Section~\ref{sec:minimal}).
 \end{enumerate}
 All elements, spaces, rules, certificates and code are available in the supplementary repository.
 
@@ -248,10 +249,28 @@ Figure~\ref{fig:cost} and Table~\ref{tab:cost} compare the best element of each 
 
 The comparison has three limitations. The cost model counts stored element matrices; with matrix-free quadrature the rule's point count enters directly. The mesh errors are maxima over eleven modes and can converge irregularly before the asymptotic regime, so rates from two meshes are unsafe when a stiffness rule is used (we saw rate jumps of 3--4 within one refinement). And below about $10^{-10}$, double-precision eigenvalues are unreliable at degrees five and six without the refinement step.
 
+\section{Minimal node counts}\label{sec:minimal}
+
+The searches above fix the space first. If the space is left free, the smallest possible elements can be determined.
+
+\begin{proposition}\label{prop:minimal}
+Among all elements satisfying (C1)--(C4), with no restriction on $\U\supseteq\Pp_p$, the minimum number of nodes is $11$, $24$, $44$ and $72$ at degrees $p=2,3,4,5$.
+\end{proposition}
+
+\begin{proof}[Proof (computer-assisted for $p=4,5$)]
+\emph{Necessary conditions.} Since $\Pp_p\Pp_{p-2}$ spans $\Pp_{2p-2}$, the nodal rule is exact on $\Pp_{2p-2}$. By (C2) the nodal function of a node outside a closed face vanishes on that face, hence the traces on closed edges and vertices are also determined by the nodes there, and $\Pp_p$ is injective on the nodes of each closed vertex, edge, face and of the cell. So the vertices are nodes, every open edge holds at least $p-1$ nodes, every open face at least $\binom{p-1}{2}$ and the interior at least $\binom{p-1}{3}$. For $p\ge5$ the open-face nodes cannot be a single F6 orbit: its six points lie on a conic $x_0x_1+x_0x_2+x_1x_2=c$, so a face bubble of degree five vanishes on them. Finitely many orbit patterns remain below a given node count: 1, 2, 11 and 98 below 11, 24, 44 and 72 nodes.
+
+\emph{Exclusion.} A pattern admits no rule with nonnegative weights if some $f\in\Pp_{2p-2}$ is nonnegative at all its possible node positions and has a negative mean. Let $e_k$ be the elementary symmetric polynomials of the barycentric coordinates. For $p=2$ the only pattern is V, E2, and $f=1-4e_2$ has the values $1$ and $0$ and mean $-\frac15$. For $p=3$ the patterns consist of V, one E$(a)$, F3 and possibly C, and $f=(1-4e_2)^2-3e_3-16e_4$ is $1$ at V, a square on the edges, $0$ at the two centroids, and has mean $-\frac1{30}$. For $p=4,5$ the domain of the position parameters is bisected into boxes, each with its own $f$; nonnegativity is certified by the Bernstein coefficients of $f$ on the box in exact rational arithmetic. This takes 36 polynomials for $p=4$ and 5{,}317 for $p=5$; a second program that shares no code with the first verifies them.
+
+\emph{Existence.} Let a positive symmetric rule with distinct nodes be exact on $\Pp_{2p-2}$, with at least $p+1$ nodes on every closed edge and $\Pp_p$ injective on the closed-face nodes and on all nodes. Interpolate on edges by Lagrange polynomials, and extend to faces and the cell by bubbles of sufficiently high degree, keeping $\Pp_p$ fixed. In the cell the bubble must match the interior nodal values and the moments against $\Pp_{p-2}$; these functionals are linearly independent on bubbles of high degree, because a nonzero polynomial density is not a finite sum of point masses. Averaging over $S_4$ gives a space satisfying (C1)--(C4). Krawczyk tests prove such rules with the patterns V, E2, C; V, E, F3, I4; V, E2, E, F, I4, I6; and V, 2E, 2F, 2I4, I12.
+\end{proof}
+
+The published elements have 15, 32 and 60 nodes at degrees two to four \cite{Geevers2018}. Minimal elements are not the cheapest: with a plain $\Pp_p$ face trace the dispersion constant is large, and in our dispersion score the 72-node element is about three times worse than the best 129-node element of Section~\ref{sec:spaceopt}.
+
 \section{Conclusions}
 
 Mass-lumped tetrahedra exist at degrees five and six, with proven existence. Their practical value depends less on the node count than on the space: edge enrichment and space optimization at fixed nodes, scored by a dispersion objective matched to the target error, change the cost by an order of magnitude, while more random starts within a space changed it by at most a few percent. For relative errors above about $1.7\cdot10^{-9}$ the best choice we found is a degree-four element with 88 nodes and a 91-point stiffness rule; below that, a degree-five element with 129 nodes.
-Nonexistence of smaller elements is not claimed: the searches are exhaustive over patterns but not over solutions, and the negative results (no degree-five element below 115 nodes, none in $\U(5,7,7,8)$, whose families stall at a margin of $-0.014$) rest on random starts. Certified global methods appear out of reach for these systems (Bézout numbers, or Jacobian conditions beyond double precision).
+With the space left free, the minimum node counts at degrees two to five are 11, 24, 44 and 72 (Proposition~\ref{prop:minimal}). Within a prescribed space, and at degree six, nonexistence is not claimed: there the searches are exhaustive over patterns but not over solutions, and the negative results (such as none in $\U(5,7,7,8)$, whose families stall at a margin of $-0.014$) rest on random starts. Certified global methods appear out of reach for these systems (Bézout numbers, or Jacobian conditions beyond double precision).
 
 \paragraph{Data availability.}
 Nodes, weights (50 digits), spaces, stiffness rules, interval certificates and all scripts are in the supplementary repository.

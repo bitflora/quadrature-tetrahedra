@@ -1,0 +1,30 @@
+degree 5: 98 admissible patterns below 72 nodes, 28 maximal
+71 V Ep Ep F3 F6 I1 I6 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+69 V Ep Ep F3 F6 I1 I4 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+71 V Ep Ep F3 F3 I1 I6 I6 I6 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+69 V Ep Ep F3 F3 I1 I4 I4 I4 I4 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+69 V Ep Ep F3 F3 F3 I1 I4 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+71 V Ep Ep F3 F3 F3 I1 I6 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+69 V Ep Ep F1 F6 I1 I6 I6 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+69 V Ep Ep F3 F3 I1 I4 I6 I6 EMPTY boxes 85 polynomials 43 smallest side 1 0.2s
+69 V Ep Ep F1 F6 I1 I4 I4 I4 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+69 V Ep Ep F1 F6 I1 I12 EMPTY boxes 247 polynomials 122 smallest side 0.5 0.7s
+69 V Ep Ep F1 F3 F3 I1 I6 I6 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+71 V Ep Ep F1 F6 I1 I4 I4 I6 EMPTY boxes 431 polynomials 198 smallest side 0.5 1.0s
+69 V Ep Ep F1 F3 F3 I1 I4 I4 I4 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+71 V Ep Ep Ep F3 F3 I1 I6 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+69 V Ep Ep Ep F3 F3 I1 I4 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+71 V Ep Ep F1 F3 F3 I1 I4 I4 I6 EMPTY boxes 365 polynomials 163 smallest side 0.5 0.8s
+71 V Em Ep Ep F3 F3 I1 I6 I6 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+69 V Ep Ep F1 F3 F3 I1 I12 EMPTY boxes 599 polynomials 283 smallest side 0.5 1.3s
+71 V Em Ep Ep F3 F3 I1 I4 I4 I4 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+69 V Em Ep Ep F1 F6 I1 I6 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+71 V Em Ep Ep F1 F6 I1 I4 I4 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+69 V Em Ep Ep F1 F3 F3 I1 I6 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+71 V Em Ep Ep F1 F3 F3 I1 I4 I4 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+69 V Em Ep Ep F3 F3 I1 I4 I6 EMPTY boxes 61 polynomials 31 smallest side 1 0.1s
+71 V Ep Ep F3 F3 I1 I4 I4 I4 I6 EMPTY boxes 973 polynomials 427 smallest side 0.5 2.0s
+71 V Em Ep Ep F3 F3 I1 I12 EMPTY boxes 599 polynomials 283 smallest side 0.5 1.3s
+69 V Ep Ep F3 F3 I1 I4 I12 EMPTY boxes 3768 polynomials 1816 smallest side 0.25 7.9s
+71 V Ep Ep F3 F3 I1 I6 I12 EMPTY boxes 3986 polynomials 1933 smallest side 0.41 8.2s
+PROVEN 28/28

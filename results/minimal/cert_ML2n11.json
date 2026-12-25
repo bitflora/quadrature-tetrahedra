@@ -1,0 +1,26 @@
+{
+ "p": 2,
+ "n": 11,
+ "pattern": [
+  "V",
+  "Em",
+  "I1"
+ ],
+ "krawczyk": true,
+ "radius": "1e-40",
+ "positive": true,
+ "distinct": true,
+ "nodes_per_closed_edge": 3,
+ "face_nodes": 6,
+ "face_Pp_injective": true,
+ "cell_Pp_injective": true,
+ "frozen": [
+  1
+ ],
+ "unknowns": [
+  "0.0249999999999999951427742672649401356466114521",
+  "0.0500000000000000097144514654701197287067770958",
+  "0.599999999999999961142194138119521085172891617"
+ ],
+ "proven": true
+}

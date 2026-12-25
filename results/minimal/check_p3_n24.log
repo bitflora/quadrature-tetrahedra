@@ -1,0 +1,8 @@
+degree 3, below 24 nodes: 2 admissible patterns, 0 uncovered; 1 trees, 0 bad; 1 polynomials; 0s -> VERIFIED
+  pattern removed: degree 3, below 24 nodes: 2 admissible patterns, 2 uncovered; 0 trees, 0 bad; 0 polynomials; 0s -> REJECTED [['V', 'Ep', 'F1'], ['V', 'Ep', 'F1', 'I1']] []
+  last leaf removed: degree 3, below 24 nodes: 2 admissible patterns, 0 uncovered; 1 trees, 1 bad; 0 polynomials; 0s -> REJECTED [] [(['V', 'Ep', 'F1', 'I1'], 'uncovered boxes')]
+  negated polynomial: degree 3, below 24 nodes: 2 admissible patterns, 0 uncovered; 1 trees, 1 bad; 1 polynomials; 0s -> REJECTED [] [(['V', 'Ep', 'F1', 'I1'], 'mean not negative')]
+  zero polynomial: degree 3, below 24 nodes: 2 admissible patterns, 0 uncovered; 1 trees, 1 bad; 1 polynomials; 0s -> REJECTED [] [(['V', 'Ep', 'F1', 'I1'], 'mean not negative')]
+  constant lowered: degree 3, below 24 nodes: 2 admissible patterns, 0 uncovered; 1 trees, 1 bad; 1 polynomials; 0s -> REJECTED [] [(['V', 'Ep', 'F1', 'I1'], 'not nonnegative')]
+  claim raised by one orbit: degree 3, below 25 nodes: 3 admissible patterns, 1 uncovered; 1 trees, 0 bad; 1 polynomials; 0s -> REJECTED [['V', 'Ep', 'F1', 'I4']] []
+selftest passed: all damaged certificates rejected

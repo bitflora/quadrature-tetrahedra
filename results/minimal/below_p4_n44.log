@@ -1,0 +1,6 @@
+degree 4: 11 admissible patterns below 44 nodes, 4 maximal
+41 V Ep Ep F3 I1 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+41 V Em Ep F3 I1 I6 EMPTY boxes 1 polynomials 1 smallest side 1 0.0s
+43 V Em Ep F1 F3 I1 I4 EMPTY boxes 19 polynomials 10 smallest side 0.5 0.0s
+43 V Em Ep F3 I1 I4 I4 EMPTY boxes 48 polynomials 24 smallest side 0.5 0.1s
+PROVEN 4/4
