@@ -198,7 +198,7 @@ def main():
     coord_ok = True
     for k, x in enumerate(rp):
         for c in range(d + 1):
-            structural_zero = npar[k] == 0 or not any(A[k][c])
+            structural_zero = b[k][c] == 0 and not any(A[k][c])
             if not structural_zero and not x[c].lo > 0:
                 coord_ok = False
     print(f"rigorous min weight >= {float(wmin):.6e}; all non-structural coordinates > 0: {coord_ok}")

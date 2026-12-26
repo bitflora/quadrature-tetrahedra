@@ -63,7 +63,7 @@ The total also hides where a deficit lies. A function in U·P_{p−2} that vanis
 | U(5,6,6,9) | +1 | 0, +1, −1, +1 | 10 (F16) |
 | U(5,5,7,8) | +1 | 0, 0, +1, 0 | 155 (F4) |
 
-Seven of the eight spaces without solutions are short of unknowns in the interior or the face block, whatever the total says. `python src/check_counts.py` recomputes these counts.
+Seven of the eight spaces without solutions are short of unknowns in the interior or the face block, whatever the total says. `python src/check_counts.py` recomputes these counts. Six of the eight, those with p3 ≤ p + 2, are now proven to have no element (F38).
 
 ## F4. A degree-5 mass-lumped tetrahedron with 123 nodes (verified exactness; numerical convergence)
 
@@ -541,7 +541,7 @@ Files: `results/elements/ML5n129*.json`, `results/elements/ML4n72*.json`, `resul
 
 Geevers, Mulder and van der Vegt 2019 (`research/geevers2019.pdf`, read 2026-12-05) require a stiffness rule to have positive weights (C6), to be spurious-free (C7: ∇u = 0 at every point only for constant u ∈ U), and to be exact on P_{p−1} ⊗ DU (C8). Their rules use interior orbits only, are found by Newton from random starts, and are checked against dispersion error and time step.
 
-**Equations** (`src/stiffness_rule.py`, exact rational rank of the symmetrized products). The counts reproduce Geevers' parameter numbers: ML3n32 needs 8 and ML4n60 needs 16. For ML4n61/65 the count is 18, while they used a 19-function superset.
+**Equations** (`src/stiffness_rule.py`, exact rational rank of the symmetrized products). The counts reproduce Geevers' parameter numbers: ML3n32 needs 8 and ML4n60 needs 16. (These are equations for the stiffness rule; the element ML3n32 itself has 7, F1.) For ML4n61/65 the count is 18, while they used a 19-function superset.
 
 | Element | D | C8 equations | Full P_D | Symmetric record (Chuluunbaatar 2022) | Any PI record (Cubature Atlas) |
 |---|---:|---:|---:|---:|---:|
@@ -1261,7 +1261,7 @@ This follows up the F20 open item: redesign the space of ML5n156a (U(5,7,7,9), n
 **Bubble-only redesign cannot work.**
 - At kmax 5 (bubbles up to degree 9 = p3) the admissible bubbles of each irrep are exactly forced + needed: triv 3 + 3 = 6, two 1 + 3 = 4, std 4 + 6 = 10, stdsign 1 + 3 = 4. So exactness at these nodes pins the bubble space, and every random choice gives λ_max 237,984 to six digits.
 - 75% of the top mode sits on the vertex (17.5%, w·n = 0.0085) and the first and third edge orbits (30%, 28%), with 16% on the third face orbit. Bubbles cannot change the traces there.
-- **Lower bound** (`src/bubble_bound.py`): for a mesh vector that vanishes at interior nodes, the energy is at least that of the harmonic extension of its (fixed) trace. So λ_max ≥ the Bloch λ_max of the boundary Schur complement, for every bubble space. With the extension approximated by b·P_k this gives 85,160, 81,889 and 81,546 for k = 5, 6, 7, a floor of about **8.15e4** for any bubble-only redesign. **Scope of this bound:** the harmonic extension is approximated in b·P_k, and the spaces b·P_k are nested, so the computed value can only decrease as k grows (ML5n156a: 85160, 81889, 81546 for k = 5, 6, 7). Each value is therefore a lower bound only for spaces with these boundary nodes, weights and traces whose bubbles lie in b·P_k. It approaches the bound for arbitrary bubbles from above, so it is a numerical estimate of that bound, not a proven floor.
+- **Lower bound** (`src/bubble_bound.py`): for a mesh vector that vanishes at interior nodes, the energy is at least that of the harmonic extension of its (fixed) trace. So λ_max ≥ the Bloch λ_max of the boundary Schur complement, for every bubble space. With the extension approximated by b·P_k this gives 85,160, 81,889 and 81,546 for k = 5, 6, 7, an estimated floor of about **8.15e4** for a bubble-only redesign. **Scope of this bound:** the harmonic extension is approximated in b·P_k, and the spaces b·P_k are nested, so the computed value can only decrease as k grows (ML5n156a: 85160, 81889, 81546 for k = 5, 6, 7). Each value is therefore a lower bound only for spaces with these boundary nodes, weights and traces whose bubbles lie in b·P_k. It approaches the bound for arbitrary bubbles from above, so it is a numerical estimate of that bound, not a proven floor.
 - A bubble-only ES at kmax 6 reached 2.17e5 (random best; stopped).
 - Check: for ML5n115 the same bound is 3.06e4, above F10's 8.74e3. F10 used `--face-moves` (its lift slots are 71-dimensional, more than the 56 bubbles), which changes the face trace, so the bound does not apply to it.
 
@@ -1919,7 +1919,7 @@ Files:
 
 This follows up the prior-art check: applying the space-as-variable idea to the 45-node degree-4 SBP node set of Hicken, Del Rey Fernandez and Zingg (2016) gave a valid element below our 60-node "minimum". All earlier searches fixed the polynomial space first.
 
-**Existence criterion** (proof in the docstring of `src/certify_freespace.py`; not independently reviewed). A positive S4-invariant rule with distinct nodes carries a conforming degree-p element with the accuracy condition if it is exact on P_{2p-2}, has at least p+1 nodes per closed edge, and P_p is injective on the closed-face nodes and on all nodes. The remaining functions are bubbles of high enough degree. So the search needs only 9 / 15 / 23 invariant equations at p = 4 / 5 / 6.
+**Existence criterion** (proof in the docstring of `src/certify_freespace.py`; @JfowlerSIAI found the same criterion independently, with a different proof, in GitHub issue 5). A positive S4-invariant rule with distinct nodes carries a conforming degree-p element with the accuracy condition if it is exact on P_{2p-2}, has at least p+1 nodes per closed edge, and P_p is injective on the closed-face nodes and on all nodes. The remaining functions are bubbles of high enough degree. So the search needs only 9 / 15 / 23 invariant equations at p = 4 / 5 / 6.
 
 **Smallest elements found** (`src/freespace_search.py`, multi-start LM over all node patterns within its orbit-count caps):
 
@@ -2095,7 +2095,9 @@ F33 found a 44-node degree-4 and a 72-node degree-5 element and nothing smaller,
 
 **Checks.** `src/minimal_check.py` shares no code with the prover: it enumerates the patterns again, replays every bisection tree, and re-verifies every polynomial by exact substitution and monomial-by-monomial integration (python-flint). All four certificates verify. Every damaged certificate it was given (missing pattern, missing leaf, negated, zeroed or lowered polynomial, raised claim, unsplit box) is rejected. Control: the patterns of ML4n44 and ML5n72 are not provable; the boxes shrink around the rules without closing.
 
-**Limits.** Elements without S4 symmetry or with zero or negative weights are not covered. Minimal is not cheapest: ML5n72 scores about 3x worse than ML5n129q-R (F33); ML2n11 and ML3n24 were not optimized or scored. No literature check was made for the 11- and 24-node elements beyond the sources already cited here. Degree 6 was not attempted: no element below 238 nodes is known, and F33's failed search reached 150.
+**Limits.** Elements without S4 symmetry or with zero or negative weights are not covered. Minimal is not cheapest: ML5n72 scores about 3x worse than ML5n129q-R (F33); ML2n11 and ML3n24 were not optimized or scored. No literature check was made for the 11- and 24-node elements beyond the sources already cited here; the smallest published degree-2 element there has 14 nodes (Mulder 2026). Degree 6 was not attempted: no element below 238 nodes is known, and F33's failed search reached 150.
+
+**Independent confirmation.** GitHub issue 5 (@JfowlerSIAI) reports elements with 11, 24, 44 and 72 nodes and the same orbit patterns, with hand proofs of minimality at degrees 2 and 3. It was written without access to F33–F37, which were not yet published. The minimality of 44 and 72, left open there, is proven above.
 
 Files: `src/minimal_{prove,check,direct}.py`; `results/minimal/` (`below_p*_n*.json` certificates, `check_p*.log`, `cert_ML2n11.json`, `cert_ML3n24.json`, `direct.log`).
 
@@ -2120,6 +2122,35 @@ satisfies both. Only the two Gram matrices must be invertible, which the interva
 ML5n106-D0 had no node certificate (its nodes differ from ML5n106 by up to 4e-3); it now has one (`cert_ML5n106-D0.json`).
 
 Files: `src/certify_phi{,_test}.py`; `results/freespace/certspace_*.json`, `certspace.log`; `results/minimal/space_*.{json,log}`, `certify_phi_test.log`.
+
+## F38. At degrees 4 to 8 some interior bubble must have degree at least p + 3 (proven)
+
+Contributed by @JfowlerSIAI (GitHub issue 6). I checked the proof step by step and wrote a separate implementation of its exact computations.
+
+**Theorem.** Let 4 ≤ p ≤ 8. Every S4-symmetric element of degree p that satisfies C1–C3 (weights of any sign) has a function in U that vanishes on ∂T and has degree at least p + 3. In Mulder's family (p ≤ p1 ≤ p2 ≤ p3) this means p3 ≥ p + 3.
+
+The bound is attained at p = 4 (ML4n72, p3 = 7) and p = 5 (ML5n123, p3 = 8).
+
+**What it settles.** These spaces have no element at all. Before, they were only "fewer unknowns than equations" or "no solution found":
+- degree 4: U(4,4,5,5), U(4,4,5,6), U(4,4,6,6), U(4,5,5,5), U(4,5,5,6), U(4,5,6,6), U(4,6,6,6);
+- degree 5: U(5,5,6,7), U(5,5,7,7), U(5,6,6,7), U(5,6,7,7), U(5,7,7,7);
+- degree 6: every U(6,p1,p2,p3) with p3 ≤ 8.
+
+Of the eight spaces without solutions in F3's block table, six are now excluded. U(5,6,6,8) and U(6,7,8,10) are not.
+
+**Proof.** Let b = x0x1x2x3 and k = p − 2. Suppose every function of U that vanishes on ∂T is b·g with deg g ≤ k. Let G be the space of these g and X the set of interior nodes.
+1. By C1 and C2, evaluation is an isomorphism G → R^X. By C3, Σ_X w b g q = ∫ b g q for g ∈ G, q ∈ P_k. With g the nodal function of a node x and q = g this gives w(x) b(x) = ∫ b g² > 0.
+2. If q ∈ P_k is orthogonal to G in L²(b), then step 1 gives q = 0 on X. So on X the reproducing kernel K of P_k in L²(b) equals that of G, and the latter is diagonal on X. Hence K(x, y) = 0 for all x ≠ y in X.
+3. If q ∈ P_{k−1} vanishes on X, then ∫ b q² = 0, because b q² ∈ P_{2p−2}. So P_{k−1} ⊂ R^X ≅ G ⊂ P_k as S4 representations. For k = 3 to 6 this forces an I6 or an I12 orbit. For k = 2 it leaves I4, 2 I4, I6, I4 + I6, C + I4 and C + I6.
+4. On an I6 or an I12 orbit the kernel conditions have no common solution, even over ℂ. For k = 2 the sets without I6 are excluded the same way; for a single I4 orbit, exactness on b·P_2 forces (1/6, 1/6, 1/6, 1/2), where K ≠ 0. ∎
+
+**Check** (`src/bubble_degree.py`, python-flint, about 1 s). It enumerates every orbit set allowed by the characters (6, 8, 31, 27 and 182 sets for p = 4 to 8) and excludes each one by exact rank computations. Positive control: at p = 3 the theorem fails, since ML3n32 has bubbles of degree p + 2 only. There the kernel is diagonal on its I4 orbit, as step 2 requires, and gives back the weight 9/70.
+
+**Related observation.** For p = 5 and p3 = 8 the interior block is a square system of 11 equations (F3). ML5n115, both ML5n123, ML5n129 and ML5n129q have the same interior nodes and weights in all 48 digits compared. Annealing within these spaces moves only the boundary nodes, so the interior block can be solved once.
+
+**Limits.** Nothing for p ≥ 9, and nothing against p3 = p + 3 at p = 6, where the interior block is two unknowns short.
+
+Files: `src/bubble_degree.py`, `results/bubble_degree.log`.
 
 ## Open
 

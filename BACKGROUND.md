@@ -50,10 +50,10 @@ Checked 2026-12-02 and found nothing on degree-5 mass-lumped tetrahedra:
 
 Not yet read in full:
 
-- Geevers' 2018 PhD thesis (not found)
+- Geevers' 2018 PhD thesis (found through GitHub issue 5; link below). Read so far: Section 5.5 (pp. 107–110). It has tetrahedra of degrees 2 to 4 only, with 15, 32 and 60/61/65 nodes, and says that no systematic way to choose U was found.
 - Marchildon & Zingg 2022 (unisolvence only; not expected to contain elements)
 
-Read the thesis before claiming novelty.
+Read the rest of the thesis before claiming novelty.
 
 ## Data from Geevers 2018 (for validation)
 
@@ -70,6 +70,7 @@ Dablain time-step constants c_K = 4, 12, 7.57 and 21.48 for K = 1–4. Elements 
 ## Sources
 
 - Geevers, Mulder, van der Vegt 2018: https://arxiv.org/abs/1803.10065
+- Geevers 2018, PhD thesis, University of Twente, doi:10.3990/1.9789036546133: https://ris.utwente.nl/ws/portalfiles/portal/53520635/thesis_S_Geevers.pdf
 - Geevers, Mulder, van der Vegt 2019: https://arxiv.org/abs/1905.10104
 - Mulder 2026: https://arxiv.org/abs/2607.04995
 - Cui et al. 2017: https://www.cambridge.org/core/journals/numerical-mathematics-theory-methods-and-applications/article/high-order-masslumping-finite-elements-on-simplexes/8CA5A90CEF70BDE4D5A35C988079B527
