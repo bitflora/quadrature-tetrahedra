@@ -5,7 +5,8 @@ Q(u q) = int(u q), q in P_{p-2}, exists as soon as (F33)
   1. the rule is exact on P_{2p-2} (needed because P_p is in U; every other function of U can be
      corrected by bubbles vanishing at all nodes),
   2. P_p restricted to a closed edge / face / the cell is determined by the nodes there, and the
-     node representation contains that of the P_p bubbles of the edge / face / cell.
+     node representation contains that of the P_p bubbles of the edge / face / cell,
+  3. the four vertices are nodes (every pattern searched here contains V).
 Unlike maxmin.py / mlsearch.py, no space is prescribed. In terms of e2, e3, e4 (elementary symmetric
 polynomials of the barycentric coordinates) condition 1 is 9 / 15 / 23 equations for p = 4 / 5 / 6.
 Patterns: edge interior nodes (mid, pairs), face orbits (1, 3, 6), interior orbits (1, 4, 6, 12, 24).

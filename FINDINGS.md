@@ -1942,6 +1942,8 @@ This follows up the prior-art check: applying the space-as-variable idea to the 
 
 **Existence criterion** (proof in the docstring of `src/certify_freespace.py`; @JfowlerSIAI found the same criterion independently, with a different proof, in GitHub issue 5). A positive S4-invariant rule with distinct nodes carries a conforming degree-p element with the accuracy condition if it is exact on P_{2p-2}, includes all four vertices, has at least p+1 nodes per closed edge, and P_p is injective on the closed-face nodes and on all nodes. The remaining functions are bubbles of high enough degree. So the search needs only 9 / 15 / 23 invariant equations at p = 4 / 5 / 6.
 
+*Correction (GitHub issue 22 and PR 23, @JfowlerSIAI).* The vertex condition was missing here, in `certify_freespace.py` and in the paper's existence proposition. Without it the criterion is false: a 19-node degree-2 rule (Em, Ep at 1/4, I1; three nodes per edge, no vertices) passed every check, but no conforming element can lack a node at a vertex (all its nodal functions would vanish there, so they could not sum to 1). No result changes. The search only tries patterns with V, F36 already derives the vertices as a necessary condition, and all 17 stored rule certificates contain V and were proven again by the stricter code with every recorded field unchanged. Test: `src/certify_freespace_test.py`.
+
 **Smallest elements found** (`src/freespace_search.py`, multi-start LM over all node patterns within its orbit-count caps):
 
 | Degree | Before | Now | Interior/face pattern | Coverage below it |
